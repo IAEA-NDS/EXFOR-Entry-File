@@ -1,0 +1,100 @@
+ENTRY            G0108   20251126                             G061G010800000001 
+SUBENT        G0108001   20251126                             G061G010800100001 
+BIB                 12         43                                 G010800100002 
+TITLE      A substitution measurement for cross section of        G010800100003 
+            65Cu(g,n)64Cu reaction using natCu and 63Cu targets   G010800100004 
+            by quasi-monoenergetic beams at SLEGS                 G010800100005 
+AUTHOR     (Pu Jiao, Zi-Rui Hao, Zhi-Cai Li, Qian-Kun Sun,        G010800100006 
+            Long-Xiang Liu, Hang-Hua Xu, Yue Zhang, Meng-Die Zhou,G010800100007 
+            Wen Luo, Yu-Xuan Yang, Sheng Jin, Kai-Jie Chen,       G010800100008 
+            Shan Ye, Zhen-Wei Wang, Yu-Ting Wang, Hui-Ling Wei,   G010800100009 
+            Yao Fu, Kun Yu, Hong-Wei Wang, Gong-Tao Fan,          G010800100010 
+            Chun-Wang Ma)                                         G010800100011 
+REFERENCE  (J,CNST,36,240,2025)                                   G010800100012 
+INSTITUTE  (3CPRARI,3CPRNRS,3CPRUCA,3CPRAEP)                      G010800100013 
+           (3CPRCPR) Henan Normal Univ., Xinxiang; Univ. of South G010800100014 
+            China, Hengyang; Zhengzhou University, Zhengzhou;     G010800100015 
+            ShanghaiTech University, Shanghai; Institute of       G010800100016 
+            Nuclear Science and Technology, Henan Academy of      G010800100017 
+            Sciences, Zhengzhou                                   G010800100018 
+FACILITY   (ESTRG,3CPRARI) 3.5 GeV storage ring of Shanghai Laser G010800100019 
+            Electron Gamma Source (SLEGS)                         G010800100020 
+INC-SOURCE (LCS) 100W CO2 laser photons (wavelength 10.64 um)     G010800100021 
+            scattered by 3.5 GeV electrons                        G010800100022 
+SAMPLE     Natural Cu (3.15 g, 10.00 mm in diameter x 4.48 mm     G010800100023 
+            thick, 8.69 g/cm3, chemical purity higher than 99.99%)G010800100024 
+            in polyethylene target holders.                       G010800100025 
+           (29-CU-63,NAT=0.6915)                                  G010800100026 
+           (29-CU-65,NAT=0.3085)                                  G010800100027 
+DETECTOR   (HE3SP) 3He flat efficiency detector (FED) with        G010800100028 
+            26 proportional counters in three concentric radii    G010800100029 
+            within a polyethylene moderator shielded by a 2 mm Cd G010800100030 
+            sheet                                                 G010800100031 
+           (BGO) for gamma flux measurement                       G010800100032 
+METHOD     (RINGR) for neutron detection efficiency determination G010800100033 
+ANALYSIS   (UNFLD) unfolding with LCS photon energy profile       G010800100034 
+            measured by the BGO detector                          G010800100035 
+ERR-ANALYS (ERR-S) statistical uncertainty                        G010800100036 
+           (ERR-1) systematic uncertainty due to                  G010800100037 
+                   . gamma flux caused by Cu attenuator  (0.50%)  G010800100038 
+                   . target thickness                   (<0.10%)  G010800100039 
+                   . neutron detector efficiency         (3.02%)  G010800100040 
+           (ERR-2) methodological uncertainty due to              G010800100041 
+                   . determination of number of neutrons (2.00%)  G010800100042 
+                   . BGO response matrix simulation      (1.00%)  G010800100043 
+           (ERR-T) total uncertainty                              G010800100044 
+HISTORY    (20251126C) On                                         G010800100045 
+ENDBIB              43          0                                 G010800100046 
+NOCOMMON             0          0                                 G010800100047 
+ENDSUBENT           46          0                                 G010800199999 
+SUBENT        G0108002   20251126                             G061G010800200001 
+BIB                  4          6                                 G010800200002 
+REACTION   (29-CU-65(G,N)29-CU-64,,SIG,,,DERIV)                   G010800200003 
+ANALYSIS   63Cu(g,n)62Cu contribution subtracted by adopting its  G010800200004 
+            cross sections measured at SLEGS                      G010800200005 
+REL-REF    (R,G0093002,Zhi-Cai Li+,J,CNST,36,34,2025)             G010800200006 
+            63Cu(g,n)62Cu cross sections measured at SLEGS        G010800200007 
+STATUS     (TABLE,,Pu Jiao+,J,CNST,36,240,2025) Table 3           G010800200008 
+ENDBIB               6          0                                 G010800200009 
+NOCOMMON             0          0                                 G010800200010 
+DATA                 6         35                                 G010800200011 
+EN         DATA       ERR-S      ERR-1      ERR-2      ERR-T      G010800200012 
+MEV        MB         MB         MB         MB         MB         G010800200013 
+ 11.09       11.38     0.26       0.08       0.16       0.42      G010800200014 
+ 11.28       12.80     0.22       0.12       0.21       0.49      G010800200015 
+ 11.47       14.13     0.21       0.13       0.23       0.58      G010800200016 
+ 11.66       15.39     0.19       0.17       0.30       0.67      G010800200017 
+ 11.85       16.67     0.19       0.23       0.40       0.76      G010800200018 
+ 12.03       18.07     0.19       0.26       0.45       0.85      G010800200019 
+ 12.22       19.69     0.20       0.30       0.51       0.94      G010800200020 
+ 12.41       21.54     0.19       0.33       0.59       1.03      G010800200021 
+ 12.60       23.61     0.28       0.38       0.66       1.12      G010800200022 
+ 12.78       25.84     0.31       0.40       0.71       1.20      G010800200023 
+ 12.97       28.29     0.31       0.46       0.79       1.29      G010800200024 
+ 13.16       31.04     0.33       0.50       0.82       1.41      G010800200025 
+ 13.34       34.21     0.32       0.54       0.89       1.54      G010800200026 
+ 13.53       37.85     0.33       0.57       0.95       1.70      G010800200027 
+ 13.71       41.91     0.29       0.65       1.06       1.88      G010800200028 
+ 13.89       46.31     0.42       0.71       1.18       2.07      G010800200029 
+ 14.07       50.93     0.43       0.78       1.30       2.27      G010800200030 
+ 14.25       55.79     0.54       0.85       1.37       2.48      G010800200031 
+ 14.43       60.93     0.56       0.98       1.61       2.70      G010800200032 
+ 14.61       66.59     0.45       1.01       1.62       2.95      G010800200033 
+ 14.79       72.81     0.52       1.19       1.94       3.25      G010800200034 
+ 14.96       79.64     0.47       1.16       1.93       3.58      G010800200035 
+ 15.14       86.86     0.51       1.34       2.21       3.95      G010800200036 
+ 15.31       94.16     0.50       1.45       2.43       4.34      G010800200037 
+ 15.48      101.13     0.53       1.59       2.64       4.71      G010800200038 
+ 15.66      107.55     0.51       1.65       2.75       5.07      G010800200039 
+ 15.82      113.23     0.63       1.93       3.20       5.40      G010800200040 
+ 15.99      118.06     0.66       2.06       3.40       5.70      G010800200041 
+ 16.16      122.15     0.68       2.20       3.62       5.97      G010800200042 
+ 16.32      125.43     0.70       2.33       3.84       6.20      G010800200043 
+ 16.65      129.18     0.60       2.57       4.26       6.51      G010800200044 
+ 16.96      128.71     0.60       2.78       4.77       6.58      G010800200045 
+ 17.27      123.81     0.68       2.84       4.85       6.39      G010800200046 
+ 17.58      115.61     0.82       2.97       4.97       6.01      G010800200047 
+ 17.87      105.68     0.81       2.98       5.03       5.52      G010800200048 
+ENDDATA             37          0                                 G010800200049 
+ENDSUBENT           48          0                                 G010800299999 
+ENDENTRY             2          0                                 G010899999999 

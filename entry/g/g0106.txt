@@ -1,0 +1,78 @@
+ENTRY            G0106   20260630                             G061G010600000001 
+SUBENT        G0106001   20260630                             G061G010600100001 
+BIB                 14         38                                 G010600100002 
+TITLE      Precision measurement of the 89Y(gamma,n)88Y           G010600100003 
+            cross section and its constraint on the               G010600100004 
+            88Y(n,gamma)89Y cross section prediction              G010600100005 
+AUTHOR     (Z.-R.Hao, Z.-C.Li, G.-T.Fan, H.-W.Wang, H.-H.Xu,      G010600100006 
+            L.-X.Liu, Y.Zhang, Y.-X.Yang, K.-J.Chen, Q.-K.Sun,    G010600100007 
+            Z.-W.Wang, X.-F.Wang, M.-K.Xu, M.-D.Zhou, Y.-L.Shen,  G010600100008 
+            C.Yang, J.-W.Ding)                                    G010600100009 
+INSTITUTE  (3CPRARI,3CPRNRS,3CPRUCA)                              G010600100010 
+           (3CPRCPR) University of South China, Hengyang          G010600100011 
+REFERENCE  (J,PR/C,113,044603,2026)                               G010600100012 
+REL-REF    (M,K2613001,T.Renstroom+,J,PR/C,98,054310,2018)        G010600100013 
+            Unfolding method                                      G010600100014 
+           (R,G0107001,Z.-R.Hao+,J,PL/B,876,140445,2026)          G010600100015 
+            Uncertainty information                               G010600100016 
+FACILITY   (ESTRG,3CPRARI) 3.5 GeV storage ring of Shanghai Laser G010600100017 
+            Electron Gamma Source (SLEGS)                         G010600100018 
+INC-SOURCE (LCS) CO2 laser photons scattered by 3.5 GeV electrons G010600100019 
+SAMPLE     Natural yttrium composed of 89Y (99.99% pure)          G010600100020 
+            10 mm diameter and 6.07 mm thick.                     G010600100021 
+DETECTOR   (HE3SP) Neutrons were detected using a flat-efficiency G010600100022 
+            detector (FED) with 26 sets 3He proportional counters G010600100023 
+            in a polyethylene moderator (450 x 450 x 550 mm).     G010600100024 
+           (BGO) For gamma spectrum measurement                   G010600100025 
+METHOD     (RINGR) For neutron detection efficiency determination G010600100026 
+ANALYSIS   (UNFLD) Unfolding with LCS photon energy profile       G010600100027 
+            measured by the BGO detector                          G010600100028 
+STATUS     (APRVD) Proof-read by G.-T.Fan (2026-07-01)            G010600100029 
+ERR-ANALYS (ERR-T) Total uncertainty                              G010600100030 
+           (ERR-S) Statistical uncertainty                        G010600100031 
+           . Neutron counting                                     G010600100032 
+           (ERR-1) Uncertainty in data reduction                  G010600100033 
+           . Neutron yield extraction <2%                         G010600100034 
+           . Response matrix for gamma-spectrum reconstruction ~1%G010600100035 
+           (ERR-2) Systematic uncertainty                         G010600100036 
+           . Detector efficiency 3.02%                            G010600100037 
+           . Target thickness <0.10%                              G010600100038 
+           . Copper attenuator thickness <1%                      G010600100039 
+HISTORY    (20260630C) VT                                         G010600100040 
+ENDBIB              38          0                                 G010600100041 
+NOCOMMON             0          0                                 G010600100042 
+ENDSUBENT           41          0                                 G010600199999 
+SUBENT        G0106002   20260630                             G061G010600200001 
+BIB                  2          2                                 G010600200002 
+REACTION   (39-Y-89(G,N)39-Y-88,,SIG)                             G010600200003 
+STATUS     (TABLE,,Z.-R.Hao+,J,PR/C,113,044603,2026) Table I      G010600200004 
+ENDBIB               2          0                                 G010600200005 
+NOCOMMON             0          0                                 G010600200006 
+DATA                 6         22                                 G010600200007 
+EN         DATA       ERR-T      ERR-S      ERR-1      ERR-2      G010600200008 
+MEV        MB         MB         MB         MB         MB         G010600200009 
+      11.85       6.22       0.38       0.30       0.12       0.20G010600200010 
+      12.03      12.47       0.50       0.22       0.23       0.39G010600200011 
+      12.41      22.96       0.84       0.10       0.42       0.72G010600200012 
+      12.78      31.34       1.13       0.06       0.55       0.99G010600200013 
+      13.16      38.95       1.40       0.10       0.67       1.23G010600200014 
+      13.53      47.77       1.71       0.18       0.79       1.51G010600200015 
+      13.89      60.04       2.14       0.30       0.96       1.89G010600200016 
+      14.25      77.76       2.77       0.42       1.23       2.45G010600200017 
+      14.61     102.06       3.64       0.51       1.61       3.22G010600200018 
+      14.96     132.65       4.72       0.56       2.11       4.18G010600200019 
+      15.31     167.52       5.95       0.56       2.68       5.28G010600200020 
+      15.66     202.96       7.21       0.53       3.27       6.40G010600200021 
+      15.99     234.19       8.31       0.48       3.78       7.38G010600200022 
+      16.32     256.24       9.09       0.44       4.14       8.08G010600200023 
+      16.65     265.24       9.40       0.42       4.27       8.36G010600200024 
+      16.96     259.53       9.18       0.44       4.15       8.18G010600200025 
+      17.27     240.44       8.50       0.49       3.81       7.58G010600200026 
+      17.58     212.26       7.49       0.52       3.33       6.69G010600200027 
+      17.87     181.33       6.40       0.51       2.82       5.72G010600200028 
+      18.15     154.24       5.44       0.43       2.40       4.86G010600200029 
+      18.43     135.66       4.80       0.29       2.16       4.28G010600200030 
+      18.70     126.39       4.49       0.14       2.07       3.98G010600200031 
+ENDDATA             24          0                                 G010600200032 
+ENDSUBENT           31          0                                 G010600299999 
+ENDENTRY             2          0                                 G010699999999 
