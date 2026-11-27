@@ -1,0 +1,69 @@
+ENTRY            D6453   20260914                             D153D645300000001 
+SUBENT        D6453001   20260914                             D153D645300100001 
+BIB                 11         34                                 D645300100002 
+TITLE      Systematic study of (p,n) and (p,2n) reactions on      D645300100003 
+            110Cd                                                 D645300100004 
+AUTHOR     (V.Vashi, R.Makwana, B.Quintana, M.H.Mehta, R.K.Singh, D645300100005 
+            B.K.Soni, R.Chauhan, S.Mukherjee, M.Abhangi, S.Vala,  D645300100006 
+            N.L.Singh, G.B.Patel, S.V.Suryanarayana, B.K.Nayak,   D645300100007 
+            S.C.Sharma, T.N.Nag, Y.Kavun)                         D645300100008 
+INSTITUTE  (3INDBDA,3INDGND,3INDMNP,3INDTRM)                      D645300100009 
+           (2SPNSPN) Universidad de Salamanca, Calle Espejo s/n,  D645300100010 
+            Salmanca                                              D645300100011 
+           (2TUKTUK) Kahramanmaras Sutcu Imam University,         D645300100012 
+            Kahramanmaras                                         D645300100013 
+           (3INDIND) Homi Bhabha National Institute,              D645300100014 
+             Anushaktinagar, Mumbai                               D645300100015 
+REFERENCE  (J,RPC,208,110933,2023)                                D645300100016 
+           #doi:10.1016/j.radphyschem.2023.110933                 D645300100017 
+FACILITY   (VDGT,3INDTAT) BARC-TIFR Pelletron Facility            D645300100018 
+SAMPLE     (48-CD-110,NAT=0.1249) NatCd target of ~250 micron     D645300100019 
+            thickness followed by Cu degrader of ~ 3.56 um, and   D645300100020 
+            wrapped with Al foil.                                 D645300100021 
+DETECTOR   (HPGE) A pre-calibrated detector coupled to a          D645300100022 
+            multi-channel analyzer was used. The detector was     D645300100023 
+            calibrated using a 152Eu multi-gamma source.          D645300100024 
+METHOD     (ACTIV) The samples were irradiated at a constant      D645300100025 
+            current of 150 nA for a suitable duration and cooled  D645300100026 
+            for about eight hours before measurement.             D645300100027 
+STATUS     (APRVD) Approved by R. Makwana (2026-09-21)            D645300100028 
+           (TABLE,,V.Vashi+,J,RPC,208,110933,2023) Table 3        D645300100029 
+ERR-ANALYS (ERR-T) The total uncertainty was determined from the  D645300100030 
+            quadratic sum of the individual uncertainties.        D645300100031 
+           (ERR-S,,3.) Counting statistics (<=2-3%)               D645300100032 
+           (ERR-1,,3.) Efficiency of the detector (<=3%)          D645300100033 
+           (ERR-2,,0.001) Mass (<=0.001%)                         D645300100034 
+           (ERR-3,,0.5) Decay parameters (<=0.5%)                 D645300100035 
+HISTORY    (20260914C) Paresh Prajapati - AASPP Workshop,2026     D645300100036 
+ENDBIB              34          0                                 D645300100037 
+NOCOMMON             0          0                                 D645300100038 
+ENDSUBENT           37          0                                 D645300199999 
+SUBENT        D6453002   20260914                             D153D645300200001 
+BIB                  3          6                                 D645300200002 
+REACTION   (48-CD-110(P,N)49-IN-110-G,,SIG,,,DERIV)               D645300200003 
+ANALYSIS   The contribution of 111Cd(p,2n)110In was subtracted.   D645300200004 
+            The cross section ratio of 110Cd(p,n)110In and        D645300200005 
+            111Cd(p,2n)110In was estimated using TALYS-1.95.      D645300200006 
+DECAY-DATA (49-IN-110-G,4.92HR,DG,937.478,0.684)                  D645300200007 
+                               DG,657.75,0.98)                    D645300200008 
+ENDBIB               6          0                                 D645300200009 
+NOCOMMON             0          0                                 D645300200010 
+DATA                 4          1                                 D645300200011 
+EN         EN-ERR     DATA       ERR-T                            D645300200012 
+MEV        MEV        MB         MB                               D645300200013 
+      14.14       2.03       139.        10.                      D645300200014 
+ENDDATA              3          0                                 D645300200015 
+ENDSUBENT           14          0                                 D645300299999 
+SUBENT        D6453003   20260914                             D153D645300300001 
+BIB                  2          2                                 D645300300002 
+REACTION   (48-CD-110(P,2N)49-IN-109,,SIG)                        D645300300003 
+DECAY-DATA (49-IN-109-G,4.159HR,DG,203.3,0.742)                   D645300300004 
+ENDBIB               2          0                                 D645300300005 
+NOCOMMON             0          0                                 D645300300006 
+DATA                 4          1                                 D645300300007 
+EN         EN-ERR     DATA       ERR-T                            D645300300008 
+MEV        MEV        MB         MB                               D645300300009 
+      14.14       2.03       242.        15.                      D645300300010 
+ENDDATA              3          0                                 D645300300011 
+ENDSUBENT           10          0                                 D645300399999 
+ENDENTRY             3          0                                 D645399999999 
