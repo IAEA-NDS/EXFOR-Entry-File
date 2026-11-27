@@ -1,0 +1,192 @@
+ENTRY            32938   20260914                             32243293800000001 
+SUBENT        32938001   20260914                             32243293800100001 
+BIB                 14         35                                 3293800100002 
+TITLE      Cross-sections for formation of 73Ga through           3293800100003 
+            natGe(n,x)73Ga reaction induced by d-T neutrons       3293800100004 
+AUTHOR     (Junhua Luo, Long He, Liang Zhou, Li Jiang)            3293800100005 
+INSTITUTE  (3CPRHXU,3CPRNPC)                                      3293800100006 
+           (3CPRCPR) Department of Basic Science, Lanzhou         3293800100007 
+            Institute of Technology, Lanzhou                      3293800100008 
+REFERENCE  (J,RPC,227,112384,2025)                                3293800100009 
+           #doi:10.1016/j.radphyschem.2024.112384                 3293800100010 
+SAMPLE     Each sample was machined with Ge as a Phi = 20 mm      3293800100011 
+            diameter disc (thickness ~1 mm, purity 99.999%).      3293800100012 
+            Five such samples were prepared for neutron           3293800100013 
+            irradiation, each with a mass of about 1.6 g.         3293800100014 
+FACILITY   (NGEN,3CPRNPC) K-400 neutron generator                 3293800100015 
+INC-SOURCE (D-T) The thickness of the tritium-titanium (T-Ti)     3293800100016 
+            target was 2.65 mg/cm2, the current of the incident   3293800100017 
+            deuterium beam causing the nuclear reaction T(d,n)    3293800100018 
+            4He was 240 uA, the average deuterium beam energy was 3293800100019 
+            135 keV, and the neutron yields remained in the about 3293800100020 
+            4 to 5 E10 n/s range.                                 3293800100021 
+INC-SPECT  (EN-RSL-HW) Spread estimated by the distance from      3293800100022 
+            the sample to the target and the solid angle of       3293800100023 
+            the sample.                                           3293800100024 
+METHOD     (ACTIV) The sample was irradiated for 2 h, and cooled  3293800100025 
+            for 1.6 - 2.3 h. A typical spectrum of the measured   3293800100026 
+            germanium sample is cooling time 1.73 h, measurement  3293800100027 
+            live time 996.54 s.                                   3293800100028 
+DETECTOR   (HPGE) A high-purity germanium (HPGe) detector type    3293800100029 
+            from ORTEC (model GEM 60P, crystal diameter: 70.1 mm, 3293800100030 
+            crystal length: 72.3 mm, made in U.S.A.). The energy  3293800100031 
+            resolution of the detector was 1.69 keV at 1332 keV   3293800100032 
+            of 60Co, and its relative efficiency was about 68%.   3293800100033 
+MONITOR    (13-AL-27(N,A)11-NA-24,,SIG)                           3293800100034 
+DECAY-MON  (11-NA-24,14.997HR,DG,1368.6,1.00)                     3293800100035 
+MONIT-REF  (,,3,IRDFF-II,,2020)                                   3293800100036 
+HISTORY    (20260914C) Compiled by Xi Tao (CNDC)                  3293800100037 
+ENDBIB              35          0                                 3293800100038 
+NOCOMMON             0          0                                 3293800100039 
+ENDSUBENT           38          0                                 3293800199999 
+SUBENT        32938002   20260914                             32243293800200001 
+BIB                  4         11                                 3293800200002 
+REACTION   (32-GE-0(N,X)31-GA-73,,SIG)                            3293800200003 
+DECAY-DATA (31-GA-73,4.86HR,DG,297.32,0.798)                      3293800200004 
+ERR-ANALYS (ERR-T) Total uncertainty                              3293800200005 
+           (ERR-S,0.62,0.97) Statistical counts                   3293800200006 
+           (ERR-1,2.,3.) HPGe detection efficiency                3293800200007 
+           (ERR-2) Sample weight                                  3293800200008 
+           (ERR-3,0.4,1.0) Target nucleus abundance               3293800200009 
+           (ERR-4,1.25,7.14) Characteristic ray intensity         3293800200010 
+           (ERR-5,0.1,1.0) Time-dependent quantities              3293800200011 
+           (MONIT-ERR) Standard cross-sections                    3293800200012 
+STATUS     (TABLE,,Junhua Luo+,J,RPC,227,112384,2025) Table 2     3293800200013 
+ENDBIB              11          0                                 3293800200014 
+COMMON               1          3                                 3293800200015 
+ERR-2                                                             3293800200016 
+PER-CENT                                                          3293800200017 
+        0.1                                                       3293800200018 
+ENDCOMMON            3          0                                 3293800200019 
+DATA                 6          5                                 3293800200020 
+EN         EN-RSL-HW  DATA       ERR-T      MONIT      MONIT-ERR  3293800200021 
+MEV        MEV        MB         MB         MB         MB         3293800200022 
+      13.59       0.12       1.90       0.11     125.27       0.693293800200023 
+      13.86       0.15       2.02       0.12     123.60       0.613293800200024 
+      14.13       0.16       2.30       0.14     120.61       0.563293800200025 
+      14.70       0.13       2.89       0.16     112.56       0.433293800200026 
+      14.94       0.02       2.79       0.16     109.00       0.483293800200027 
+ENDDATA              7          0                                 3293800200028 
+ENDSUBENT           27          0                                 3293800299999 
+SUBENT        32938003   20260914                             32243293800300001 
+BIB                  4         11                                 3293800300002 
+REACTION   (32-GE-0(N,X)31-GA-73,,SIG)                            3293800300003 
+DECAY-DATA (31-GA-73,4.86HR,DG,325.70,0.112)                      3293800300004 
+ERR-ANALYS (ERR-T) Total uncertainty                              3293800300005 
+           (ERR-S,4.5,6.4) Statistical counts                     3293800300006 
+           (ERR-1,2.,3.) HPGe detection efficiency                3293800300007 
+           (ERR-2) Sample weight                                  3293800300008 
+           (ERR-3,0.4,1.0) Target nucleus abundance               3293800300009 
+           (ERR-4,1.25,7.14) Characteristic ray intensity         3293800300010 
+           (ERR-5,0.1,1.0) Time-dependent quantities              3293800300011 
+           (MONIT-ERR) Standard cross-sections                    3293800300012 
+STATUS     (TABLE,,Junhua Luo+,J,RPC,227,112384,2025) Table 2     3293800300013 
+ENDBIB              11          0                                 3293800300014 
+COMMON               1          3                                 3293800300015 
+ERR-2                                                             3293800300016 
+PER-CENT                                                          3293800300017 
+        0.1                                                       3293800300018 
+ENDCOMMON            3          0                                 3293800300019 
+DATA                 6          5                                 3293800300020 
+EN         EN-RSL-HW  DATA       ERR-T      MONIT      MONIT-ERR  3293800300021 
+MEV        MEV        MB         MB         MB         MB         3293800300022 
+      13.59       0.12       2.03       0.14     125.27       0.693293800300023 
+      13.86       0.15       1.94       0.15     123.60       0.613293800300024 
+      14.13       0.16       2.18       0.17     120.61       0.563293800300025 
+      14.70       0.13       2.83       0.19     112.56       0.433293800300026 
+      14.94       0.02       2.75       0.18     109.00       0.483293800300027 
+ENDDATA              7          0                                 3293800300028 
+ENDSUBENT           27          0                                 3293800399999 
+SUBENT        32938004   20260914                             32243293800400001 
+BIB                  4         11                                 3293800400002 
+REACTION   (32-GE-0(N,X)31-GA-73,,SIG)                            3293800400003 
+DECAY-DATA (31-GA-73,4.86HR,DG,739.42,0.042)                      3293800400004 
+ERR-ANALYS (ERR-T) Total uncertainty                              3293800400005 
+           (ERR-S,8.96,15.2) Statistical counts                   3293800400006 
+           (ERR-1,2.,3.) HPGe detection efficiency                3293800400007 
+           (ERR-2) Sample weight                                  3293800400008 
+           (ERR-3,0.4,1.0) Target nucleus abundance               3293800400009 
+           (ERR-4,1.25,7.14) Characteristic ray intensity         3293800400010 
+           (ERR-5,0.1,1.0) Time-dependent quantities              3293800400011 
+           (MONIT-ERR) Standard cross-sections                    3293800400012 
+STATUS     (TABLE,,Junhua Luo+,J,RPC,227,112384,2025) Table 2     3293800400013 
+ENDBIB              11          0                                 3293800400014 
+COMMON               1          3                                 3293800400015 
+ERR-2                                                             3293800400016 
+PER-CENT                                                          3293800400017 
+        0.1                                                       3293800400018 
+ENDCOMMON            3          0                                 3293800400019 
+DATA                 6          5                                 3293800400020 
+EN         EN-RSL-HW  DATA       ERR-T      MONIT      MONIT-ERR  3293800400021 
+MEV        MEV        MB         MB         MB         MB         3293800400022 
+      13.59       0.12       1.59       0.27     125.27       0.693293800400023 
+      13.86       0.15       2.05       0.31     123.60       0.613293800400024 
+      14.13       0.16       2.27       0.36     120.61       0.563293800400025 
+      14.70       0.13       2.69       0.39     112.56       0.433293800400026 
+      14.94       0.02       2.79       0.33     109.00       0.483293800400027 
+ENDDATA              7          0                                 3293800400028 
+ENDSUBENT           27          0                                 3293800499999 
+SUBENT        32938005   20260914                             32243293800500001 
+BIB                  4         11                                 3293800500002 
+REACTION   (32-GE-0(N,X)31-GA-73,,SIG)                            3293800500003 
+DECAY-DATA (31-GA-73,4.86HR,DG,1065.1,0.0128)                     3293800500004 
+ERR-ANALYS (ERR-T) Total uncertainty                              3293800500005 
+           (ERR-S,25.3,40.8) Statistical counts                   3293800500006 
+           (ERR-1,2.,3.) HPGe detection efficiency                3293800500007 
+           (ERR-2) Sample weight                                  3293800500008 
+           (ERR-3,0.4,1.0) Target nucleus abundance               3293800500009 
+           (ERR-4,1.25,7.14) Characteristic ray intensity         3293800500010 
+           (ERR-5,0.1,1.0) Time-dependent quantities              3293800500011 
+           (MONIT-ERR) Standard cross-sections                    3293800500012 
+STATUS     (TABLE,,Junhua Luo+,J,RPC,227,112384,2025) Table 2     3293800500013 
+ENDBIB              11          0                                 3293800500014 
+COMMON               1          3                                 3293800500015 
+ERR-2                                                             3293800500016 
+PER-CENT                                                          3293800500017 
+        0.1                                                       3293800500018 
+ENDCOMMON            3          0                                 3293800500019 
+DATA                 6          5                                 3293800500020 
+EN         EN-RSL-HW  DATA       ERR-T      MONIT      MONIT-ERR  3293800500021 
+MEV        MEV        MB         MB         MB         MB         3293800500022 
+      13.59       0.12       1.71       0.71     125.27       0.693293800500023 
+      13.86       0.15       2.35       0.81     123.60       0.613293800500024 
+      14.13       0.16       2.50       0.87     120.61       0.563293800500025 
+      14.70       0.13       2.94       0.86     112.56       0.433293800500026 
+      14.94       0.02       2.77       0.80     109.00       0.483293800500027 
+ENDDATA              7          0                                 3293800500028 
+ENDSUBENT           27          0                                 3293800599999 
+SUBENT        32938006   20260914                             32243293800600001 
+BIB                  3          3                                 3293800600002 
+REACTION   (32-GE-0(N,X)31-GA-73,,SIG,,AV)                        3293800600003 
+ERR-ANALYS (DATA-ERR) Uncertainty from weighted average           3293800600004 
+STATUS     (TABLE,,Junhua Luo+,J,RPC,227,112384,2025) Table 2     3293800600005 
+ENDBIB               3          0                                 3293800600006 
+NOCOMMON             0          0                                 3293800600007 
+DATA                 4          5                                 3293800600008 
+EN         EN-RSL-HW  DATA       DATA-ERR                         3293800600009 
+MEV        MEV        MB         MB                               3293800600010 
+      13.59       0.12       1.91       0.08                      3293800600011 
+      13.86       0.15       2.00       0.09                      3293800600012 
+      14.13       0.16       2.26       0.10                      3293800600013 
+      14.70       0.13       2.85       0.12                      3293800600014 
+      14.94       0.02       2.77       0.11                      3293800600015 
+ENDDATA              7          0                                 3293800600016 
+ENDSUBENT           15          0                                 3293800699999 
+SUBENT        32938007   20260914                             32243293800700001 
+BIB                  3          3                                 3293800700002 
+REACTION   (32-GE-73(N,P)31-GA-73,,SIG)                           3293800700003 
+ERR-ANALYS (DATA-ERR) No information                              3293800700004 
+STATUS     (TABLE,,Junhua Luo+,J,RPC,227,112384,2025) Text P4.    3293800700005 
+ENDBIB               3          0                                 3293800700006 
+NOCOMMON             0          0                                 3293800700007 
+DATA                 4          5                                 3293800700008 
+EN         EN-RSL-HW  DATA       DATA-ERR                         3293800700009 
+MEV        MEV        MB         MB                               3293800700010 
+      13.59       0.12       24.0        1.0                      3293800700011 
+      13.86       0.15       24.7        1.1                      3293800700012 
+      14.13       0.16       27.5        1.2                      3293800700013 
+      14.70       0.13       32.2        1.3                      3293800700014 
+      14.94       0.02       29.7        1.2                      3293800700015 
+ENDDATA              7          0                                 3293800700016 
+ENDSUBENT           15          0                                 3293800799999 
+ENDENTRY             7          0                                 3293899999999 

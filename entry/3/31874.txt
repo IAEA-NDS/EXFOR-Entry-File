@@ -1,0 +1,55 @@
+ENTRY            31874   20260608                             32243187400000001 
+SUBENT        31874001   20260608                             32243187400100001 
+BIB                 11         19                                 3187400100002 
+TITLE      Measurement of neutron capture cross section of the    3187400100003 
+            165Ho(n,gamma)166Ho reaction at 0.0372 eV energy      3187400100004 
+AUTHOR     (A.Dib, N.Belouadah, N.Osmani)                         3187400100005 
+INSTITUTE  (3ALGUHB,3ALGRNB)                                      3187400100006 
+REFERENCE  (J,RCA,114,247,2026)                                   3187400100007 
+           #doi:10.1515/ract-2025-0088                            3187400100008 
+FACILITY   (REAC,3ALGRNB) Es-Salam Research Reactor               3187400100009 
+SAMPLE     A powder sample of holmium oxide (Ho2O3) (99% purity)  3187400100010 
+            was pressed into a pellet (1.12 g, 1.2 cm diameter)   3187400100011 
+            under 5 ton/cm2 pressure. It was placed               3187400100012 
+            between two gold foils (25 um thick, 10 mm diameter,  3187400100013 
+            99% pure) used for neutron flux monitoring.           3187400100014 
+DETECTOR   (HPGE) Detector with a resolution of 1.80 keV at       3187400100015 
+            1,332.5 keV (60Co) and 0.89 keV for 122 keV (57Co).   3187400100016 
+METHOD     (FNB) Pb(200) single crystal                           3187400100017 
+           (ACTIV) Irradiated for 7 h                             3187400100018 
+CORRECTION Corrected for gamma-ray attenuation and geometry       3187400100019 
+STATUS     (TABLE,,A.Dib+,J,RCA,114,247,2026) Table 4             3187400100020 
+HISTORY    (20260608C) VT                                         3187400100021 
+ENDBIB              19          0                                 3187400100022 
+NOCOMMON             0          0                                 3187400100023 
+ENDSUBENT           22          0                                 3187400199999 
+SUBENT        31874002   20260608                             32243187400200001 
+BIB                  6         15                                 3187400200002 
+REACTION   (67-HO-165(N,G)67-HO-166-G,,SIG)                       3187400200003 
+SAMPLE     (67-HO-166,ENR=0.99)                                   3187400200004 
+DECAY-DATA (67-HO-166-G,26.82HR,DG,80.57,0.0660,                  3187400200005 
+                                DG,1379.43,0.0090)                3187400200006 
+MONITOR    (79-AU-197(N,G)79-AU-198,,SIG)                         3187400200007 
+DECAY-MON  (79-AU-198-G,2.695D,DG,411.80,0.9550)                  3187400200008 
+ERR-ANALYS (ERR-T) Total uncertainties      (~5.14%)              3187400200009 
+           (ERR-S) Statistical uncertainty  (1.2%)                3187400200010 
+           (ERR-1) Decay branching ratio    (0.03%)               3187400200011 
+           (ERR-2) Half-life                (0.07%)               3187400200012 
+           (ERR-3) Efficiency calibration   (3%)                  3187400200013 
+           (ERR-4) Sample mass              (0.06%)               3187400200014 
+           (ERR-5) Self-shielding factor    (0.01%)               3187400200015 
+           (ERR-6) Neutron flux, including Au monitor cross       3187400200016 
+            section uncertainty (+/-2 b) corresponds to (4%)      3187400200017 
+ENDBIB              15          0                                 3187400200018 
+COMMON               6          3                                 3187400200019 
+ERR-1      ERR-2      ERR-3      ERR-4      ERR-5      ERR-6      3187400200020 
+PER-CENT   PER-CENT   PER-CENT   PER-CENT   PER-CENT   PER-CENT   3187400200021 
+       0.03       0.07         3.       0.06       0.01         4.3187400200022 
+ENDCOMMON            3          0                                 3187400200023 
+DATA                 5          1                                 3187400200024 
+EN         DATA       ERR-T      ERR-S      MONIT                 3187400200025 
+EV         B          B          PER-CENT   B                     3187400200026 
+     0.0372      52.71        2.7        1.2      81.45           3187400200027 
+ENDDATA              3          0                                 3187400200028 
+ENDSUBENT           27          0                                 3187400299999 
+ENDENTRY             2          0                                 3187499999999 

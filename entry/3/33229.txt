@@ -1,0 +1,96 @@
+ENTRY            33229   20260820                             32243322900000001 
+SUBENT        33229001   20260820                             32243322900100001 
+BIB                 14         44                                 3322900100002 
+TITLE      Neutron-induced cross-section measurements for natSn   3322900100003 
+            and 65Cu isotopes with comprehensive covariance       3322900100004 
+            analysis at 14.96 MeV                                 3322900100005 
+AUTHOR     (S.Sharma, S.Shaw, Vandana, N.L.Singh, M.Mehta,        3322900100006 
+            M.Abhangi, R.Kumar, H.Sharma, S.Vala, R.K.Singh,      3322900100007 
+            R.J.Makwana, R.D.Chauhan, H.Bhuyan, K.Katovsky,       3322900100008 
+            P.Bangotra)                                           3322900100009 
+INSTITUTE  (3INDGND,3INDBDA)                                      3322900100010 
+           (3INDIND) Netaji Subhas University of Technology,      3322900100011 
+            Dwarka, New Delhi                                     3322900100012 
+           (3INDIND) Delhi Skill and Entrepreneurship University, 3322900100013 
+            Dwarka, New Delhi                                     3322900100014 
+           (3INDIND) Homi Bhabha National Institute,              3322900100015 
+            Anushaktinagar, Mumbai                                3322900100016 
+           (3CZRCZR) Brno University of Technology, Brno          3322900100017 
+REFERENCE  (J,RPC,244,113746,2026)                                3322900100018 
+           #doi:10.1016/j.radphyschem.2026.113746                 3322900100019 
+FACILITY   (NGEN,3INDGND) Neutron and Ion Irradiation Facility    3322900100020 
+INC-SOURCE (D-T) A deuterium ion beam of energy 200 keV with beam 3322900100021 
+            current 2.5 mA, average neutron yield                 3322900100022 
+            of 8.35 x 10**9 n/sec.                                3322900100023 
+SAMPLE     The natSn pellet (0.1694 g weight, 0.0102 cm thick,    3322900100024 
+            99.9% purity)                                         3322900100025 
+           The natCu pellet (0.5068 g weight, 0.111 cm thick,     3322900100026 
+            99.5% purity)                                         3322900100027 
+           Al metal foil (0.0834 g weight, 0.025 cm thick)        3322900100028 
+DETECTOR   (HPGE) Detector with a resolution of <=2.1 keV at      3322900100029 
+             1332 keV gamma-ray energy of 60Co.                   3322900100030 
+MONITOR    (13-AL-27(N,A)11-NA-24,,SIG)                           3322900100031 
+DECAY-MON  (11-NA-24,14.95HR,DG,1368.6,0.9999)                    3322900100032 
+CORRECTION Corrected for:                                         3322900100033 
+           . gamma-ray self attenuation,                          3322900100034 
+           . neutron fluctuation factor,                          3322900100035 
+           . geometry correction factor                           3322900100036 
+ERR-ANALYS (ERR-T) The total uncertainty propagated from :        3322900100037 
+           (MONIT-ERR) Monitor cross section                      3322900100038 
+           (ERR-1) Counts under the photo peak                    3322900100039 
+           (ERR-2) Detector efficiency                            3322900100040 
+           (ERR-3) Atomic mass                                    3322900100041 
+           (ERR-4) Half-life                                      3322900100042 
+           (ERR-7) Self-attenuation correction factor             3322900100043 
+           (ERR-8) Geometry correction factor                     3322900100044 
+STATUS     (TABLE,,S.Sharma+,J,RPC,244,113746,2026) Table 5 and 7 3322900100045 
+HISTORY    (20260820C) A.Gandhi                                   3322900100046 
+ENDBIB              44          0                                 3322900100047 
+COMMON               2          3                                 3322900100048 
+MONIT      MONIT-ERR                                              3322900100049 
+MB         PER-CENT                                               3322900100050 
+      108.6       1.27                                            3322900100051 
+ENDCOMMON            3          0                                 3322900100052 
+ENDSUBENT           51          0                                 3322900199999 
+SUBENT        33229002   20260820                             32243322900200001 
+BIB                  3          4                                 3322900200002 
+REACTION   (50-SN-0(N,X)50-SN-117-M,,SIG)                         3322900200003 
+DECAY-DATA (50-SN-117-M,14.00D,DG,158.56,0.864)                   3322900200004 
+METHOD     (ACTIV) Irradiation time 14400 sec;                    3322900200005 
+            Cooling time 8802 sec; Counting time 4416.96 sec.     3322900200006 
+ENDBIB               4          0                                 3322900200007 
+COMMON               6          3                                 3322900200008 
+ERR-1      ERR-2      ERR-3      ERR-4      ERR-7      ERR-8      3322900200009 
+PER-CENT   PER-CENT   PER-CENT   PER-CENT   PER-CENT   PER-CENT   3322900200010 
+       0.60         4.       0.04       0.35       0.26       3.573322900200011 
+ENDCOMMON            3          0                                 3322900200012 
+DATA                 4          1                                 3322900200013 
+EN         EN-RSL-HW  DATA       ERR-T                            3322900200014 
+MEV        MEV        MB         MB                               3322900200015 
+      14.96       0.22     191.78      13.59                      3322900200016 
+ENDDATA              3          0                                 3322900200017 
+ENDSUBENT           16          0                                 3322900299999 
+SUBENT        33229003   20260820                             32243322900300001 
+BIB                  4          6                                 3322900300002 
+REACTION   (29-CU-65(N,P)28-NI-65,,SIG)                           3322900300003 
+DECAY-DATA (28-NI-65,2.51HR,DG,1115.53,0.1543)                    3322900300004 
+METHOD     (ACTIV) Irradiation time 14400 sec;                    3322900300005 
+            Cooling time 3709 sec; Counting time 900.92 sec.      3322900300006 
+ERR-ANALYS (ERR-5) Natural isotopic abundance                     3322900300007 
+           (ERR-6) Gamma-ray abundance                            3322900300008 
+ENDBIB               6          0                                 3322900300009 
+COMMON               8          6                                 3322900300010 
+ERR-1      ERR-2      ERR-3      ERR-4      ERR-5      ERR-6      3322900300011 
+ERR-7      ERR-8                                                  3322900300012 
+PER-CENT   PER-CENT   PER-CENT   PER-CENT   PER-CENT   PER-CENT   3322900300013 
+PER-CENT   PER-CENT                                               3322900300014 
+        1.5        0.9       1.09       0.01       0.15       0.843322900300015 
+       0.11       0.90                                            3322900300016 
+ENDCOMMON            6          0                                 3322900300017 
+DATA                 4          1                                 3322900300018 
+EN         EN-RSL-HW  DATA       ERR-T                            3322900300019 
+MEV        MEV        MB         PER-CENT                         3322900300020 
+      14.96       0.22      21.50       1.11                      3322900300021 
+ENDDATA              3          0                                 3322900300022 
+ENDSUBENT           21          0                                 3322900399999 
+ENDENTRY             3          0                                 3322999999999 

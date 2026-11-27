@@ -1,0 +1,114 @@
+ENTRY            31875   20260608                             32243187500000001 
+SUBENT        31875001   20260608                             32243187500100001 
+BIB                 15         41                                 3187500100002 
+TITLE      Measurement of integral cross sections of some         3187500100003 
+            neutron induced reactions on rubidium at a TRIGA      3187500100004 
+            reactor: comparison with integrated data from         3187500100005 
+            evaluated data libraries                              3187500100006 
+AUTHOR     (M.M.Uddin, M.S.Uddin, R.Khan, K.Naher, M.A.Shariff,   3187500100007 
+            S.M.Hossain, M.O.Rahman, M.S.Basunia, S.M.Qaim)       3187500100008 
+INSTITUTE  (3BANSAV,1USABRK,2GERJUL)                              3187500100009 
+           (3BANBAN) Jahangirnagar University, Savar, Dhaka       3187500100010 
+REFERENCE  (J,RCA,113,437,2025)                                   3187500100011 
+           #doi:10.1515/ract-2025-0019                            3187500100012 
+REL-REF    (O,31733001,M.S.Uddin+,J,RCA,101,613,2013)             3187500100013 
+           Previous measurements of the spectrum-averaged         3187500100014 
+            cross sections for the reactions 115In(n,n')115mIn and3187500100015 
+            113In(n,n')113mIn.                                    3187500100016 
+FACILITY   (REAC,3BANSAV) 3MW TRIGA Mark II reactor               3187500100017 
+INC-SOURCE Dry central thimble (DCT) of the reactor               3187500100018 
+SAMPLE     High purity natRb2CO3 (purity 99%) target in powder    3187500100019 
+            form was pressed into two 10 mm diameter pellets      3187500100020 
+            (300 mg, 1.0 mm; 800 mg, 2.9 mm) under 10 tons and    3187500100021 
+            sealed in polyethylene bags. High-purity In, Ni, and  3187500100022 
+            Au foils (99.9% purity, Goodfellow) were cut into     3187500100023 
+            10 mm discs. The pellet was sandwiched between Ni and 3187500100024 
+            Au foils, used as fast and thermal neutron monitors,  3187500100025 
+            respectively.                                         3187500100026 
+DETECTOR   (HPGE) 20% relative efficiency, 1.9 keV resolution at  3187500100027 
+            1332.6 keV.                                           3187500100028 
+METHOD     (ACTIV) Irradiation time is 10 min.                    3187500100029 
+MONITOR    (28-NI-58(N,P)27-CO-58,,SIG,,SPA)                      3187500100030 
+DECAY-MON  (27-CO-58-G,70.86D,DG,810.7,0.9945)                    3187500100031 
+ERR-ANALYS (ERR-T) Total uncertainty (7-10%)                      3187500100032 
+           (ERR-S,1.2,7.) Counting statistics (1.2-7%)            3187500100033 
+           (ERR-1) Efficiency (4%)                                3187500100034 
+           (ERR-2) Sample preparation (2%)                        3187500100035 
+           (ERR-3,,0.3) Half-life of product (<0.3%)              3187500100036 
+           (ERR-4,0.6,3.0) Gamma-ray intensity (0.6-3.0)          3187500100037 
+           (ERR-5) Sample mass (0.01%)                            3187500100038 
+           (MONIT-ERR) Monitor reaction cross section (6%)        3187500100039 
+STATUS     (APRVD) Approved by M.S.Uddin (2026-05-09)             3187500100040 
+           (TABLE,,M.M.Uddin+,J,RCA,113,437,2025) Table 2         3187500100041 
+           (SUPPL,31733014) Neutron spectrum                      3187500100042 
+HISTORY    (20260608C) VT                                         3187500100043 
+ENDBIB              41          0                                 3187500100044 
+COMMON               6          3                                 3187500100045 
+EN-DUMMY   ERR-1      ERR-2      ERR-5      MONIT      MONIT-ERR  3187500100046 
+MEV        PER-CENT   PER-CENT   PER-CENT   MB         PER-CENT   3187500100047 
+        1.5         4.         2.       0.01       91.2         6.3187500100048 
+ENDCOMMON            3          0                                 3187500100049 
+ENDSUBENT           48          0                                 3187500199999 
+SUBENT        31875002   20260608                             32243187500200001 
+BIB                  2          2                                 3187500200002 
+REACTION   (37-RB-85(N,2N)37-RB-84,,SIG,,SPA)                     3187500200003 
+DECAY-DATA (37-RB-84-G,32.82D,DG,881.60,0.69)                     3187500200004 
+ENDBIB               2          0                                 3187500200005 
+NOCOMMON             0          0                                 3187500200006 
+DATA                 2          1                                 3187500200007 
+DATA       ERR-T                                                  3187500200008 
+MB         MB                                                     3187500200009 
+       0.40       0.04                                            3187500200010 
+ENDDATA              3          0                                 3187500200011 
+ENDSUBENT           10          0                                 3187500299999 
+SUBENT        31875003   20260608                             32243187500300001 
+BIB                  2          3                                 3187500300002 
+REACTION   (37-RB-85(N,P)36-KR-85-M,,SIG,,SPA)                    3187500300003 
+DECAY-DATA (36-KR-85-M,4.480HR,DG,151.20,0.752,                   3187500300004 
+                               DG,304.87,0.140)                   3187500300005 
+ENDBIB               3          0                                 3187500300006 
+NOCOMMON             0          0                                 3187500300007 
+DATA                 2          1                                 3187500300008 
+DATA       ERR-T                                                  3187500300009 
+MB         MB                                                     3187500300010 
+      0.053      0.004                                            3187500300011 
+ENDDATA              3          0                                 3187500300012 
+ENDSUBENT           11          0                                 3187500399999 
+SUBENT        31875004   20260603                             32243187500400001 
+BIB                  2          3                                 3187500400002 
+REACTION   (37-RB-85(N,A)35-BR-82-G,M+,SIG,,SPA)                  3187500400003 
+DECAY-DATA (35-BR-82-G,35.282HR,DG,554.35,0.717,                  3187500400004 
+                              DG,776.51,0.836)                    3187500400005 
+ENDBIB               3          0                                 3187500400006 
+NOCOMMON             0          0                                 3187500400007 
+DATA                 2          1                                 3187500400008 
+DATA       ERR-T                                                  3187500400009 
+MB         MB                                                     3187500400010 
+     0.0056     0.0004                                            3187500400011 
+ENDDATA              3          0                                 3187500400012 
+ENDSUBENT           11          0                                 3187500499999 
+SUBENT        31875005   20260603                             32243187500500001 
+BIB                  2          2                                 3187500500002 
+REACTION   (49-IN-115(N,INL)49-IN-115-M,,SIG,,SPA)                3187500500003 
+DECAY-DATA (49-IN-115-M,4.486HR,DG,336.24,0.459)                  3187500500004 
+ENDBIB               2          0                                 3187500500005 
+NOCOMMON             0          0                                 3187500500006 
+DATA                 2          1                                 3187500500007 
+DATA       ERR-T                                                  3187500500008 
+MB         MB                                                     3187500500009 
+      168.8       11.8                                            3187500500010 
+ENDDATA              3          0                                 3187500500011 
+ENDSUBENT           10          0                                 3187500599999 
+SUBENT        31875006   20260603                             32243187500600001 
+BIB                  2          2                                 3187500600002 
+REACTION   (49-IN-113(N,INL)49-IN-113-M,,SIG,,SPA)                3187500600003 
+DECAY-DATA (49-IN-113-M,99.476MIN,DG,391.69,0.6494)               3187500600004 
+ENDBIB               2          0                                 3187500600005 
+NOCOMMON             0          0                                 3187500600006 
+DATA                 2          1                                 3187500600007 
+DATA       ERR-T                                                  3187500600008 
+MB         MB                                                     3187500600009 
+      137.2       11.0                                            3187500600010 
+ENDDATA              3          0                                 3187500600011 
+ENDSUBENT           10          0                                 3187500699999 
+ENDENTRY             6          0                                 3187599999999 
