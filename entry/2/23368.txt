@@ -1,6 +1,6 @@
-ENTRY            23368   20190606                             22812336800000001 
-SUBENT        23368001   20190606                             22812336800100001 
-BIB                 13         85                                 2336800100002 
+ENTRY            23368   20260223                             23242336800000001 
+SUBENT        23368001   20260223                             23242336800100001 
+BIB                 14         90                                 2336800100002 
 TITLE      Radiative neutron capture on 242Pu in the resonance    2336800100003 
             region at the CERN nTOF-EAR1 facility                 2336800100004 
 AUTHOR     (J.Lerendegui-Marco, C.Guerrero, E.Mendoza,            2336800100005 
@@ -46,49 +46,54 @@ INSTITUTE  (2SPNSEU,2SPNPCM,2GERMNZ,2GERZFK,3CZRCHU,2ZZZCER,      2336800100039
             2GRCIOA,2AUSVIE,2SPNGRU,3INDTRM,2UK HFS,2SWTBAS,      2336800100045 
             3AULCBR)                                              2336800100046 
 REFERENCE  (J,PR/C,97,024605,2018)                                2336800100047 
-           (J,EPJ/CS,146,11045,2017) Prelim. average RP in text   2336800100048 
-REL-REF    (I,,C.Guerrero+,J,EPJ/A,49,27,2013)                    2336800100049 
-            Description of facility, neutron production, moderator2336800100050 
-           (I,,R.Plag+,J,NIM/A,496,425,2003)                      2336800100051 
-            Description of detector                               2336800100052 
-           (I,,S.Marrone+,J,NIM/A,517,389,2004)                   2336800100053 
-            Description on SiMON beam monitor system              2336800100054 
-           (M,,U.Abbondanno+,J,NIM/A,521,454,2004)                2336800100055 
-            Description of detector efficiency determination      2336800100056 
-           (M,,M.Barbagallo+,J,EPJ/A,49,156,2013)                 2336800100057 
-            Description of flux determination procedure           2336800100058 
-FACILITY   (SYNCY,2ZZZCER) CERN nTOF facility.                    2336800100059 
-            Protons (7E+12 protons/pulse, pulse width of 7 nsec)  2336800100060 
-             were accelerated to 20 GeV/c with repetition rate of 2336800100061 
-             0.83 Hz at maximum.                                  2336800100062 
-INC-SOURCE (SPALL) Neutrons were produced in a cylindrical Pb     2336800100063 
-            spallation target (40 cm in length, 60 cm in diameter)2336800100064 
-           Neutrons were moderated by surrounding water layer.    2336800100065 
-           Flux was monitored during measurement by a silicon     2336800100066 
-            based neutron beam monitor (SiMoN) relying on 6Li(n,t)2336800100067 
-            reaction.                                             2336800100068 
-SAMPLE     Seven thin targets (45 mm diam., average areal density 2336800100069 
-            850 ug/cm2) prepared by electrodeposition of 242Pu    2336800100070 
-            (95+/-4 mg) on Al backing (10 um thick) with a 50 nm  2336800100071 
-            Ti coating.                                           2336800100072 
-DETECTOR   (SCIN) Arrays of four C6D6 detectors at 135 deg with   2336800100073 
-            respect to neutron beam direction.                    2336800100074 
-METHOD     (PHWT,TOF) Flight path length of 184 m.                2336800100075 
-MONITOR    (79-AU-197(N,G)79-AU-198,,SIG)                         2336800100076 
-           Absolute normalization to the saturated 4.9 eV capture 2336800100077 
-            resonance of 197Au.                                   2336800100078 
-CORRECTION Background was subtracted by performing the following  2336800100079 
-            additional runs:                                      2336800100080 
-            - dummy sample (a replica without Pu deposits)        2336800100081 
-            - Pb (to assess background caused by gammas in beam)  2336800100082 
-            - no sample                                           2336800100083 
-            - 242Pu sample without beam                           2336800100084 
-            - no sample without beam                              2336800100085 
-HISTORY    (20180225C) On+ED                                      2336800100086 
-           (20190606A) On. Major rev. in 002. 006 added.          2336800100087 
-ENDBIB              85          0                                 2336800100088 
-NOCOMMON             0          0                                 2336800100089 
-ENDSUBENT           88          0                                 2336800199999 
+           #doi:10.1103/PhysRevC.97.024605                        2336800100048 
+           (J,EPJ/A,62,33,2026)                                   2336800100049 
+            CS (0.9-520 keV) and average RP in tables             2336800100050 
+           (J,EPJ/CS,146,11045,2017) Prelim. average RP in text   2336800100051 
+REL-REF    (I,,C.Guerrero+,J,EPJ/A,49,27,2013)                    2336800100052 
+            Description of facility, neutron production, moderator2336800100053 
+           (I,,R.Plag+,J,NIM/A,496,425,2003)                      2336800100054 
+            Description of detector                               2336800100055 
+           (I,,S.Marrone+,J,NIM/A,517,389,2004)                   2336800100056 
+            Description on SiMon beam monitor system              2336800100057 
+           (M,,U.Abbondanno+,J,NIM/A,521,454,2004)                2336800100058 
+            Description of detector efficiency determination      2336800100059 
+           (M,,M.Barbagallo+,J,EPJ/A,49,156,2013)                 2336800100060 
+            Description of flux determination procedure           2336800100061 
+FACILITY   (SYNCY,2ZZZCER) CERN nTOF facility.                    2336800100062 
+            Protons (7E+12 protons/pulse, pulse width of 7 nsec)  2336800100063 
+             were accelerated to 20 GeV/c with repetition rate of 2336800100064 
+             0.83 Hz at maximum.                                  2336800100065 
+INC-SOURCE (SPALL) Neutrons were produced in a cylindrical Pb     2336800100066 
+            spallation target (40 cm in length, 60 cm in diameter)2336800100067 
+           Neutrons were moderated by surrounding water layer.    2336800100068 
+           Flux was monitored during measurement by a silicon     2336800100069 
+            based neutron beam monitor (SiMon) relying on 6Li(n,t)2336800100070 
+            reaction.                                             2336800100071 
+SAMPLE     Seven thin targets (45 mm diam., average areal density 2336800100072 
+            850 ug/cm2) prepared by electrodeposition of 242Pu    2336800100073 
+            (95+/-4 mg) on Al backing (10 um thick) with a 50 nm  2336800100074 
+            Ti coating.                                           2336800100075 
+DETECTOR   (SCIN) Arrays of four C6D6 detectors at 135 deg with   2336800100076 
+            respect to neutron beam direction.                    2336800100077 
+METHOD     (PHWT,TOF) Flight path length of 184 m.                2336800100078 
+MONITOR    (79-AU-197(N,G)79-AU-198,,SIG)                         2336800100079 
+           Absolute normalization to the saturated 4.9 eV capture 2336800100080 
+            resonance of 197Au.                                   2336800100081 
+CORRECTION Background was subtracted by performing the following  2336800100082 
+            additional runs:                                      2336800100083 
+            - dummy sample (a replica without Pu deposits)        2336800100084 
+            - Pb (to assess background caused by gammas in beam)  2336800100085 
+            - no sample                                           2336800100086 
+            - 242Pu sample without beam                           2336800100087 
+            - no sample without beam                              2336800100088 
+STATUS     (APRVD) Proofread by Jorge Lerendegui Marco(2026-02-24)2336800100089 
+HISTORY    (20180225C) On+ED                                      2336800100090 
+           (20190606A) On. Major rev. in 002. 006 added.          2336800100091 
+           (20260223A) On. 007 and 008 added.                     2336800100092 
+ENDBIB              90          0                                 2336800100093 
+NOCOMMON             0          0                                 2336800100094 
+ENDSUBENT           93          0                                 2336800199999 
 SUBENT        23368002   20190606                             22812336800200001 
 BIB                  4         12                                 2336800200002 
 REACTION   (94-PU-242(N,G)94-PU-243,,RYL)                         2336800200003 
@@ -107174,4 +107179,86 @@ ENDBIB           92447          0                                 2336800692450
 NOCOMMON             0          0                                 2336800692451 
 NODATA               0          0                                 2336800692452 
 ENDSUBENT        92451          0                                 2336800699999 
-ENDENTRY             6          0                                 2336899999999 
+SUBENT        23368007   20260223                             23242336800700001 
+BIB                  4         14                                 2336800700002 
+REACTION   (94-PU-242(N,G)94-PU-243,,SIG)                         2336800700003 
+ERR-ANALYS (ERR-S)   Statistical uncertainty                      2336800700004 
+           (ERR-SYS) Total systematic uncertainty                 2336800700005 
+           (ERR-1)         . Normalization yield    (2%)          2336800700006 
+           (ERR-2)         . Target mass            (4%)          2336800700007 
+           (ERR-3,3.,3.5)  . Efficiency         (3-3.5%)          2336800700008 
+           (ERR-4,4.0,6.9) . Dummy            (4.0-6.9%)          2336800700009 
+           (ERR-5,0.1,0.8) . Beam-off         (0.1-0.8%)          2336800700010 
+           (ERR-6)         . In-beam gamma-rays     (3%)          2336800700011 
+           (ERR-7,1.,2.5)  . Scattered neutrons (1-2.5%)          2336800700012 
+           (ERR-8,0.,6.8)  . Fission            (0-6.8%)          2336800700013 
+           (ERR-9,2.,5.)   . Neutron flux         (2-5%)          2336800700014 
+STATUS     (TABLE,,J.Lerendegui-Marco,J,EPJ/A,62,33,2026) Table 9 2336800700015 
+HISTORY    (20260223C) On                                         2336800700016 
+ENDBIB              14          0                                 2336800700017 
+COMMON               3          3                                 2336800700018 
+ERR-1      ERR-2      ERR-6                                       2336800700019 
+PER-CENT   PER-CENT   PER-CENT                                    2336800700020 
+ 2.         4.         3.                                         2336800700021 
+ENDCOMMON            3          0                                 2336800700022 
+DATA                 5         29                                 2336800700023 
+EN-MIN     EN-MAX     DATA       ERR-S      ERR-SYS               2336800700024 
+KEV        KEV        B          PER-CENT   PER-CENT              2336800700025 
+   0.883      1.111    2.85        6.8        8.4                 2336800700026 
+   1.111      1.398    2.71        6.9        8.4                 2336800700027 
+   1.398      1.759    2.01        9.2        8.4                 2336800700028 
+   1.759      2.214    2.03        9.1        8.4                 2336800700029 
+   2.214      2.785    1.66       12.         8.5                 2336800700030 
+   2.785      3.504    1.81        9.6        8.5                 2336800700031 
+   3.504      4.408    1.36       12.         8.5                 2336800700032 
+   4.408      5.544    1.73        9.1        8.5                 2336800700033 
+   5.544      6.973    1.31       14.         8.6                 2336800700034 
+   6.973      8.769    1.09       14.         8.6                 2336800700035 
+   8.769     11.03     1.21       11.         8.7                 2336800700036 
+  11.03      13.86     0.83       16.         9.7                 2336800700037 
+  13.86      17.42     1.07       12.         9.8                 2336800700038 
+  17.42      21.90     0.65       18.         9.9                 2336800700039 
+  21.90      27.51     0.79       13.        10.                  2336800700040 
+  27.51      34.56     0.76       14.        10.                  2336800700041 
+  34.56      43.41     0.68       20.        10.                  2336800700042 
+  43.41      54.50     0.55       16.        10.                  2336800700043 
+  54.50      68.40     0.36       30.        10.                  2336800700044 
+  68.40      85.82     0.29       34.        10.                  2336800700045 
+  85.82     107.6      0.42       34.        10.                  2336800700046 
+ 107.6      134.9      0.245      29.         9.9                 2336800700047 
+ 134.9      169.0      0.170      36.         9.7                 2336800700048 
+ 169.0      211.7      0.148      32.         9.4                 2336800700049 
+ 211.7      264.9      0.150      31.         9.4                 2336800700050 
+ 264.9      331.3      0.219      19.         9.0                 2336800700051 
+ 331.3      414.0      0.109      29.         9.2                 2336800700052 
+ 414.0      516.9      0.151      19.        11.                  2336800700053 
+ 516.9      645.1      0.128      15.        12.                  2336800700054 
+ENDDATA             31          0                                 2336800700055 
+ENDSUBENT           54          0                                 2336800799999 
+SUBENT        23368008   20260223                             23242336800800001 
+BIB                  5          7                                 2336800800002 
+REACTION  1(94-PU-242(N,EL),,STF)                                 2336800800003 
+          2(94-PU-242(N,G),,WID,,AV)                              2336800800004 
+          3(94-PU-242(N,0),,D)                                    2336800800005 
+ANALYSIS   Derived by FITACS code                                 2336800800006 
+ERR-ANALYS (DATA-ERR) No information on the source of uncertainty 2336800800007 
+STATUS     (TABLE,,J.Lerendegui-Marco,J,EPJ/A,62,33,2026) Table 102336800800008 
+HISTORY    (20260223C) On                                         2336800800009 
+ENDBIB               7          0                                 2336800800010 
+NOCOMMON             0          0                                 2336800800011 
+DATA                 9          4                                 2336800800012 
+EN-MIN     EN-MAX     MOMENTUM L DATA      1DATA-ERR  1DATA      22336800800013 
+DATA-ERR  2DATA      3DATA-ERR  3                                 2336800800014 
+KEV        KEV        NO-DIM     NO-DIM     NO-DIM     MILLI-EV   2336800800015 
+MILLI-EV   EV         EV                                          2336800800016 
+ 1.         600.       0.           0.90E-04   0.12E-04 24.1      2336800800017 
+ 2.0        15.8                                                  2336800800018 
+ 1.         600.       1.            2.6E-04    0.3E-04 28.       2336800800019 
+ 3.          5.35                                                 2336800800020 
+ 1.         600.       2.            0.6E-04    0.3E-04 24.1      2336800800021 
+ 2.0         3.30                                                 2336800800022 
+     3.E-03   4.       0.           0.91E-04   0.08E-04 24.8      2336800800023 
+ 0.5        15.8       0.8                                        2336800800024 
+ENDDATA             12          0                                 2336800800025 
+ENDSUBENT           24          0                                 2336800899999 
+ENDENTRY             8          0                                 2336899999999 
