@@ -1,116 +1,127 @@
-ENTRY            M0162   20220425                             M119M0162  0    1 
-SUBENT        M0162001   20220425                             M119M0162  1    1 
-BIB                 12         32                                 M0162  1    2 
-TITLE      Decay characteristics of K-39 giant dipole resonance.  M0162  1    3 
-AUTHOR     (U.R.Arzibekov,A.S.Gabelko,M.Kh.Zhalilov,K.M.Irgashev, M0162  1    4 
-           B.S.Ishkhanov,I.M.Piskarev)                            M0162  1    5 
-REFERENCE  (J,IZV,51,(1),134,1987)                                M0162  1    6 
-           (J,BAS,51,(1),124,1987)                                M0162  1    7 
-            English translation of IZV,51,(1),134,1987.           M0162  1    8 
-INSTITUTE  (4RUSMOS)                                              M0162  1    9 
-FACILITY   (BETAT,4RUSMOS)                                        M0162  1   10 
-INC-SOURCE (BRST)                                                 M0162  1   11 
-METHOD     (EXTB,SITA)                                            M0162  1   12 
-DETECTOR   (GELI) 100-cm3 GE(LI) detector.                        M0162  1   13 
-ERR-ANALYS (ERR-S) Statistical errors are given.                  M0162  1   14 
-COMMENT    Measured gamma-spectra   from   K-39(g,pg')Ar-38  and  M0162  1   15 
-            K-39(g,ng')K-38 reactions induced by  bremsstrahlung  M0162  1   16 
-            gamma-quanta with 32 MeV end-point energy.            M0162  1   17 
-           Integrated cross sections of  photonucleon  reactions  M0162  1   18 
-            on  K-39  with formation of final nuclei in separate  M0162  1   19 
-            states were determined based on an analysis  of  the  M0162  1   20 
-            experimental data.                                    M0162  1   21 
-           It is found that  for  this  nuclei  the  semi-direct  M0162  1   22 
-            decay  probability  for GDR in the (gamma,p) channel  M0162  1   23 
-            amounts to 0.46 - 0.56 and the (gamma,n) it is 0.95.  M0162  1   24 
-STATUS     (APRVD) By A.S.Gabelko.                                M0162  1   25 
-           The data in form of the tables were received           M0162  1   26 
-            from the authors.                                     M0162  1   27 
-HISTORY    (19870619C)                                            M0162  1   28 
-           (19910202A) Corrected by V.Varlamov, V.Mclane.         M0162  1   29 
-           (20140716A) Corrected  by  V.Varlamov:   REFERENCE,    M0162  1   30 
-            FACILITY, STATUS, BRS -> BRA, dates, lowercase.       M0162  1   31 
-           (20220124U) Corrected by V.Varlamov: PART-DET, COMMENT M0162  1   32 
-            in SUBENTs 002, 003, STATUS.                          M0162  1   33 
-           (20220425U) Corrected by V.Varlamov: REACTION.         M0162  1   34 
-ENDBIB              32          0                                 M0162  1   35 
-COMMON               2          3                                 M0162  1   36 
-ANG        EN-MAX                                                 M0162  1   37 
-ADEG       MEV                                                    M0162  1   38 
-   140.        32.                                                M0162  1   39 
-ENDCOMMON            3          0                                 M0162  1   40 
-ENDSUBENT           39          0                                 M0162  199999 
-SUBENT        M0162002   20220425                             M119M0162  2    1 
-BIB                  4         12                                 M0162  2    2 
-REACTION   (19-K-39(G,P)18-AR-38,PAR,INT/DA,G,BRA,DERIV)          M0162  2    3 
-           Angle dependent integrated cross section.              M0162  2    4 
-STATUS     (TABLE) Data presented in table 1 of                   M0162  2    5 
-            Bull.Russ.Acad.Sci.:Phys.,51(1987)124.                M0162  2    6 
-COMMENT    Determination  of  the  nature  of  gamma line, i.e.   M0162  2    7 
-            identification of transitions between levels of the   M0162  2    8 
-            final nuclei leading to appearance of maxima in the   M0162  2    9 
-            spectrum,   was   achieved   taking   into  account   M0162  2   10 
-            information as cascade gamma transitions.             M0162  2   11 
-HISTORY    (20140716A) Corrected by V.Varlamov: BRS -> BRA.       M0162  2   12 
-           (20220124U) Corrected by V.Varlamov: COMMENT, STATUS.  M0162  2   13 
-           (20220425A) Corrected by V.Varlamov: REACTION.         M0162  2   14 
-ENDBIB              12          0                                 M0162  2   15 
-NOCOMMON             0          0                                 M0162  2   16 
-DATA                 3         10                                 M0162  2   17 
-E-LVL      DATA       ERR-S                                       M0162  2   18 
-MEV        MB*MEV/SR  MB*MEV/SR                                   M0162  2   19 
-     2.17        5.77       0.30                                  M0162  2   20 
-     3.38        0.65       0.25                                  M0162  2   21 
-     3.81        1.66       0.30                                  M0162  2   22 
-     3.94        1.14       0.20                                  M0162  2   23 
-     4.57        2.87       0.70                                  M0162  2   24 
-     4.88        0.80       0.10                                  M0162  2   25 
-     5.16        1.58       0.40                                  M0162  2   26 
-     5.35        0.91       0.36                                  M0162  2   27 
-     5.51        0.50       0.20                                  M0162  2   28 
-     5.55        2.38       0.50                                  M0162  2   29 
-ENDDATA             12          0                                 M0162  2   30 
-ENDSUBENT           29          0                                 M0162  299999 
-SUBENT        M0162003   20220425                             M119M0162  3    1 
-BIB                  4         12                                 M0162  3    2 
-REACTION   (19-K-39(G,N)19-K-38,PAR,INT/DA,G,BRA,DERIV)           M0162  3    3 
-           Angle dependent integrated cross section.              M0162  3    4 
-STATUS     (TABLE) Data presented in table 1 of                   M0162  3    5 
-            Bull.Russ.Acad.Sci.:Phys.,51(1987)124.                M0162  3    6 
-COMMENT    Determination  of  the  nature  of  gamma line, i.e.   M0162  3    7 
-            identification of transitions between levels of the   M0162  3    8 
-            final nuclei leading to appearance of maxima in the   M0162  3    9 
-            spectrum,   was   achieved   taking   into  account   M0162  3   10 
-            information as cascade gamma transitions.             M0162  3   11 
-HISTORY    (20140716A) Corrected by V.Varlamov: BRS -> BRA.       M0162  3   12 
-           (20220124U) Corrected by V.Varlamov: COMMENT, STATUS.  M0162  3   13 
-           (20220425A) Corrected by V.Varlamov: REACTION.         M0162  3   14 
-ENDBIB              12          0                                 M0162  3   15 
-NOCOMMON             0          0                                 M0162  3   16 
-DATA                 3          4                                 M0162  3   17 
-E-LVL      DATA       ERR-S                                       M0162  3   18 
-MEV        MB*MEV/SR  MB*MEV/SR                                   M0162  3   19 
-     1.70       0.75       0.10                                   M0162  3   20 
-     2.40       3.40       0.50                                   M0162  3   21 
-     2.65       0.73       0.20                                   M0162  3   22 
-     3.43       1.24       0.40                                   M0162  3   23 
-ENDDATA              6          0                                 M0162  3   24 
-ENDSUBENT           23          0                                 M0162  399999 
-SUBENT        M0162004   20220425                             M119M0162  4    1 
-BIB                  3          7                                 M0162  4    2 
-REACTION   (19-K-39(G,A)17-CL-35,PAR,INT/DA,G,BRA,DERIV)          M0162  4    3 
-           Angle dependent integrated cross section.              M0162  4    4 
-STATUS     (TABLE) Data presented in table 1 of                   M0162  4    5 
-            Bull.Russ.Acad.Sci.:Phys.,51(1987)124.                M0162  4    6 
-HISTORY    (20140716A) Corrected by V.Varlamov: BRS -> BRA.       M0162  4    7 
-           (20220124U) Corrected by V.Varlamov: STATUS.           M0162  4    8 
-           (20220425A) Corrected by V.Varlamov: REACTION.         M0162  4    9 
-ENDBIB               7          0                                 M0162  4   10 
-NOCOMMON             0          0                                 M0162  4   11 
-DATA                 3          1                                 M0162  4   12 
-E-LVL      DATA       ERR-S                                       M0162  4   13 
-MEV        MB*MEV/SR  MB*MEV/SR                                   M0162  4   14 
-     1.76       1.55       0.40                                   M0162  4   15 
-ENDDATA              3          0                                 M0162  4   16 
-ENDSUBENT           15          0                                 M0162  499999 
+ENTRY            M0162   20261016                             M149M0162  0    1 
+SUBENT        M0162001   20261016                             M149M0162  1    1 
+BIB                 13         41                                 M0162  1    2 
+TITLE      Decay characteristics of the giant dipole resonance    M0162  1    3 
+            in K-39.                                              M0162  1    4 
+AUTHOR     (U.R.Arzibekov,A.S.Gabelko,M.Kh.Zhalilov,K.M.Irgashev, M0162  1    5 
+           B.S.Ishkhanov,I.M.Kapitonov,I.M.Piskarev)              M0162  1    6 
+REFERENCE  (J,BAS,51,124,1987)                                    M0162  1    7 
+            English translation of IZV,51,134,1987.               M0162  1    8 
+           (J,IZV,51,134,1987)                                    M0162  1    9 
+INSTITUTE  (4RUSMOS)                                              M0162  1   10 
+FACILITY   (BETAT,4RUSMOS)                                        M0162  1   11 
+INC-SOURCE (BRST)                                                 M0162  1   12 
+METHOD     (EXTB,SITA)                                            M0162  1   13 
+DETECTOR   (GELI) 100-cm3 GE(LI) detector.                        M0162  1   14 
+PART-DET   (G) Gamma detection at 140 deg.                        M0162  1   15 
+ERR-ANALYS (ERR-S) Statistical errors are given.                  M0162  1   16 
+COMMENT    Measured gamma-spectra   from   K-39(g,pg')Ar-38  and  M0162  1   17 
+            K-39(g,ng')K-38 reactions induced by  bremsstrahlung  M0162  1   18 
+            gamma-quanta with 32 MeV end-point energy.            M0162  1   19 
+           Integrated cross sections of  photonucleon  reactions  M0162  1   20 
+            on  K-39  with formation of final nuclei in separate  M0162  1   21 
+            states were determined based on an analysis  of  the  M0162  1   22 
+            experimental data.                                    M0162  1   23 
+           It is found that  for  this  nuclei  the  semi-direct  M0162  1   24 
+            decay  probability  for GDR in the (gamma,p) channel  M0162  1   25 
+            amounts to 0.46 - 0.56 and the (gamma,n) it is 0.95.  M0162  1   26 
+           Determination  of  the  nature  of  gamma line, i.e.   M0162  1   27 
+            identification of transitions between levels of the   M0162  1   28 
+            final nuclei leading to appearance of maxima in the   M0162  1   29 
+            spectrum,   was   achieved   taking   into  account   M0162  1   30 
+            information as cascade gamma transitions.             M0162  1   31 
+STATUS     (APRVD) By A.S.Gabelko.                                M0162  1   32 
+           The data in form of the tables were received           M0162  1   33 
+            from the authors.                                     M0162  1   34 
+HISTORY    (19870619C)                                            M0162  1   35 
+           (19910202A) Corrected by V.Varlamov, V.Mclane.         M0162  1   36 
+           (20140716A) Corrected  by  V.Varlamov:   REFERENCE,    M0162  1   37 
+            FACILITY, STATUS, BRS -> BRA, dates, lowercase.       M0162  1   38 
+           (20220124U) Corrected by V.Varlamov: PART-DET, COMMENT M0162  1   39 
+            in SUBENTs 002, 003, STATUS.                          M0162  1   40 
+           (20220425U) Corrected by V.Varlamov: REACTION.         M0162  1   41 
+           (20261016A) Corrected by V.Varlamov: TITLE, AUTHOR,    M0162  1   42 
+            REFERENCE, PART-DET, COMMENT, REACTION, DATA, STATUS. M0162  1   43 
+ENDBIB              41          0                                 M0162  1   44 
+COMMON               2          3                                 M0162  1   45 
+ANG        EN-MAX                                                 M0162  1   46 
+ADEG       MEV                                                    M0162  1   47 
+   140.        32.                                                M0162  1   48 
+ENDCOMMON            3          0                                 M0162  1   49 
+ENDSUBENT           48          0                                 M0162  199999 
+SUBENT        M0162002   20261016                             M149M0162  2    1 
+BIB                  3         11                                 M0162  2    2 
+REACTION   (19-K-39(G,P)18-AR-38,PAR,INT/DA,G,BRA/MSC)            M0162  2    3 
+           Integrated cross section for 140 deg gammas            M0162  2    4 
+            deexcitating the initially formed 38Ar to its final   M0162  2    5 
+            level.                                                M0162  2    6 
+STATUS     (TABLE,,U.R.Arzibekov+,J,BAS,51,124,1987)              M0162  2    7 
+            Data presented in table 1.                            M0162  2    8 
+HISTORY    (20140716A) Corrected by V.Varlamov: BRS -> BRA.       M0162  2    9 
+           (20220124U) Corrected by V.Varlamov: COMMENT, STATUS.  M0162  2   10 
+           (20220425A) Corrected by V.Varlamov: REACTION.         M0162  2   11 
+           (20261016A) Corrected by V.Varlamov: REACTION,         M0162  2   12 
+            DATA (E-LVL-FIN), STATUS.                             M0162  2   13 
+ENDBIB              11          0                                 M0162  2   14 
+NOCOMMON             0          0                                 M0162  2   15 
+DATA                 3         10                                 M0162  2   16 
+E-LVL-FIN  DATA       ERR-S                                       M0162  2   17 
+MEV        MB*MEV/SR  MB*MEV/SR                                   M0162  2   18 
+     2.17        5.77       0.30                                  M0162  2   19 
+     3.38        0.65       0.25                                  M0162  2   20 
+     3.81        1.66       0.30                                  M0162  2   21 
+     3.94        1.14       0.20                                  M0162  2   22 
+     4.57        2.87       0.70                                  M0162  2   23 
+     4.88        0.80       0.10                                  M0162  2   24 
+     5.16        1.58       0.40                                  M0162  2   25 
+     5.35        0.91       0.36                                  M0162  2   26 
+     5.51        0.50       0.20                                  M0162  2   27 
+     5.55        2.38       0.50                                  M0162  2   28 
+ENDDATA             12          0                                 M0162  2   29 
+ENDSUBENT           28          0                                 M0162  299999 
+SUBENT        M0162003   20261016                             M149M0162  3    1 
+BIB                  3         11                                 M0162  3    2 
+REACTION   (19-K-39(G,N)19-K-38,PAR,INT/DA,G,BRA/MSC)             M0162  3    3 
+           Integrated cross section for 140 deg gammas            M0162  3    4 
+            deexcitating the initially formed 38K to its final    M0162  3    5 
+            level.                                                M0162  3    6 
+STATUS     (TABLE,,U.R.Arzibekov+,J,BAS,51,124,1987)              M0162  3    7 
+            Data presented in table 1.                            M0162  3    8 
+HISTORY    (20140716A) Corrected by V.Varlamov: BRS -> BRA.       M0162  3    9 
+           (20220124U) Corrected by V.Varlamov: COMMENT, STATUS.  M0162  3   10 
+           (20220425A) Corrected by V.Varlamov: REACTION.         M0162  3   11 
+           (20261016A) Corrected by V.Varlamov: REACTION,         M0162  3   12 
+            DATA (E-LVL-FIN), STATUS.                             M0162  3   13 
+ENDBIB              11          0                                 M0162  3   14 
+NOCOMMON             0          0                                 M0162  3   15 
+DATA                 3          4                                 M0162  3   16 
+E-LVL-FIN  DATA       ERR-S                                       M0162  3   17 
+MEV        MB*MEV/SR  MB*MEV/SR                                   M0162  3   18 
+     1.70       0.75       0.10                                   M0162  3   19 
+     2.40       3.40       0.50                                   M0162  3   20 
+     2.65       0.73       0.20                                   M0162  3   21 
+     3.43       1.24       0.40                                   M0162  3   22 
+ENDDATA              6          0                                 M0162  3   23 
+ENDSUBENT           22          0                                 M0162  399999 
+SUBENT        M0162004   20261016                             M149M0162  4    1 
+BIB                  3         11                                 M0162  4    2 
+REACTION   (19-K-39(G,A)17-CL-35,PAR,INT/DA,G,BRA/MSC)            M0162  4    3 
+           Integrated cross section for 140 deg gammas            M0162  4    4 
+            deexcitating the initially formed 35Cl to its final   M0162  4    5 
+            level.                                                M0162  4    6 
+STATUS     (TABLE,,U.R.Arzibekov+,J,BAS,51,124,1987)              M0162  4    7 
+            Data presented in table 1.                            M0162  4    8 
+HISTORY    (20140716A) Corrected by V.Varlamov: BRS -> BRA.       M0162  4    9 
+           (20220124U) Corrected by V.Varlamov: STATUS.           M0162  4   10 
+           (20220425A) Corrected by V.Varlamov: REACTION.         M0162  4   11 
+           (20261016A) Corrected by V.Varlamov: REACTION,         M0162  4   12 
+            DATA (E-LVL-FIN), STATUS.                             M0162  4   13 
+ENDBIB              11          0                                 M0162  4   14 
+NOCOMMON             0          0                                 M0162  4   15 
+DATA                 3          1                                 M0162  4   16 
+E-LVL-FIN  DATA       ERR-S                                       M0162  4   17 
+MEV        MB*MEV/SR  MB*MEV/SR                                   M0162  4   18 
+     1.76       1.55       0.40                                   M0162  4   19 
+ENDDATA              3          0                                 M0162  4   20 
+ENDSUBENT           19          0                                 M0162  499999 
 ENDENTRY             4          0                                 M016299999999 

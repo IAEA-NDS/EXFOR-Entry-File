@@ -1,96 +1,109 @@
-ENTRY            M0291   20220201                             M119M0291  0    1 
-SUBENT        M0291001   20220201                             M119M0291  1    1 
-BIB                 12         30                                 M0291  1    2 
-TITLE      Partial channels in the reaction 31p(gamma,x gamma').  M0291  1    3 
+ENTRY            M0291   20261016                             M149M0291  0    1 
+SUBENT        M0291001   20261016                             M149M0291  1    1 
+BIB                 13         33                                 M0291  1    2 
+TITLE      Partial channels of the reaction 31p(gamma,x gamma').  M0291  1    3 
 AUTHOR     (U.R.Arzibekov,A.S.Gabelko,M.Kh.Zhalilov,K.M.Irgashev, M0291  1    4 
            B.S.Ishkhanov,I.M.Kapitonov)                           M0291  1    5 
-REFERENCE  (J,YF,45,907,1987)                                     M0291  1    6 
-           (J,SNP,45,562,1987)                                    M0291  1    7 
-            English translation of YF,45,907,1987.                M0291  1    8 
+REFERENCE  (J,SNP,45,562,1987)                                    M0291  1    6 
+            English translation of YF,45,907,1987.                M0291  1    7 
+           (J,YF,45,907,1987)                                     M0291  1    8 
 INSTITUTE  (4RUSMOS)                                              M0291  1    9 
 FACILITY   (BETAT,4RUSMOS)                                        M0291  1   10 
 METHOD     (EXTB,SITA)                                            M0291  1   11 
 DETECTOR   (GELI) 100cm**3                                        M0291  1   12 
-INC-SOURCE (BRST)                                                 M0291  1   13 
-ERR-ANALYS (ERR-S) Statistical errors are presented.              M0291  1   14 
-COMMENT    The gamma-ray spectra from the reactions 31P(g,pg)30S  M0291  1   15 
-            and 31P(g,ng)30P have been measured by means of a     M0291  1   16 
-            100-cm**3 Ge(Li) detector.  The incident gamma-quanta M0291  1   17 
-            from the bremsstrahlung beam with an end-point energy M0291  1   18 
-            of 32 MeV were used.  The integral partial cross      M0291  1   19 
-            sections are obtained for the population of separate  M0291  1   20 
-            states of the final nuclei 30P and 30S.  The results  M0291  1   21 
-            are interpreted by making use of the state population M0291  1   22 
-            data from one-nucleon-transfer reactions.             M0291  1   23 
-STATUS     (APRVD) By A.S.Gabelko.                                M0291  1   24 
-HISTORY    (19880803C)                                            M0291  1   25 
-           (19910202A) Corrected by V.Varlamov, V.Mclane.         M0291  1   26 
-           (19981116A) Corrected by V.Varlamov: ANG added to      M0291  1   27 
-            COMMON section.                                       M0291  1   28 
-           (20121001A) Corrected by V.Varlamov: dates, TITLE,     M0291  1   29 
-            INSTITUTE, REFERENCE, FLAG in SUBENT 002, lowercase.  M0291  1   30 
-           (20220201A) Corrected by V.Varlamov: EN-SEC, STATUS,   M0291  1   31 
-            DATA in SUBENT 003.                                   M0291  1   32 
-ENDBIB              30          0                                 M0291  1   33 
-COMMON               2          3                                 M0291  1   34 
-EN-MAX     ANG                                                    M0291  1   35 
-MEV        ADEG                                                   M0291  1   36 
- 32.         140.                                                 M0291  1   37 
-ENDCOMMON            3          0                                 M0291  1   38 
-ENDSUBENT           37          0                                 M0291  199999 
-SUBENT        M0291002   20220201                             M119M0291  2    1 
-BIB                  3          4                                 M0291  2    2 
-REACTION   (15-P-31(G,P)14-SI-30,PAR,INT/DA,G,BRA)                M0291  2    3 
-STATUS     (TABLE) Data from authors presented in Table 1         M0291  2    4 
-            of Sov.Nucl.Phys.,45(1987)562.                        M0291  2    5 
-HISTORY    (20220201U) Corrected by V.Varlamov: EN-SEC, STATUS.   M0291  2    6 
-ENDBIB               4          0                                 M0291  2    7 
-NOCOMMON             0          0                                 M0291  2    8 
-DATA                 3         16                                 M0291  2    9 
-E-LVL      DATA       ERR-S                                       M0291  2   10 
-MEV        MB*MEV/SR  MB*MEV/SR                                   M0291  2   11 
-     2.24      8.0        1.0                                     M0291  2   12 
-     3.50      4.7        0.9                                     M0291  2   13 
-     3.77      1.0        0.2                                     M0291  2   14 
-     4.81      1.5        0.4                                     M0291  2   15 
-     4.83      0.88       0.20                                    M0291  2   16 
-     5.23      0.56       0.20                                    M0291  2   17 
-     5.28      0.48       0.20                                    M0291  2   18 
-     5.37      0.24       0.10                                    M0291  2   19 
-     5.49      1.48       0.35                                    M0291  2   20 
-     5.61      1.22       0.35                                    M0291  2   21 
-     6.54      0.46       0.14                                    M0291  2   22 
-     6.87      0.90       0.12                                    M0291  2   23 
-     7.26      0.9        0.3                                     M0291  2   24 
-     7.63      0.39       0.15                                    M0291  2   25 
-     7.67      0.18       0.05                                    M0291  2   26 
-     8.90      1.1        0.6                                     M0291  2   27 
-ENDDATA             18          0                                 M0291  2   28 
-ENDSUBENT           27          0                                 M0291  299999 
-SUBENT        M0291003   20220201                             M119M0291  3    1 
-BIB                  3          5                                 M0291  3    2 
-REACTION   (15-P-31(G,N)15-P-30,PAR,INT/DA,G,BRA)                 M0291  3    3 
-STATUS     (TABLE) Data from authors presented in Table 1         M0291  3    4 
-            of Sov.Nucl.Phys.,45(1987)562.                        M0291  3    5 
-HISTORY    (20220201A) Corrected by V.Varlamov: EN-SEC, FLAG      M0291  3    6 
-            deleted, DATA, STATUS.                                M0291  3    7 
-ENDBIB               5          0                                 M0291  3    8 
-NOCOMMON             0          0                                 M0291  3    9 
-DATA                 5         12                                 M0291  3   10 
-E-LVL      DATA       ERR-S      DATA-MIN   DATA-MAX              M0291  3   11 
-MEV        MB*MEV/SR  MB*MEV/SR  MB*MEV/SR  MB*MEV/SR             M0291  3   12 
-     1.45       1.92       0.90                                   M0291  3   13 
-     1.97       3.5        0.7                                    M0291  3   14 
-     2.54       0.93       0.30                                   M0291  3   15 
-     2.72                            .18        .61               M0291  3   16 
-     2.94       0.66       0.26                                   M0291  3   17 
-     3.02       0.54       0.14                                   M0291  3   18 
-     3.83       0.9        0.3                                    M0291  3   19 
-     4.18       0.64       0.21                                   M0291  3   20 
-     4.42       0.24       0.10                                   M0291  3   21 
-     4.50       0.28       0.10                                   M0291  3   22 
-     4.74       0.66       0.12                                   M0291  3   23 
-     5.51       0.27       0.10                                   M0291  3   24 
-ENDDATA             14          0                                 M0291  3   25 
-ENDSUBENT           24          0                                 M0291  399999 
+PART-DET   (G) Gamma detection at 140 deg.                        M0291  1   13 
+INC-SOURCE (BRST)                                                 M0291  1   14 
+ERR-ANALYS (ERR-S) Statistical errors are presented.              M0291  1   15 
+COMMENT    The gamma-ray spectra from the reactions 31P(g,pg)30S  M0291  1   16 
+            and 31P(g,ng)30P have been measured by means of a     M0291  1   17 
+            100-cm**3 Ge(Li) detector.  The incident gamma-quanta M0291  1   18 
+            from the bremsstrahlung beam with an end-point energy M0291  1   19 
+            of 32 MeV were used.  The integral partial cross      M0291  1   20 
+            sections are obtained for the population of separate  M0291  1   21 
+            states of the final nuclei 30P and 30S.  The results  M0291  1   22 
+            are interpreted by making use of the state population M0291  1   23 
+            data from one-nucleon-transfer reactions.             M0291  1   24 
+STATUS     (APRVD) By A.S.Gabelko.                                M0291  1   25 
+HISTORY    (19880803C)                                            M0291  1   26 
+           (19910202A) Corrected by V.Varlamov, V.Mclane.         M0291  1   27 
+           (19981116A) Corrected by V.Varlamov: ANG added to      M0291  1   28 
+            COMMON section.                                       M0291  1   29 
+           (20121001A) Corrected by V.Varlamov: dates, TITLE,     M0291  1   30 
+            INSTITUTE, REFERENCE, FLAG in SUBENT 002, lowercase.  M0291  1   31 
+           (20220201A) Corrected by V.Varlamov: EN-SEC, STATUS,   M0291  1   32 
+            DATA in SUBENT 003.                                   M0291  1   33 
+           (20261016A) Corrected by V.Varlamov: TITLE, REFERENCE, M0291  1   34 
+            PART-DET, REACTION, DATA, STATUS.                     M0291  1   35 
+ENDBIB              33          0                                 M0291  1   36 
+COMMON               2          3                                 M0291  1   37 
+EN-MAX     ANG                                                    M0291  1   38 
+MEV        ADEG                                                   M0291  1   39 
+ 32.         140.                                                 M0291  1   40 
+ENDCOMMON            3          0                                 M0291  1   41 
+ENDSUBENT           40          0                                 M0291  199999 
+SUBENT        M0291002   20261016                             M149M0291  2    1 
+BIB                  3          9                                 M0291  2    2 
+REACTION   (15-P-31(G,P)14-SI-30,PAR,INT/DA,G,BRA/MSC)            M0291  2    3 
+           Integrated cross section for 140 deg gammas            M0291  2    4 
+            deexcitating the initially formed 30Si to its final   M0291  2    5 
+            level.                                                M0291  2    6 
+STATUS     (TABLE,,U.R.Arzibekov+,J,SNP,45,562,1987)              M0291  2    7 
+            Data presented in Table 1.                            M0291  2    8 
+HISTORY    (20220201U) Corrected by V.Varlamov: EN-SEC, STATUS.   M0291  2    9 
+           (20261016A) Corrected by V.Varlamov: REACTION,         M0291  2   10 
+            DATA (E-LVL-FIN), STATUS.                             M0291  2   11 
+ENDBIB               9          0                                 M0291  2   12 
+NOCOMMON             0          0                                 M0291  2   13 
+DATA                 3         16                                 M0291  2   14 
+E-LVL-FIN  DATA       ERR-S                                       M0291  2   15 
+MEV        MB*MEV/SR  MB*MEV/SR                                   M0291  2   16 
+     2.24      8.0        1.0                                     M0291  2   17 
+     3.50      4.7        0.9                                     M0291  2   18 
+     3.77      1.0        0.2                                     M0291  2   19 
+     4.81      1.5        0.4                                     M0291  2   20 
+     4.83      0.88       0.20                                    M0291  2   21 
+     5.23      0.56       0.20                                    M0291  2   22 
+     5.28      0.48       0.20                                    M0291  2   23 
+     5.37      0.24       0.10                                    M0291  2   24 
+     5.49      1.48       0.35                                    M0291  2   25 
+     5.61      1.22       0.35                                    M0291  2   26 
+     6.54      0.46       0.14                                    M0291  2   27 
+     6.87      0.90       0.12                                    M0291  2   28 
+     7.26      0.9        0.3                                     M0291  2   29 
+     7.63      0.39       0.15                                    M0291  2   30 
+     7.67      0.18       0.05                                    M0291  2   31 
+     8.90      1.1        0.6                                     M0291  2   32 
+ENDDATA             18          0                                 M0291  2   33 
+ENDSUBENT           32          0                                 M0291  299999 
+SUBENT        M0291003   20261016                             M149M0291  3    1 
+BIB                  3         10                                 M0291  3    2 
+REACTION   (15-P-31(G,N)15-P-30,PAR,INT/DA,G,BRA/MSC)             M0291  3    3 
+           Integrated cross section for 140 deg gammas            M0291  3    4 
+            deexcitating the initially formed 30P to its final    M0291  3    5 
+            level.                                                M0291  3    6 
+STATUS     (TABLE,,U.R.Arzibekov+,J,SNP,45,562,1987)              M0291  3    7 
+            Data presented in Table 1.                            M0291  3    8 
+HISTORY    (20220201A) Corrected by V.Varlamov: EN-SEC, FLAG      M0291  3    9 
+            deleted, DATA, STATUS.                                M0291  3   10 
+           (20261016A) Corrected by V.Varlamov: REACTION,         M0291  3   11 
+            DATA (E-LVL-FIN), STATUS.                             M0291  3   12 
+ENDBIB              10          0                                 M0291  3   13 
+NOCOMMON             0          0                                 M0291  3   14 
+DATA                 5         12                                 M0291  3   15 
+E-LVL-FIN  DATA       ERR-S      DATA-MIN   DATA-MAX              M0291  3   16 
+MEV        MB*MEV/SR  MB*MEV/SR  MB*MEV/SR  MB*MEV/SR             M0291  3   17 
+     1.45       1.92       0.90                                   M0291  3   18 
+     1.97       3.5        0.7                                    M0291  3   19 
+     2.54       0.93       0.30                                   M0291  3   20 
+     2.72                            .18        .61               M0291  3   21 
+     2.94       0.66       0.26                                   M0291  3   22 
+     3.02       0.54       0.14                                   M0291  3   23 
+     3.83       0.9        0.3                                    M0291  3   24 
+     4.18       0.64       0.21                                   M0291  3   25 
+     4.42       0.24       0.10                                   M0291  3   26 
+     4.50       0.28       0.10                                   M0291  3   27 
+     4.74       0.66       0.12                                   M0291  3   28 
+     5.51       0.27       0.10                                   M0291  3   29 
+ENDDATA             14          0                                 M0291  3   30 
+ENDSUBENT           29          0                                 M0291  399999 
 ENDENTRY             3          0                                 M029199999999 
