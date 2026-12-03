@@ -1,8 +1,8 @@
-ENTRY            D1050   20231030                             D139D105000000001 
-SUBENT        D1050001   20231030                             D139D105000100001 
-BIB                 12         23                                 D105000100002 
+ENTRY            D1050   20260618                             D154D105000000001 
+SUBENT        D1050001   20260618                             D154D105000100001 
+BIB                 12         24                                 D105000100002 
 TITLE      The activation of W and Zr by deuterons at energies up D105000100003 
-           to 20 MeV                                              D105000100004 
+            to 20 MeV                                             D105000100004 
 AUTHOR     (E.Simeckova, M.Stefanik, P.Bem, J.Mrazek, J.Novak)    D105000100005 
 INSTITUTE  (3CZRUJF)                                              D105000100006 
 REFERENCE  (J,EPJ/CS,146,11049,2017)                              D105000100007 
@@ -20,17 +20,18 @@ METHOD     (STTA) The energy of reaction in subsequent foils was  D105000100016
 DETECTOR   (HPGE) Two calibrated HPGe detectors of 50% efficiency D105000100019 
 INC-SPECT  (EN-RSL-HW) Thickness of each foil. The initial beam   D105000100020 
             energy uncertainty (1%) and spread (1.8% FWHM).       D105000100021 
-ERR-ANALYS (ERR-1)        Charge measurement             (5%)     D105000100022 
-           (ERR-2)        Foil thickness                 (2%)     D105000100023 
-           (ERR-3)        Detector efficiency             (2%)    D105000100024 
+ERR-ANALYS (ERR-1) Charge measurement (5%)                        D105000100022 
+           (ERR-2) Foil thickness (2%)                            D105000100023 
+           (ERR-3) Detector efficiency (2%)                       D105000100024 
 HISTORY    (20231030C) VT+On.                                     D105000100025 
-ENDBIB              23          0                                 D105000100026 
-COMMON               3          3                                 D105000100027 
-ERR-1      ERR-2      ERR-3                                       D105000100028 
-PER-CENT   PER-CENT   PER-CENT                                    D105000100029 
-         5.         2.         2.                                 D105000100030 
-ENDCOMMON            3          0                                 D105000100031 
-ENDSUBENT           30          0                                 D105000199999 
+           (20260618A) VT. Revision in 009                        D105000100026 
+ENDBIB              24          0                                 D105000100027 
+COMMON               3          3                                 D105000100028 
+ERR-1      ERR-2      ERR-3                                       D105000100029 
+PER-CENT   PER-CENT   PER-CENT                                    D105000100030 
+         5.         2.         2.                                 D105000100031 
+ENDCOMMON            3          0                                 D105000100032 
+ENDSUBENT           31          0                                 D105000199999 
 SUBENT        D1050002   20231030                             D139D105000200001 
 BIB                  4          7                                 D105000200002 
 REACTION   (74-W-0(D,X)75-RE-179,,SIG)                            D105000200003 
@@ -182,26 +183,28 @@ MEV        MEV        MB                                          D105000800013
        19.7             4.056E+02                                 D105000800021 
 ENDDATA             10          0                                 D105000800022 
 ENDSUBENT           21          0                                 D105000899999 
-SUBENT        D1050009   20231030                             D139D105000900001 
-BIB                  3          3                                 D105000900002 
-REACTION   (74-W-0(D,X)75-RE-186,,SIG)                            D105000900003 
-DECAY-DATA  (75-RE-186-G,3.7183D,DG,137.16,0.0942)                D105000900004 
+SUBENT        D1050009   20260618                             D154D105000900001 
+BIB                  4          5                                 D105000900002 
+REACTION   (74-W-0(D,X)75-RE-186-G,,SIG)                          D105000900003 
+DECAY-DATA (75-RE-186-G,3.7183D,DG,137.16,0.0942)                 D105000900004 
 STATUS     (CURVE,,E.Simeckova+,J,EPJ/CS,146,11049,2017) Fig.8    D105000900005 
-ENDBIB               3          0                                 D105000900006 
-NOCOMMON             0          0                                 D105000900007 
-DATA                 3          8                                 D105000900008 
-EN         EN-RSL-HW  DATA                                        D105000900009 
-MEV        MEV        MB                                          D105000900010 
-        7.0        0.9  6.507E+00                                 D105000900011 
-        9.6        0.8  4.802E+01                                 D105000900012 
-       11.5             1.226E+02                                 D105000900013 
-       13.5             1.019E+02                                 D105000900014 
-       15.2        0.7  7.138E+01                                 D105000900015 
-       16.9        0.6  5.103E+01                                 D105000900016 
-       18.2        0.6  4.515E+01                                 D105000900017 
-       19.7        0.5  3.358E+01                                 D105000900018 
-ENDDATA             10          0                                 D105000900019 
-ENDSUBENT           18          0                                 D105000999999 
+HISTORY    (20260618A) VT. REACTION: SF4: -G added                D105000900006 
+            (By: Eva Simeckova, 2025-05-19)                       D105000900007 
+ENDBIB               5          0                                 D105000900008 
+NOCOMMON             0          0                                 D105000900009 
+DATA                 3          8                                 D105000900010 
+EN         EN-RSL-HW  DATA                                        D105000900011 
+MEV        MEV        MB                                          D105000900012 
+        7.0        0.9  6.507E+00                                 D105000900013 
+        9.6        0.8  4.802E+01                                 D105000900014 
+       11.5             1.226E+02                                 D105000900015 
+       13.5             1.019E+02                                 D105000900016 
+       15.2        0.7  7.138E+01                                 D105000900017 
+       16.9        0.6  5.103E+01                                 D105000900018 
+       18.2        0.6  4.515E+01                                 D105000900019 
+       19.7        0.5  3.358E+01                                 D105000900020 
+ENDDATA             10          0                                 D105000900021 
+ENDSUBENT           20          0                                 D105000999999 
 SUBENT        D1050010   20231030                             D139D105001000001 
 BIB                  4          5                                 D105001000002 
 REACTION   (74-W-0(D,X)73-TA-184,,SIG)                            D105001000003 

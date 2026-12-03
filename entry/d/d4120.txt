@@ -1,194 +1,301 @@
-ENTRY            D4120   20160518                             D104D4120  0    1 
-SUBENT        D4120001   20160518                             D104D4120  1    1 
-BIB                 12         42                                 D4120  1    2 
-TITLE      Activation cross-sections of alpha induced nuclear     D4120  1    3 
-           reactions on iron up to 40 MeV.                        D4120  1    4 
-AUTHOR     (F.Tarkanyi,F.Ditroi,S.Takacs,F.Szelecsenyi,A.Hermanne,D4120  1    5 
-           M.Sonck)                                               D4120  1    6 
-INSTITUTE  (3HUNDEB) Inst. of Nucl. Res. Debrecen, Hungary        D4120  1    7 
-           (2BLGVUB) Free University of Brussels, Belgium         D4120  1    8 
-REFERENCE  (J,NIM/B,207,381,2003)                                 D4120  1    9 
-FACILITY   (CYCLO,2BLGVUB) CGR 560, VUB                           D4120  1   10 
-SAMPLE     High purity metallic Fe foils (>99.9%) 12 microns were D4120  1   11 
-           used as target foils and 12 micron Ti foils as monitorsD4120  1   12 
-           from Goodfellow.                                       D4120  1   13 
-METHOD     (ACTIV,EXTB,STTA,GSPEC) Stacked target technique was   D4120  1   14 
-           used. Stacks contained Fe and Ti foils were irradiated D4120  1   15 
-           at 34 and 44 MeV primary proton energies at 100 nA beamD4120  1   16 
-           current for 30 min.                                    D4120  1   17 
-           Beam current was measured in Faraday-Cup and also      D4120  1   18 
-           monitored with natTi(p,x)48V reaction.                 D4120  1   19 
-           Decay data were taken from R.B.Firestone, V.S.Shirley  D4120  1   20 
-           [Ed], Table of Isotopes, Wiley Interscience, New York, D4120  1   21 
-           1996.                                                  D4120  1   22 
-           Elemental Cross Section was Determined.                D4120  1   23 
-DETECTOR   (HPGE) High Purity Ge Gamma Detector                   D4120  1   24 
-MONITOR    (22-TI-0(A,X)24-CR-51,,SIG)                            D4120  1   25 
-MONIT-REF  (,F.Tarkanyi+,R,IAEA-1211,2001) Chapter 4 and          D4120  1   26 
-ERR-ANALYS (EN-ERR)The primary energy uncertainty was estimated toD4120  1   27 
-           be 0.2 MeV and 2.4 MeV after about 40 MeV degradation  D4120  1   28 
-           in the stack. The energy uncertainty contains the      D4120  1   29 
-           cumulative effects of uncertainty of target thickness, D4120  1   30 
-           energy straggling.                                     D4120  1   31 
-           The energy attenuation was calculated by               D4120  1   32 
-           using the polynomial approximation of Andersen and     D4120  1   33 
-           Ziegler along the stacks. Energy straggling was        D4120  1   34 
-           calculated by Monte Carlo method.                      D4120  1   35 
-           (ERR-T)The average total error of the data was about   D4120  1   36 
-           10%. Main contributing errors:                         D4120  1   37 
-           (ERR-1)  Number of target nuclei:       2%             D4120  1   38 
-           (ERR-2)  Beam intensity:                7%             D4120  1   39 
-           (ERR-3) Detector efficiency:            5%             D4120  1   40 
-           (ERR-S,1.,5.)  Statistical error:     1-5%             D4120  1   41 
-           (ERR-4,1.,5.)  Decay data:            1-5%             D4120  1   42 
-HISTORY    (20030427C) TS                                         D4120  1   43 
-           (20160513U) VS. decay data corrected in 003-004.       D4120  1   44 
-ENDBIB              42          0                                 D4120  1   45 
-COMMON               3          3                                 D4120  1   46 
-ERR-1      ERR-2      ERR-3                                       D4120  1   47 
-PER-CENT   PER-CENT   PER-CENT                                    D4120  1   48 
- 2.          7.          5.                                       D4120  1   49 
-ENDCOMMON            3          0                                 D4120  1   50 
-ENDSUBENT           49          0                                 D4120  199999 
-SUBENT        D4120002   20030801                             0000D412000200001 
-BIB                  3          9                                 D412000200002 
-REACTION  1(26-FE-0(A,X)27-CO-55,,SIG)                            D412000200003 
-          2(26-FE-0(A,X)27-CO-56,,SIG)                            D412000200004 
-DECAY-DATA1(27-CO-55,17.53HR,DG,477.2,0.202,DG,931.3,0.75,        D412000200005 
+ENTRY            D4120   20260806                             D154D412000000001 
+SUBENT        D4120001   20260806                             D154D412000100001 
+BIB                 13         45                                 D412000100002 
+TITLE      Activation cross-sections of alpha induced nuclear     D412000100003 
+            reactions on iron up to 40 MeV.                       D412000100004 
+AUTHOR     (F.Tarkanyi, F.Ditroi, S.Takacs, F.Szelecsenyi,        D412000100005 
+            A.Hermanne, M.Sonck)                                  D412000100006 
+INSTITUTE  (3HUNDEB,2BLGVUB)                                      D412000100007 
+REFERENCE  (J,NIM/B,207,381,2003)                                 D412000100008 
+FACILITY   (CYCLO,2BLGVUB) CGR 560, VUB                           D412000100009 
+SAMPLE     High purity metallic Fe foils (>99.9%) 12 microns were D412000100010 
+            used as target foils and 12 micron Ti foils as        D412000100011 
+            monitors from Goodfellow.                             D412000100012 
+DETECTOR   (HPGE)                                                 D412000100013 
+METHOD     (ACTIV,EXTB,STTA,GSPEC) Stacked target technique was   D412000100014 
+            used. Stacks contained Fe and Ti foils were irradiatedD412000100015 
+            at 34 and 44 MeV primary proton energies at 100 nA    D412000100016 
+            beam current for 30 min.                              D412000100017 
+           Beam current was measured in Faraday-Cup and also      D412000100018 
+            monitored with natTi(p,x)48V reaction.                D412000100019 
+           Decay data were taken from R.B.Firestone, V.S.Shirley  D412000100020 
+            [Ed], Table of Isotopes, Wiley Interscience, New York,D412000100021 
+            1996.                                                 D412000100022 
+           Elemental cross section was determined.                D412000100023 
+MONITOR    (22-TI-0(A,X)24-CR-51,,SIG)                            D412000100024 
+MONIT-REF  (,F.Tarkanyi+,R,IAEA-1211,2001) Chapter 4 and          D412000100025 
+ERR-ANALYS (EN-ERR) The primary energy uncertainty was estimated  D412000100026 
+            to be 0.2 MeV and 2.4 MeV after about 40 MeV          D412000100027 
+            degradation in the stack. The energy uncertainty      D412000100028 
+            contains the cumulative effects of uncertainty of     D412000100029 
+            target thickness, energy straggling.                  D412000100030 
+           The energy attenuation was calculated by using the     D412000100031 
+            polynomial approximation of Andersen and Ziegler alongD412000100032 
+            the stacks. Energy straggling was calculated by Monte D412000100033 
+             Carlo method.                                        D412000100034 
+           (ERR-T)The average total error of the data was about   D412000100035 
+            10%. Main contributing errors:                        D412000100036 
+           (ERR-1) Number of target nuclei 2%                     D412000100037 
+           (ERR-2) Beam intensity 7%                              D412000100038 
+           (ERR-3) Detector efficiency 5%                         D412000100039 
+           (ERR-4,1.,5.) Decay data 1-5%                          D412000100040 
+           (ERR-S,1.,5.) Statistical error 1-5%                   D412000100041 
+STATUS     (APRVD) Approved by F. Tarkanyi                        D412000100042 
+           (TABLE,,F.Tarkanyi+,J,NIM/B,207,381,2003) Table 3      D412000100043 
+HISTORY    (20030427C) TS                                         D412000100044 
+           (20160513U) VS. decay data corrected in 003-004.       D412000100045 
+           (20260806A) VT. Entry revised. Subentries 002-004      D412000100046 
+            were split into subentries 005-009.                   D412000100047 
+ENDBIB              45          0                                 D412000100048 
+COMMON               3          3                                 D412000100049 
+ERR-1      ERR-2      ERR-3                                       D412000100050 
+PER-CENT   PER-CENT   PER-CENT                                    D412000100051 
+ 2.          7.          5.                                       D412000100052 
+ENDCOMMON            3          0                                 D412000100053 
+ENDSUBENT           52          0                                 D412000199999 
+SUBENT        D4120002   20260806                             D154D412000200001 
+BIB                  3          6                                 D412000200002 
+REACTION   (26-FE-0(A,X)27-CO-55,,SIG)                            D412000200003 
+DECAY-DATA1(27-CO-55,17.53HR,DG,477.2,0.202,                      D412000200004 
+                             DG,931.3,0.75,                       D412000200005 
                              DG,1408.4,0.1688)                    D412000200006 
-          2(27-CO-56,77.27D,DG,846.77,1.0,DG,1037.84,0.1399,      D412000200007 
-                            DG,1238.28,0.676,DG,1771.35,0.1569)   D412000200008 
-STATUS     Numerical data were taken from Table 3. of the         D412000200009 
-           publication.                                           D412000200010 
-           (APRVD) Approved by F. Tarkanyi                        D412000200011 
-ENDBIB               9          0                                 D412000200012 
-NOCOMMON             0          0                                 D412000200013 
-DATA                 6         14                                 D412000200014 
-EN         EN-ERR     DATA      1ERR-T     1DATA      2ERR-T     2D412000200015 
-MEV        MEV        MB         MB         MB         MB         D412000200016 
-      16.7      1.0                           4.5       0.5       D412000200017 
-      20.3      1.5                           17.3      2.1       D412000200018 
-      20.6      0.8                           21.0      1.9       D412000200019 
-      23.7      1.3      0.03      0.005      32.8      3.2       D412000200020 
-      23.9      0.6      0.04      0.005      34.5      3.0       D412000200021 
-      26.8      1.1      0.12      0.01      42.8       4.0       D412000200022 
-      27.0      0.4      0.14      0.01      40.2       3.4       D412000200023 
-      29.6      1.0      0.4       0.04      39.5       3.9       D412000200024 
-      30.7      0.2      0.7       0.06      38.9       3.1       D412000200025 
-      32.3      0.8      1.3       0.1       38.5       3.7       D412000200026 
-      34.8      0.7      2.5       0.2       28.6       2.7       D412000200027 
-      37.2      0.5      3.9       0.3       21.6       2.2       D412000200028 
-      40.2      0.4      5.4       0.5       13.9       1.6       D412000200029 
-      43.0      0.2      6.6       0.6       13.7       1.5       D412000200030 
-ENDDATA             16          0                                 D412000200031 
-ENDSUBENT           30          0                                 D412000299999 
-SUBENT        D4120003   20160518                             D104D4120  3    1 
-BIB                  5          9                                 D4120  3    2 
-REACTION  1(26-FE-0(A,X)27-CO-57,,SIG)                            D4120  3    3 
-          2(26-FE-0(A,X)27-CO-58-G,M+,SIG)                        D4120  3    4 
-DECAY-DATA1(27-CO-57,271.79D,DG,122.06,0.856,DG,136.47,0.1069)    D4120  3    5 
-          2(27-CO-58-G,70.86D,DG,810.77,0.9903)                   D4120  3    6 
-COMMENT   2By F.Tarkanyi (2014-11-07): T1/2 of 58Co printed in    D4120  3    7 
-           Table 1 of the article is wrong.                       D4120  3    8 
-STATUS     (TABLE) Table 3. of NIM/B,207,381,2003                 D4120  3    9 
-           (APRVD) Approved by F. Tarkanyi                        D4120  3   10 
-HISTORY    (20160513U) VS. T1/2 corrected.                        D4120  3   11 
-ENDBIB               9          0                                 D4120  3   12 
-NOCOMMON             0          0                                 D4120  3   13 
-DATA                 6         18                                 D4120  3   14 
-EN         EN-ERR     DATA      1ERR-T     1DATA      2ERR-T     2D4120  3   15 
-MEV        MEV        MB         MB         MB         MB         D4120  3   16 
-        4.8       1.7        3.6       0.3        0.4        0.07 D4120  3   17 
-       11.6       2.0       29.1       2.5        2.3        0.34 D4120  3   18 
-       12.1       1.3       26.2       2.2        1.3        0.2  D4120  3   19 
-       16.4       1.7       35.7       3.1       35.2        3.0  D4120  3   20 
-       16.7       1.0       31.9       2.7       46.8        4.0  D4120  3   21 
-       20.3       1.5       25.6       2.4       407.0       34.0 D4120  3   22 
-       20.6       0.8       19.4       1.7       435.0       36.0 D4120  3   23 
-       23.7       1.3       15.6       1.5       731.0       61.0 D4120  3   24 
-       23.9       0.6       15.6       1.7       705.0       59.0 D4120  3   25 
-       26.8       1.1       18.0       1.7       810.0       68.0 D4120  3   26 
-       27.0       0.4       12.6       1.1       588.0       49.0 D4120  3   27 
-       29.6       1.0       62.2       5.3       821.0       69.0 D4120  3   28 
-       30.7       0.2       87.1       7.3       696.0       58.0 D4120  3   29 
-       32.3       0.8      178.8      15.0       735.0       61.0 D4120  3   30 
-       34.8       0.7      320.4      27.0       591.0       49.0 D4120  3   31 
-       37.2       0.5      404.0      34.0       462.0       39.0 D4120  3   32 
-       40.2       0.4      515.0      43.0       329.0       28.0 D4120  3   33 
-       43.0       0.2      533.0      45.0       234.0       20.0 D4120  3   34 
-ENDDATA             20          0                                 D4120  3   35 
-ENDSUBENT           34          0                                 D4120  399999 
-SUBENT        D4120004   20160518                             D104D4120  4    1 
-BIB                  5          9                                 D4120  4    2 
-REACTION  1(26-FE-0(A,X)27-CO-61,,SIG)                            D4120  4    3 
-          2(26-FE-0(A,X)25-MN-56,,SIG)                            D4120  4    4 
-DECAY-DATA1(27-CO-61,1.65HR,DG,67.412,0.85)                       D4120  4    5 
-          2(25-MN-56,2.5785HR,DG,846.771,0.989,DG,1810.771,0.272) D4120  4    6 
-COMMENT   1By F.Tarkanyi (2014-11-07): T1/2 of 61Co printed in    D4120  4    7 
-           Table 1 of the article is wrong.                       D4120  4    8 
-STATUS     (TABLE) Table 3. of NIM/B,207,381,2003                 D4120  4    9 
-           (APRVD) Approved by F. Tarkanyi                        D4120  4   10 
-HISTORY    (20160513U) VS. T1/2 corrected.                        D4120  4   11 
-ENDBIB               9          0                                 D4120  4   12 
-NOCOMMON             0          0                                 D4120  4   13 
-DATA                 6         18                                 D4120  4   14 
-EN         EN-ERR     DATA      1ERR-T     1DATA      2ERR-T     2D4120  4   15 
-MEV        MEV        MB         MB         MB         MB         D4120  4   16 
-       4.8      1.7      0.003      0.004                         D4120  4   17 
-      11.6      2.0      0.05       0.005                         D4120  4   18 
-      12.1      1.3      0.06       0.005                         D4120  4   19 
-      16.4      1.7      0.13       0.01                          D4120  4   20 
-      16.7      1.0      0.14       0.01                          D4120  4   21 
-      20.3      1.5      0.15       0.014                         D4120  4   22 
-      20.6      0.8      0.13       0.01       0.01      0.004    D4120  4   23 
-      23.7      1.3      0.1        0.01                          D4120  4   24 
-      23.9      0.6      0.09       0.007      0.03      0.008    D4120  4   25 
-      26.8      1.1      0.06       0.005      0.07      0.03     D4120  4   26 
-      27.0      0.4      0.055      0.005      0.08      0.02     D4120  4   27 
-      29.6      1.0      0.04       0.005      0.2       0.06     D4120  4   28 
-      30.7      0.2      0.04       0.003      0.2       0.05     D4120  4   29 
-      32.3      0.8                            0.39      0.08     D4120  4   30 
-      34.8      0.7      0.03       0.004      0.45      0.1      D4120  4   31 
-      37.2      0.5      0.04       0.004      0.53      0.1      D4120  4   32 
-      40.2      0.4                            0.53      0.2      D4120  4   33 
-      43.0      0.2                            0.54      0.2      D4120  4   34 
-ENDDATA             20          0                                 D4120  4   35 
-ENDSUBENT           34          0                                 D4120  499999 
-SUBENT        D4120005   20030801                             0000D412000500001 
-BIB                  3          9                                 D412000500002 
-REACTION  1(26-FE-0(A,X)28-NI-56,,SIG)                            D412000500003 
-          2(26-FE-0(A,X)28-NI-57,,SIG)                            D412000500004 
-DECAY-DATA1(28-NI-56,6.077D,DG,158.38,0.988,DG,269.5,0.365,       D412000500005 
-            DG,480.44,0.365,DG,749.85,0.495,DG,811.53,0.86)       D412000500006 
-          2(28-NI-57,35.6HR,DG,127.16,0.167,DG,1377.63,0.817,     D412000500007 
-                            DG,1757.55,0.0575)                    D412000500008 
-STATUS     Numerical data were taken from Table 3. of the         D412000500009 
-           publication.                                           D412000500010 
-           (APRVD) Approved by F. Tarkanyi                        D412000500011 
-ENDBIB               9          0                                 D412000500012 
-NOCOMMON             0          0                                 D412000500013 
-DATA                 6         19                                 D412000500014 
-EN         EN-ERR     DATA      1ERR-T     1DATA      2ERR-T     2D412000500015 
-MEV        MEV        MB         MB         MB         MB         D412000500016 
-       4.5      2.4                           0.8       0.07      D412000500017 
-       4.8      1.7                           1.3       0.1       D412000500018 
-      11.6      2.0                           8.1       0.7       D412000500019 
-      12.1      1.3                           8.5       0.7       D412000500020 
-      16.4      1.7                           11.6      1.0       D412000500021 
-      16.7      1.0      0.02      0.002      9.9       0.8       D412000500022 
-      20.3      1.5      0.4       0.03       5.8       0.5       D412000500023 
-      20.6      0.8      0.3       0.03       4.8       0.4       D412000500024 
-      23.7      1.3      0.4       0.04       2.3       0.2       D412000500025 
-      23.9      0.6      0.4       0.03       2.0       0.2       D412000500026 
-      26.8      1.1      0.6       0.05       1.0       0.1       D412000500027 
-      27.0      0.4      0.6       0.05       1.0       0.1       D412000500028 
-      29.6      1.0      0.7       0.06       1.0       0.1       D412000500029 
-      30.7      0.2      0.65      0.06       1.3       0.1       D412000500030 
-      32.3      0.8      0.7       0.06       2.7       0.2       D412000500031 
-      34.8      0.7      0.6       0.05       5.5       0.5       D412000500032 
-      37.2      0.5      0.5       0.05       8.2       0.7       D412000500033 
-      40.2      0.4      0.4       0.04      13.1       1.1       D412000500034 
-      43.0      0.2      0.3       0.03      17.4       1.5       D412000500035 
-ENDDATA             21          0                                 D412000500036 
-ENDSUBENT           35          0                                 D412000599999 
-ENDENTRY             5          0                                 D412099999999 
+HISTORY    (20260806A) VT. REACTION: Split into subentries 002    D412000200007 
+             and 006.                                             D412000200008 
+ENDBIB               6          0                                 D412000200009 
+NOCOMMON             0          0                                 D412000200010 
+DATA                 4         11                                 D412000200011 
+EN         EN-ERR     DATA       ERR-T                            D412000200012 
+MEV        MEV        MB         MB                               D412000200013 
+       23.7        1.3       0.03      0.005                      D412000200014 
+       23.9        0.6       0.04      0.005                      D412000200015 
+       26.8        1.1       0.12       0.01                      D412000200016 
+       27.0        0.4       0.14       0.01                      D412000200017 
+       29.6        1.0        0.4       0.04                      D412000200018 
+       30.7        0.2        0.7       0.06                      D412000200019 
+       32.3        0.8        1.3        0.1                      D412000200020 
+       34.8        0.7        2.5        0.2                      D412000200021 
+       37.2        0.5        3.9        0.3                      D412000200022 
+       40.2        0.4        5.4        0.5                      D412000200023 
+       43.0        0.2        6.6        0.6                      D412000200024 
+ENDDATA             13          0                                 D412000200025 
+ENDSUBENT           24          0                                 D412000299999 
+SUBENT        D4120003   20260806                             D154D412000300001 
+BIB                  3          6                                 D412000300002 
+REACTION   (26-FE-0(A,X)27-CO-57,,SIG)                            D412000300003 
+DECAY-DATA (27-CO-57,271.79D,DG,122.06,0.856,                     D412000300004 
+                             DG,136.47,0.1069)                    D412000300005 
+HISTORY    (20160513U) VS. T1/2 corrected.                        D412000300006 
+           (20260806A) VT. REACTION: Split into subentries 003    D412000300007 
+             and 007.                                             D412000300008 
+ENDBIB               6          0                                 D412000300009 
+NOCOMMON             0          0                                 D412000300010 
+DATA                 4         18                                 D412000300011 
+EN         EN-ERR     DATA       ERR-T                            D412000300012 
+MEV        MEV        MB         MB                               D412000300013 
+        4.8        1.7        3.6        0.3                      D412000300014 
+       11.6        2.0       29.1        2.5                      D412000300015 
+       12.1        1.3       26.2        2.2                      D412000300016 
+       16.4        1.7       35.7        3.1                      D412000300017 
+       16.7        1.0       31.9        2.7                      D412000300018 
+       20.3        1.5       25.6        2.4                      D412000300019 
+       20.6        0.8       19.4        1.7                      D412000300020 
+       23.7        1.3       15.6        1.5                      D412000300021 
+       23.9        0.6       15.6        1.7                      D412000300022 
+       26.8        1.1       18.0        1.7                      D412000300023 
+       27.0        0.4       12.6        1.1                      D412000300024 
+       29.6        1.0       62.2        5.3                      D412000300025 
+       30.7        0.2       87.1        7.3                      D412000300026 
+       32.3        0.8      178.8       15.0                      D412000300027 
+       34.8        0.7      320.4       27.0                      D412000300028 
+       37.2        0.5      404.0       34.0                      D412000300029 
+       40.2        0.4      515.0       43.0                      D412000300030 
+       43.0        0.2      533.0       45.0                      D412000300031 
+ENDDATA             20          0                                 D412000300032 
+ENDSUBENT           31          0                                 D412000399999 
+SUBENT        D4120004   20260806                             D154D412000400001 
+BIB                  4          7                                 D412000400002 
+REACTION   (26-FE-0(A,X)27-CO-61,,SIG)                            D412000400003 
+DECAY-DATA (27-CO-61,1.65HR,DG,67.412,0.85)                       D412000400004 
+COMMENT    By F.Tarkanyi (2014-11-07): T1/2 of 61Co printed in    D412000400005 
+            Table 1 of the article is wrong.                      D412000400006 
+HISTORY    (20160513U) VS. T1/2 corrected.                        D412000400007 
+           (20260806A) VT. REACTION: Split into subentries 004    D412000400008 
+             and 008.                                             D412000400009 
+ENDBIB               7          0                                 D412000400010 
+NOCOMMON             0          0                                 D412000400011 
+DATA                 4         15                                 D412000400012 
+EN         EN-ERR     DATA       ERR-T                            D412000400013 
+MEV        MEV        MB         MB                               D412000400014 
+        4.8        1.7      0.003      0.004                      D412000400015 
+       11.6        2.0       0.05      0.005                      D412000400016 
+       12.1        1.3       0.06      0.005                      D412000400017 
+       16.4        1.7       0.13       0.01                      D412000400018 
+       16.7        1.0       0.14       0.01                      D412000400019 
+       20.3        1.5       0.15      0.014                      D412000400020 
+       20.6        0.8       0.13       0.01                      D412000400021 
+       23.7        1.3        0.1       0.01                      D412000400022 
+       23.9        0.6       0.09      0.007                      D412000400023 
+       26.8        1.1       0.06      0.005                      D412000400024 
+       27.0        0.4      0.055      0.005                      D412000400025 
+       29.6        1.0       0.04      0.005                      D412000400026 
+       30.7        0.2       0.04      0.003                      D412000400027 
+       34.8        0.7       0.03      0.004                      D412000400028 
+       37.2        0.5       0.04      0.004                      D412000400029 
+ENDDATA             17          0                                 D412000400030 
+ENDSUBENT           29          0                                 D412000499999 
+SUBENT        D4120005   20260806                             D154D412000500001 
+BIB                  3          8                                 D412000500002 
+REACTION   (26-FE-0(A,X)28-NI-56,,SIG)                            D412000500003 
+DECAY-DATA (28-NI-56,6.077D,DG,158.38,0.988,                      D412000500004 
+                            DG,269.5,0.365,                       D412000500005 
+                            DG,480.44,0.365,                      D412000500006 
+                            DG,749.85,0.495,                      D412000500007 
+                            DG,811.53,0.86)                       D412000500008 
+HISTORY    (20260806A) VT. REACTION: Split into subentries 005    D412000500009 
+             and 009.                                             D412000500010 
+ENDBIB               8          0                                 D412000500011 
+NOCOMMON             0          0                                 D412000500012 
+DATA                 4         14                                 D412000500013 
+EN         EN-ERR     DATA       ERR-T                            D412000500014 
+MEV        MEV        MB         MB                               D412000500015 
+       16.7        1.0       0.02      0.002                      D412000500016 
+       20.3        1.5        0.4       0.03                      D412000500017 
+       20.6        0.8        0.3       0.03                      D412000500018 
+       23.7        1.3        0.4       0.04                      D412000500019 
+       23.9        0.6        0.4       0.03                      D412000500020 
+       26.8        1.1        0.6       0.05                      D412000500021 
+       27.0        0.4        0.6       0.05                      D412000500022 
+       29.6        1.0        0.7       0.06                      D412000500023 
+       30.7        0.2       0.65       0.06                      D412000500024 
+       32.3        0.8        0.7       0.06                      D412000500025 
+       34.8        0.7        0.6       0.05                      D412000500026 
+       37.2        0.5        0.5       0.05                      D412000500027 
+       40.2        0.4        0.4       0.04                      D412000500028 
+       43.0        0.2        0.3       0.03                      D412000500029 
+ENDDATA             16          0                                 D412000500030 
+ENDSUBENT           29          0                                 D412000599999 
+SUBENT        D4120006   20260806                             D154D412000600001 
+BIB                  3          7                                 D412000600002 
+REACTION   (26-FE-0(A,X)27-CO-56,,SIG)                            D412000600003 
+DECAY-DATA (27-CO-56,77.27D,DG,846.77,1.0,                        D412000600004 
+                            DG,1037.84,0.1399,                    D412000600005 
+                            DG,1238.28,0.676,                     D412000600006 
+                            DG,1771.35,0.1569)                    D412000600007 
+HISTORY    (20260806T) VT. REACTION: Split into subentries 002    D412000600008 
+             and 006.                                             D412000600009 
+ENDBIB               7          0                                 D412000600010 
+NOCOMMON             0          0                                 D412000600011 
+DATA                 4         14                                 D412000600012 
+EN         EN-ERR     DATA       ERR-T                            D412000600013 
+MEV        MEV        MB         MB                               D412000600014 
+       16.7        1.0        4.5        0.5                      D412000600015 
+       20.3        1.5       17.3        2.1                      D412000600016 
+       20.6        0.8       21.0        1.9                      D412000600017 
+       23.7        1.3       32.8        3.2                      D412000600018 
+       23.9        0.6       34.5        3.0                      D412000600019 
+       26.8        1.1       42.8        4.0                      D412000600020 
+       27.0        0.4       40.2        3.4                      D412000600021 
+       29.6        1.0       39.5        3.9                      D412000600022 
+       30.7        0.2       38.9        3.1                      D412000600023 
+       32.3        0.8       38.5        3.7                      D412000600024 
+       34.8        0.7       28.6        2.7                      D412000600025 
+       37.2        0.5       21.6        2.2                      D412000600026 
+       40.2        0.4       13.9        1.6                      D412000600027 
+       43.0        0.2       13.7        1.5                      D412000600028 
+ENDDATA             16          0                                 D412000600029 
+ENDSUBENT           28          0                                 D412000699999 
+SUBENT        D4120007   20260806                             D154D412000700001 
+BIB                  4          7                                 D412000700002 
+REACTION   (26-FE-0(A,X)27-CO-58,,SIG)                            D412000700003 
+DECAY-DATA (27-CO-58-G,70.86D,DG,810.77,0.9903)                   D412000700004 
+COMMENT    By F.Tarkanyi (2014-11-07): T1/2 of 58Co printed in    D412000700005 
+           Table 1 of the article is wrong.                       D412000700006 
+HISTORY    (20160513U) VS. T1/2 corrected.                        D412000700007 
+           (20260806T) VT. REACTION: Split into subentries 003    D412000700008 
+             and 007. REACTION:SF4-SF5: -G,M+ deleted             D412000700009 
+ENDBIB               7          0                                 D412000700010 
+NOCOMMON             0          0                                 D412000700011 
+DATA                 4         18                                 D412000700012 
+EN         EN-ERR     DATA       ERR-T                            D412000700013 
+MEV        MEV        MB         MB                               D412000700014 
+        4.8        1.7        0.4       0.07                      D412000700015 
+       11.6        2.0        2.3       0.34                      D412000700016 
+       12.1        1.3        1.3        0.2                      D412000700017 
+       16.4        1.7       35.2        3.0                      D412000700018 
+       16.7        1.0       46.8        4.0                      D412000700019 
+       20.3        1.5      407.0       34.0                      D412000700020 
+       20.6        0.8      435.0       36.0                      D412000700021 
+       23.7        1.3      731.0       61.0                      D412000700022 
+       23.9        0.6      705.0       59.0                      D412000700023 
+       26.8        1.1      810.0       68.0                      D412000700024 
+       27.0        0.4      588.0       49.0                      D412000700025 
+       29.6        1.0      821.0       69.0                      D412000700026 
+       30.7        0.2      696.0       58.0                      D412000700027 
+       32.3        0.8      735.0       61.0                      D412000700028 
+       34.8        0.7      591.0       49.0                      D412000700029 
+       37.2        0.5      462.0       39.0                      D412000700030 
+       40.2        0.4      329.0       28.0                      D412000700031 
+       43.0        0.2      234.0       20.0                      D412000700032 
+ENDDATA             20          0                                 D412000700033 
+ENDSUBENT           32          0                                 D412000799999 
+SUBENT        D4120008   20260806                             D154D412000800001 
+BIB                  3          6                                 D412000800002 
+REACTION   (26-FE-0(A,X)25-MN-56,,SIG)                            D412000800003 
+DECAY-DATA (25-MN-56,2.5785HR,DG,846.771,0.989,                   D412000800004 
+                              DG,1810.771,0.272)                  D412000800005 
+HISTORY    (20160513U) VS. T1/2 corrected.                        D412000800006 
+           (20260806T) VT. REACTION: Split into subentries 004    D412000800007 
+             and 008.                                             D412000800008 
+ENDBIB               6          0                                 D412000800009 
+NOCOMMON             0          0                                 D412000800010 
+DATA                 4         11                                 D412000800011 
+EN         EN-ERR     DATA       ERR-T                            D412000800012 
+MEV        MEV        MB         MB                               D412000800013 
+       20.6        0.8       0.01      0.004                      D412000800014 
+       23.9        0.6       0.03      0.008                      D412000800015 
+       26.8        1.1       0.07       0.03                      D412000800016 
+       27.0        0.4       0.08       0.02                      D412000800017 
+       29.6        1.0        0.2       0.06                      D412000800018 
+       30.7        0.2        0.2       0.05                      D412000800019 
+       32.3        0.8       0.39       0.08                      D412000800020 
+       34.8        0.7       0.45        0.1                      D412000800021 
+       37.2        0.5       0.53        0.1                      D412000800022 
+       40.2        0.4       0.53        0.2                      D412000800023 
+       43.0        0.2       0.54        0.2                      D412000800024 
+ENDDATA             13          0                                 D412000800025 
+ENDSUBENT           24          0                                 D412000899999 
+SUBENT        D4120009   20260806                             D154D412000900001 
+BIB                  3          6                                 D412000900002 
+REACTION   (26-FE-0(A,X)28-NI-57,,SIG)                            D412000900003 
+DECAY-DATA (28-NI-57,35.6HR,DG,127.16,0.167,                      D412000900004 
+                            DG,1377.63,0.817,                     D412000900005 
+                            DG,1757.55,0.0575)                    D412000900006 
+HISTORY    (20260806T) VT. REACTION: Split into subentries 005    D412000900007 
+             and 009.                                             D412000900008 
+ENDBIB               6          0                                 D412000900009 
+NOCOMMON             0          0                                 D412000900010 
+DATA                 4         19                                 D412000900011 
+EN         EN-ERR     DATA       ERR-T                            D412000900012 
+MEV        MEV        MB         MB                               D412000900013 
+        4.5        2.4        0.8       0.07                      D412000900014 
+        4.8        1.7        1.3        0.1                      D412000900015 
+       11.6        2.0        8.1        0.7                      D412000900016 
+       12.1        1.3        8.5        0.7                      D412000900017 
+       16.4        1.7       11.6        1.0                      D412000900018 
+       16.7        1.0        9.9        0.8                      D412000900019 
+       20.3        1.5        5.8        0.5                      D412000900020 
+       20.6        0.8        4.8        0.4                      D412000900021 
+       23.7        1.3        2.3        0.2                      D412000900022 
+       23.9        0.6        2.0        0.2                      D412000900023 
+       26.8        1.1        1.0        0.1                      D412000900024 
+       27.0        0.4        1.0        0.1                      D412000900025 
+       29.6        1.0        1.0        0.1                      D412000900026 
+       30.7        0.2        1.3        0.1                      D412000900027 
+       32.3        0.8        2.7        0.2                      D412000900028 
+       34.8        0.7        5.5        0.5                      D412000900029 
+       37.2        0.5        8.2        0.7                      D412000900030 
+       40.2        0.4       13.1        1.1                      D412000900031 
+       43.0        0.2       17.4        1.5                      D412000900032 
+ENDDATA             21          0                                 D412000900033 
+ENDSUBENT           32          0                                 D412000999999 
+ENDENTRY             9          0                                 D412099999999 
