@@ -1,19 +1,19 @@
-ENTRY            30322   20260327                             32223032200000001 
-SUBENT        30322001   20260327                             32223032200100001 
-BIB                 19         65                                 3032200100002 
+ENTRY            30322   20260626                             32253032200000001 
+SUBENT        30322001   20260626                             32253032200100001 
+BIB                 19         66                                 3032200100002 
 TITLE      Cross-sections of 14 MeV neutron reactions producing   3032200100003 
-            short-lived nuclides.                                 3032200100004 
+            short-lived nuclides                                  3032200100004 
 AUTHOR     (J.Janczyszyn, L.Gorski)                               3032200100005 
 INSTITUTE  (3POLITJ)                                              3032200100006 
 REFERENCE  (J,JRC,14,201,1973)                                    3032200100007 
 REL-REF    (M,,J.Janczyszyn+,J,CA,17,703,1972)                    3032200100008 
             Experimental detail                                   3032200100009 
-           (M,,J.Janczyszyn+,J,RRL,8,363,197112)                  3032200100010 
+           (M,,J.Janczyszyn+,J,RRL,8,363,1971)                    3032200100010 
             Brief description of experiment.                      3032200100011 
 FACILITY   (CCW) Neutron generator. In order to obtain the        3032200100012 
             irradiation times 0.1 to 1 sec. A deflecting electrode3032200100013 
             was placed in the generator tube.                     3032200100014 
-INC-SOURCE (D-T) T(d,n)He reaction.                               3032200100015 
+INC-SOURCE (D-T)                                                  3032200100015 
 INC-SPECT  14 MeV neutrons, flux was 5 x 10.**7 to                3032200100016 
             2x 10.**8 n/cm2/sec.                                  3032200100017 
 DETECTOR   (NAICR) NaI(Tl) 3 * 3 inch, with a 400-channel analyser3032200100018 
@@ -40,39 +40,40 @@ MONITOR    (29-CU-63(N,2N)29-CU-62,,SIG)                          3032200100030
             the n-flux to be measured. ----And the disintegration 3032200100039 
             rate of 62Cu activity is determined. Then the flux is 3032200100040 
             given in disint./min/(gram of copper).                3032200100041 
-PART-DET   (DG,B+) Decay gammas or decay beta+.                   3032200100042 
+PART-DET   (DG,B+)                                                3032200100042 
 CORRECTION The dead time of the multichannel analyser was         3032200100043 
             corrected                                             3032200100044 
 ANALYSIS   When the same isomer arises from two different isotopes3032200100045 
-           of the same elements as a result of the (n,n') and     3032200100046 
+            of the same elements as a result of the (n,n') and    3032200100046 
             (n,2n) reactions, the weighed mean cross-section was  3032200100047 
             calculated, taking isotopic abundances as weights.    3032200100048 
 DECAY-DATA Mainly taken from the Table of Isotopes,Lederer et al.,3032200100049 
-           6th ed.,1967.                                          3032200100050 
-ERR-ANALYS (DATA-ERR) No information about source of uncertainty  3032200100051 
-COMMENT    In a few cases the conversion coefficient is not       3032200100052 
-            known, and is assumed to be 0 with the number of      3032200100053 
-            quanta per disintegration to be 1.                    3032200100054 
+            6th ed.,1967.                                         3032200100050 
+COMMENT    In a few cases the conversion coefficient is not       3032200100051 
+            known, and is assumed to be 0 with the number of      3032200100052 
+            quanta per disintegration to be 1.                    3032200100053 
+ERR-ANALYS (DATA-ERR) No information about source of uncertainty  3032200100054 
 STATUS     (APRVD) Approved by Janczyczyn with notes, 29/04/1976. 3032200100055 
            (TABLE,,J.Janczyszyn+,J,JRC,14,201,1973) Table 1       3032200100056 
 HISTORY    (19760203C) KO.                                        3032200100057 
            (19760519A) KO. -Add 'Aprvd',inf.on half-life of In-1143032200100058 
-            and author's correction of Ce-140(n,2n) x-section.-   3032200100059 
-           (19900130A)VOF.-Iso-quant changed to Reaction formalism3032200100060 
+            and author's correction of Ce-140(n,2n) cros-section. 3032200100059 
+           (19900130A)VOF.-ISO-QUANT changed to Reaction formalism3032200100060 
                           Standard changed to monitor formalism   3032200100061 
-                          Resid-nuc deleted.                      3032200100062 
+                          RESID-NUC deleted.                      3032200100062 
            (19930224U) HW.-Mispunch in BIB section corrected.-    3032200100063 
            (19940705U) HW.-Reaction code altered in san 021.-     3032200100064 
            (20090125A) BIB section updated                        3032200100065 
            (20100303A)SD:Evaluator remark was added to Sub.022.0023032200100066 
-           (20260327A) VT. Revision in 008-011, 013-015, 017, 019 3032200100067 
-ENDBIB              65          0                                 3032200100068 
-COMMON               1          3                                 3032200100069 
-EN                                                                3032200100070 
-MEV                                                               3032200100071 
-14.                                                               3032200100072 
-ENDCOMMON            3          0                                 3032200100073 
-ENDSUBENT           72          0                                 3032200199999 
+           (20260327A) VT. Revision in 008-011, 013-015, 017      3032200100067 
+           (20260626U) VT. Revision in 004, 006-007, 019          3032200100068 
+ENDBIB              66          0                                 3032200100069 
+COMMON               1          3                                 3032200100070 
+EN                                                                3032200100071 
+MEV                                                               3032200100072 
+14.                                                               3032200100073 
+ENDCOMMON            3          0                                 3032200100074 
+ENDSUBENT           73          0                                 3032200199999 
 SUBENT        30322002   20090115                             31343032200200001 
 BIB                  2          2                                 3032200200002 
 REACTION   (11-NA-23(N,A)9-F-20,,SIG)                             3032200200003 
@@ -97,18 +98,19 @@ MB         MB                                                     3032200300009
 21.        3.                                                     3032200300010 
 ENDDATA              3          0                                 3032200300011 
 ENDSUBENT           10          0                                 3032200399999 
-SUBENT        30322004   20090115                             31343032200400001 
-BIB                  2          2                                 3032200400002 
+SUBENT        30322004   20260626                             32253032200400001 
+BIB                  3          3                                 3032200400002 
 REACTION   (13-AL-27(N,2N)13-AL-26-M,,SIG)                        3032200400003 
-DECAY-DATA (13-AL-26-M1,6.4SEC)                                   3032200400004 
-ENDBIB               2          0                                 3032200400005 
-NOCOMMON             0          0                                 3032200400006 
-DATA                 2          1                                 3032200400007 
-DATA       DATA-ERR                                               3032200400008 
-MB         MB                                                     3032200400009 
-0.13       0.05                                                   3032200400010 
-ENDDATA              3          0                                 3032200400011 
-ENDSUBENT           10          0                                 3032200499999 
+DECAY-DATA (13-AL-26-M,6.4SEC)                                    3032200400004 
+HISTORY    (20260626A) VT. DECAY-DATA: M1->M replaced             3032200400005 
+ENDBIB               3          0                                 3032200400006 
+NOCOMMON             0          0                                 3032200400007 
+DATA                 2          1                                 3032200400008 
+DATA       DATA-ERR                                               3032200400009 
+MB         MB                                                     3032200400010 
+0.13       0.05                                                   3032200400011 
+ENDDATA              3          0                                 3032200400012 
+ENDSUBENT           11          0                                 3032200499999 
 SUBENT        30322005   20090115                             31343032200500001 
 BIB                  3          3                                 3032200500002 
 REACTION   (17-CL-35(N,2N)17-CL-34-G,,SIG)                        3032200500003 
@@ -122,32 +124,34 @@ MB         MB                                                     3032200500010
 12.        2.                                                     3032200500011 
 ENDDATA              3          0                                 3032200500012 
 ENDSUBENT           11          0                                 3032200599999 
-SUBENT        30322006   20090115                             31343032200600001 
-BIB                  3          3                                 3032200600002 
+SUBENT        30322006   20260626                             32253032200600001 
+BIB                  4          4                                 3032200600002 
 REACTION   (19-K-39(N,2N)19-K-38-M,,SIG)                          3032200600003 
-DECAY-DATA (19-K-38-M1,0.95SEC)                                   3032200600004 
+DECAY-DATA (19-K-38-M,0.95SEC)                                    3032200600004 
 SAMPLE     KI.                                                    3032200600005 
-ENDBIB               3          0                                 3032200600006 
-NOCOMMON             0          0                                 3032200600007 
-DATA                 2          1                                 3032200600008 
-DATA       DATA-ERR                                               3032200600009 
-MB         MB                                                     3032200600010 
-0.43       0.15                                                   3032200600011 
-ENDDATA              3          0                                 3032200600012 
-ENDSUBENT           11          0                                 3032200699999 
-SUBENT        30322007   20090115                             31343032200700001 
-BIB                  3          3                                 3032200700002 
+HISTORY    (20260626) VT. M1->M replaced                          3032200600006 
+ENDBIB               4          0                                 3032200600007 
+NOCOMMON             0          0                                 3032200600008 
+DATA                 2          1                                 3032200600009 
+DATA       DATA-ERR                                               3032200600010 
+MB         MB                                                     3032200600011 
+0.43       0.15                                                   3032200600012 
+ENDDATA              3          0                                 3032200600013 
+ENDSUBENT           12          0                                 3032200699999 
+SUBENT        30322007   20260626                             32253032200700001 
+BIB                  4          4                                 3032200700002 
 REACTION   (19-K-41(N,A)17-CL-38-M,,SIG)                          3032200700003 
-DECAY-DATA (17-CL-38-M1,0.74SEC)                                  3032200700004 
+DECAY-DATA (17-CL-38-M,0.74SEC)                                   3032200700004 
 SAMPLE     KI.                                                    3032200700005 
-ENDBIB               3          0                                 3032200700006 
-NOCOMMON             0          0                                 3032200700007 
-DATA                 2          1                                 3032200700008 
-DATA       DATA-ERR                                               3032200700009 
-MB         MB                                                     3032200700010 
-11.        2.                                                     3032200700011 
-ENDDATA              3          0                                 3032200700012 
-ENDSUBENT           11          0                                 3032200799999 
+HISTORY    (20260626U) VT. DEACY-DATA: M1->M replaced             3032200700006 
+ENDBIB               4          0                                 3032200700007 
+NOCOMMON             0          0                                 3032200700008 
+DATA                 2          1                                 3032200700009 
+DATA       DATA-ERR                                               3032200700010 
+MB         MB                                                     3032200700011 
+11.        2.                                                     3032200700012 
+ENDDATA              3          0                                 3032200700013 
+ENDSUBENT           12          0                                 3032200799999 
 SUBENT        30322008   20260327                             32223032200800001 
 BIB                  4          4                                 3032200800002 
 REACTION   (22-TI-46(N,P)21-SC-46-M,,SIG)                         3032200800003 
@@ -327,18 +331,19 @@ MB         MB                                                     3032201800012
 2.1        0.5                                                    3032201800013 
 ENDDATA              3          0                                 3032201800014 
 ENDSUBENT           13          0                                 3032201899999 
-SUBENT        30322019   20090115                             31343032201900001 
-BIB                  2          2                                 3032201900002 
+SUBENT        30322019   20260626                             32253032201900001 
+BIB                  3          3                                 3032201900002 
 REACTION   (79-AU-197(N,INL)79-AU-197-M,,SIG)                     3032201900003 
-DECAY-DATA (79-AU-197-M1,7.2SEC)                                  3032201900004 
-ENDBIB               2          0                                 3032201900005 
-NOCOMMON             0          0                                 3032201900006 
-DATA                 2          1                                 3032201900007 
-DATA       DATA-ERR                                               3032201900008 
-MB         MB                                                     3032201900009 
-530.       100.                                                   3032201900010 
-ENDDATA              3          0                                 3032201900011 
-ENDSUBENT           10          0                                 3032201999999 
+DECAY-DATA (79-AU-197-M,7.2SEC)                                   3032201900004 
+HISTORY    (20260626U) VT. DEACY-DATA: M1->M replaced             3032201900005 
+ENDBIB               3          0                                 3032201900006 
+NOCOMMON             0          0                                 3032201900007 
+DATA                 2          1                                 3032201900008 
+DATA       DATA-ERR                                               3032201900009 
+MB         MB                                                     3032201900010 
+530.       100.                                                   3032201900011 
+ENDDATA              3          0                                 3032201900012 
+ENDSUBENT           11          0                                 3032201999999 
 SUBENT        30322020   20090115                             31343032202000001 
 BIB                  4          4                                 3032202000002 
 REACTION   (82-PB-204(N,2N)82-PB-203-M1,M+,SIG)                   3032202000003 

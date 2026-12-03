@@ -1,6 +1,6 @@
-ENTRY            30536   20240216                             32113053600000001 
-SUBENT        30536001   20240216                             32113053600100001 
-BIB                  9         21                                 3053600100002 
+ENTRY            30536   20260928                             32253053600000001 
+SUBENT        30536001   20260928                             32253053600100001 
+BIB                  9         22                                 3053600100002 
 TITLE      The measurement of the average number of prompt        3053600100003 
             neutrons and the distribution of prompt neutron       3053600100004 
             numbers for 2552Cf spontaneous fission                3053600100005 
@@ -22,41 +22,69 @@ HISTORY    (19800328C) KO.                                        3053600100019
            (20090312U) SD: formal corrections.                    3053600100021 
            (20120504U) VS. INC-SOURCE deleted.                    3053600100022 
            (20240216U) On. REFERENCE(CNP): Issue number deleted.  3053600100023 
-ENDBIB              21          0                                 3053600100024 
-NOCOMMON             0          0                                 3053600100025 
-ENDSUBENT           24          0                                 3053600199999 
-SUBENT        30536002   20090321                             31373053600200001 
-BIB                  3         24                                 3053600200002 
+           (20260928A) VT. Revision in 002 and Subent 003 created.3053600100024 
+ENDBIB              22          0                                 3053600100025 
+NOCOMMON             0          0                                 3053600100026 
+ENDSUBENT           25          0                                 3053600199999 
+SUBENT        30536002   20260928                             32253053600200001 
+BIB                  4         21                                 3053600200002 
 REACTION   (98-CF-252(0,F),PR,NU)                                 3053600200003 
 COMMENT    The final detection efficiency for the neutrons from   3053600200004 
            spontaneous fission of Cf-252 is 0.5818 +- 0.0022.     3053600200005 
-ERR-ANALYS (DATA-ERR) Corrections and errors in efficiency        3053600200006 
-           and Nu(pr) are following.                              3053600200007 
-            ** Efficiency **                                      3053600200008 
-                                Correction(%)  Relative error(%)  3053600200009 
-            Counting statistics                    +- 0.10        3053600200010 
-            Pulse pile-up              0.3         +- 0.06        3053600200011 
-            Crystal end effect        -0.04        +- 0.008       3053600200012 
-            Scattering by carbon      -0.4         +- 0.08        3053600200013 
-            Proton multiple scat.     -0.5         +- 0.1         3053600200014 
-            Fission n-spectrum                     +- 0.23        3053600200015 
-            Anisotroric effect        -1.75        +- 0.26        3053600200016 
-               == Sum ==              -2.39        +- 0.388       3053600200017 
-            ** Spontaneous fission **                             3053600200018 
-                                Correction(%)  Relative error(%)  3053600200019 
-            Counting statistics                    +- 0.15        3053600200020 
-            Pulse pile-up              1.02        +- 0.10        3053600200021 
-            False gate                 0.             0.          3053600200022 
-            Efficiency                +2.39        +- 0.388       3053600200023 
-            Delay gamma-rays          -0.3         +- 0.07        3053600200024 
-            French effect             -0.39        +- 0.2         3053600200025 
-               == Sum ==              +2.7         +- 0.48        3053600200026 
-ENDBIB              24          0                                 3053600200027 
-NOCOMMON             0          0                                 3053600200028 
-DATA                 2          1                                 3053600200029 
-DATA       DATA-ERR                                               3053600200030 
-PRT/FIS    PRT/FIS                                                3053600200031 
- 3.7430E+00 1.8000E-02                                            3053600200032 
-ENDDATA              3          0                                 3053600200033 
-ENDSUBENT           32          0                                 3053600299999 
-ENDENTRY             2          0                                 3053699999999 
+           The corrections in efficiency and Nu(pr) are following.3053600200006 
+            ** Efficiency **                                      3053600200007 
+                                Correction(%)  Relative error(%)  3053600200008 
+            Counting statistics                    +- 0.10        3053600200009 
+            Pulse pile-up              0.3         +- 0.06        3053600200010 
+            Crystal end effect        -0.04        +- 0.008       3053600200011 
+            Scattering by carbon      -0.4         +- 0.08        3053600200012 
+            Proton multiple scat.     -0.5         +- 0.1         3053600200013 
+            Fission n-spectrum                     +- 0.23        3053600200014 
+            Anisotroric effect        -1.75        +- 0.26        3053600200015 
+               == Sum ==              -2.39        +- 0.388       3053600200016 
+ERR-ANALYS (ERR-T) Total uncertainty of 0.48% due to:             3053600200017 
+           (ERR-S) Counting statistics (0.15%)                    3053600200018 
+           (ERR-1) Pulse pile-up (0.10%)                          3053600200019 
+           (ERR-2) Efficiency  (0.388%)                           3053600200020 
+           (ERR-3) Delay gamma-rays  (0.07%)                      3053600200021 
+           (ERR-4)  French effect (0.2%)                          3053600200022 
+HISTORY    (20260928S) VT. Restored data to original fixed values.3053600200023 
+ENDBIB              21          0                                 3053600200024 
+COMMON               5          3                                 3053600200025 
+ERR-S      ERR-1      ERR-2      ERR-3      ERR-4                 3053600200026 
+PER-CENT   PER-CENT   PER-CENT   PER-CENT   PER-CENT              3053600200027 
+       0.15       0.10      0.388       0.07        0.2           3053600200028 
+ENDCOMMON            3          0                                 3053600200029 
+DATA                 2          1                                 3053600200030 
+DATA       ERR-T                                                  3053600200031 
+PRT/FIS    PRT/FIS                                                3053600200032 
+     3.743       0.018                                            3053600200033 
+ENDDATA              3          0                                 3053600200034 
+ENDSUBENT           33          0                                 3053600299999 
+SUBENT        30536003   20260928                             32253053600300001 
+BIB                  4          4                                 3053600300002 
+REACTION   (98-CF-252(N,F),NUM,NU)                                3053600300003 
+ADD-RES    var(nu)=1.593+/-0.096                                  3053600300004 
+ERR-ANALYS (DATA-ERR) No information on sources of uncertainty    3053600300005 
+HISTORY    (20260928C) VT                                         3053600300006 
+ENDBIB               4          0                                 3053600300007 
+COMMON               1          3                                 3053600300008 
+EN-DUMMY                                                          3053600300009 
+EV                                                                3053600300010 
+     0.0253                                                       3053600300011 
+ENDCOMMON            3          0                                 3053600300012 
+DATA                 3          9                                 3053600300013 
+PART-OUT   DATA       DATA-ERR                                    3053600300014 
+NO-DIM     NO-DIM     NO-DIM                                      3053600300015 
+         0.    0.00025    0.00026                                 3053600300016 
+         1.     0.0277     0.0014                                 3053600300017 
+         2.     0.1315     0.0033                                 3053600300018 
+         3.     0.2713     0.0039                                 3053600300019 
+         4.     0.3113     0.0037                                 3053600300020 
+         5.     0.1714     0.0036                                 3053600300021 
+         6.     0.0738     0.0031                                 3053600300022 
+         7.     0.0091     0.0013                                 3053600300023 
+         8.     0.0038     0.0004                                 3053600300024 
+ENDDATA             11          0                                 3053600300025 
+ENDSUBENT           24          0                                 3053600399999 
+ENDENTRY             3          0                                 3053699999999 

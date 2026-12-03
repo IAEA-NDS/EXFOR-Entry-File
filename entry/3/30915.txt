@@ -1,8 +1,8 @@
-ENTRY            30915   20220202                             32073091500000001 
-SUBENT        30915001   20220202                             32073091500100001 
-BIB                 11         22                                 3091500100002 
-TITLE      Fission yields of In  isotopes in the thermal neutron  3091500100003 
-           fission of 235U                                        3091500100004 
+ENTRY            30915   20260710                             32253091500000001 
+SUBENT        30915001   20260710                             32253091500100001 
+BIB                 11         23                                 3091500100002 
+TITLE      Fission yields of In isotopes in the thermal neutron   3091500100003 
+            fission of 235U                                       3091500100004 
 AUTHOR     (M.Shmid, G.Engler)                                    3091500100005 
 INSTITUTE  (3ISLSOR)                                              3091500100006 
 REFERENCE  (J,ZP/A,311,113,1983)                                  3091500100007 
@@ -12,68 +12,72 @@ SAMPLE     One gram of 235U target                                3091500100010
 FACILITY   (REAC,3ISLSOR) 4 MW swimming pool reactor              3091500100011 
              Flux from external beam: 5 X 10**8 n/cm2/sec         3091500100012 
 METHOD     (OLMS) On-line isotope separator SOLIS. The ionizing   3091500100013 
-           surface used was Re at a temperature of 1,700 degr.    3091500100014 
-           This surface selectively ionizes only In isotopes,     3091500100015 
-           while for the potential contaminants, Ag, Cd, Sn and   3091500100016 
-           Sb, the ionization efficiency is three or more orders  3091500100017 
-           of magnitude lower than for In.                        3091500100018 
+            surface used was Re at a temperature of 1,700 degr.   3091500100014 
+            This surface selectively ionizes only In isotopes,    3091500100015 
+            while for the potential contaminants, Ag, Cd, Sn and  3091500100016 
+            Sb, the ionization efficiency is three or more orders 3091500100017 
+            of magnitude lower than for In.                       3091500100018 
            (BSPEC) Beta activity scans at collector over desired  3091500100019 
-           mass region.                                           3091500100020 
+            mass region.                                          3091500100020 
 ANALYSIS   (DECAY) From resolved beta-decay curves.               3091500100021 
-STATUS     (TABLE) Table 2 of Z. Phys. A,311 (1983) 113           3091500100022 
+STATUS     (TABLE,,M.Shmid+,J,ZP/A,311,113,1983) Table 2          3091500100022 
 HISTORY    (20100820C) SD                                         3091500100023 
            (20220202A) VT Revision in 002,003                     3091500100024 
-ENDBIB              22          0                                 3091500100025 
-COMMON               1          3                                 3091500100026 
-EN                                                                3091500100027 
-EV                                                                3091500100028 
-0.0253                                                            3091500100029 
-ENDCOMMON            3          0                                 3091500100030 
-ENDSUBENT           29          0                                 3091500199999 
-SUBENT        30915002   20220202                             32073091500200001 
-BIB                  8         23                                 3091500200002 
+           (20260710U) VT. Revision in 002,004                    3091500100025 
+ENDBIB              23          0                                 3091500100026 
+COMMON               1          3                                 3091500100027 
+EN                                                                3091500100028 
+EV                                                                3091500100029 
+0.0253                                                            3091500100030 
+ENDCOMMON            3          0                                 3091500100031 
+ENDSUBENT           30          0                                 3091500199999 
+SUBENT        30915002   20260710                             32253091500200001 
+BIB                  8         26                                 3091500200002 
 REACTION   (92-U-235(N,F)ELEM/MASS,CUM,FY)                        3091500200003 
 MONITOR    ((MONIT1)92-U-235(N,F)MASS,CHN,FY)                     3091500200004 
            ((MONIT2)92-U-235(N,F)49-IN-124,IND,FY,,FRC)           3091500200005 
 MONIT-REF  (21605001,K.Wolfsberg+,R,LA-5553MS,1974)               3091500200006 
-DECAY-MON  (49-IN-124-G,3.31SEC) +- 0.15SEC                       3091500200007 
+DECAY-MON  (49-IN-124-G,3.31SEC) +/- 0.15SEC                      3091500200007 
 DECAY-DATA measured in this work:                                 3091500200008 
-           ((1.)49-IN-125-G,2.43SEC) +- 0.15SEC                   3091500200009 
-           ((1.)49-IN-125-M,15.12SEC)+- 1.10SEC                   3091500200010 
-           ((2.)49-IN-126-G,1.48SEC) +- 0.10SEC                   3091500200011 
-           ((3.)49-IN-127-G,0.99SEC) +- 0.10SEC                   3091500200012 
-           ((3.)49-IN-127-M,3.76SEC) +- 0.31SEC                   3091500200013 
-           ((4.)49-IN-128-G,0.84SEC) +- 0.07SEC                   3091500200014 
-           ((5.)49-IN-129-G,0.59SEC) +- 0.02SEC                   3091500200015 
-           ((5.)49-IN-129-M,0.82SEC) +- 0.07SEC                   3091500200016 
-           ((6.)49-IN-130-M,0.51SEC) +- 0.04SEC                   3091500200017 
-           ((7.)49-IN-131-M,0.29SEC) +- 0.06SEC                   3091500200018 
-           ((8.)49-IN-132,0.22SEC)   +- 0.03SEC                   3091500200019 
+           ((1.)49-IN-125-G,2.43SEC) +/- 0.15SEC                  3091500200009 
+           ((1.)49-IN-125-M,15.12SEC)+/- 1.10SEC                  3091500200010 
+           ((2.)49-IN-126-G,1.48SEC) +/- 0.10SEC                  3091500200011 
+           ((3.)49-IN-127-G,0.99SEC) +/- 0.10SEC                  3091500200012 
+           ((3.)49-IN-127-M1,3.76SEC) +/- 0.31SEC                 3091500200013 
+           ((4.)49-IN-128-G,0.84SEC) +/- 0.07SEC                  3091500200014 
+           ((5.)49-IN-129-G,0.59SEC) +/- 0.02SEC                  3091500200015 
+           ((5.)49-IN-129-M1,0.82SEC) +/- 0.07SEC                 3091500200016 
+           ((6.)49-IN-130-M1,0.51SEC) +/- 0.04SEC                 3091500200017 
+           ((7.)49-IN-131-G,0.29SEC) +/- 0.06SEC                  3091500200018 
+           ((8.)49-IN-132,0.22SEC)   +/- 0.03SEC                  3091500200019 
 REL-REF    (R,23347019,E.Lund+,J,ZP/A,294,233,1980)               3091500200020 
             129gIn half life                                      3091500200021 
            (R,23347022,E.Lund+,J,ZP/A,294,233,1980)               3091500200022 
             132gIn half life                                      3091500200023 
 ERR-ANALYS (DATA-ERR) No information on source of uncertainties.  3091500200024 
 HISTORY    (20220202A) VT. REL-REF added                          3091500200025 
-ENDBIB              23          0                                 3091500200026 
-COMMON               4          3                                 3091500200027 
-ELEMENT    MASS-NRM   MONIT1     MONIT2                           3091500200028 
-NO-DIM     NO-DIM     PC/FIS     NO-DIM                           3091500200029 
-        49.       124.      0.022      0.02                       3091500200030 
-ENDCOMMON            3          0                                 3091500200031 
-DATA                 4          8                                 3091500200032 
-MASS       DATA       DATA-ERR   DECAY-FLAG                       3091500200033 
-NO-DIM     PC/FIS     PC/FIS     NO-DIM                           3091500200034 
-       125.      0.022      0.002       1.                        3091500200035 
-       126.      0.031      0.006       2.                        3091500200036 
-       127.      0.060      0.015       3.                        3091500200037 
-       128.      0.039      0.011       4.                        3091500200038 
-       129.      0.053      0.020       5.                        3091500200039 
-       130.      0.013      0.004       6.                        3091500200040 
-       131.      0.016      0.005       7.                        3091500200041 
-       132.      0.007      0.003       8.                        3091500200042 
-ENDDATA             10          0                                 3091500200043 
-ENDSUBENT           42          0                                 3091500299999 
+           (20260710U) VT. DECAY-DATA: 49-IN-127-M->49-IN-127-M1; 3091500200026 
+            49-IN-129-M->49-IN-129-M1; 49-IN-130-M->49-IN-130-M1; 3091500200027 
+            49-IN-131-M-> 49-IN-131-G replaced.                   3091500200028 
+ENDBIB              26          0                                 3091500200029 
+COMMON               4          3                                 3091500200030 
+ELEMENT    MASS-NRM   MONIT1     MONIT2                           3091500200031 
+NO-DIM     NO-DIM     PC/FIS     NO-DIM                           3091500200032 
+        49.       124.      0.022      0.02                       3091500200033 
+ENDCOMMON            3          0                                 3091500200034 
+DATA                 4          8                                 3091500200035 
+MASS       DATA       DATA-ERR   DECAY-FLAG                       3091500200036 
+NO-DIM     PC/FIS     PC/FIS     NO-DIM                           3091500200037 
+       125.      0.022      0.002       1.                        3091500200038 
+       126.      0.031      0.006       2.                        3091500200039 
+       127.      0.060      0.015       3.                        3091500200040 
+       128.      0.039      0.011       4.                        3091500200041 
+       129.      0.053      0.020       5.                        3091500200042 
+       130.      0.013      0.004       6.                        3091500200043 
+       131.      0.016      0.005       7.                        3091500200044 
+       132.      0.007      0.003       8.                        3091500200045 
+ENDDATA             10          0                                 3091500200046 
+ENDSUBENT           45          0                                 3091500299999 
 SUBENT        30915003   20220203                             32073091500300001 
 BIB                  4          4                                 3091500300002 
 REACTION   (92-U-235(N,F)ELEM/MASS,CUM,FY,,FRC)                   3091500300003 
@@ -100,30 +104,31 @@ NO-DIM     NO-DIM     NO-DIM                                      3091500300015
        132.     0.0017     0.0007                                 3091500300024 
 ENDDATA             11          0                                 3091500300025 
 ENDSUBENT           24          0                                 3091500399999 
-SUBENT        30915004   20220202                             32073091500400001 
-BIB                  5          5                                 3091500400002 
+SUBENT        30915004   20260710                             32253091500400001 
+BIB                  5          6                                 3091500400002 
 REACTION   (92-U-235(N,F)MASS,CHN,FY)                             3091500400003 
 MONITOR    (92-U-235(N,F)MASS,CHN,FY)                             3091500400004 
-MONIT-REF  (,B.F.Rider,R,NEDO-12154-3(C),198110)                  3091500400005 
+MONIT-REF  (,B.F.Rider,R,NEDO-12154-3(C),1981)                    3091500400005 
 STATUS     (DEP,30915002) Cumulative yields                       3091500400006 
 HISTORY    (20220202T) VT. Moved from 002.                        3091500400007 
-ENDBIB               5          0                                 3091500400008 
-COMMON               2          3                                 3091500400009 
-MASS-NRM   MONIT                                                  3091500400010 
-NO-DIM     PC/FIS                                                 3091500400011 
-   124.     0.022                                                 3091500400012 
-ENDCOMMON            3          0                                 3091500400013 
-DATA                 2          8                                 3091500400014 
-MASS       DATA                                                   3091500400015 
-NO-DIM     PC/FIS                                                 3091500400016 
-       125.      0.030                                            3091500400017 
-       126.      0.055                                            3091500400018 
-       127.      0.125                                            3091500400019 
-       128.      0.350                                            3091500400020 
-       129.      0.650                                            3091500400021 
-       130.      1.70                                             3091500400022 
-       131.      2.82                                             3091500400023 
-       132.      4.20                                             3091500400024 
-ENDDATA             10          0                                 3091500400025 
-ENDSUBENT           24          0                                 3091500499999 
+           (20260710U) VT. MONIT-REF: 198010->1980 replaced       3091500400008 
+ENDBIB               6          0                                 3091500400009 
+COMMON               2          3                                 3091500400010 
+MASS-NRM   MONIT                                                  3091500400011 
+NO-DIM     PC/FIS                                                 3091500400012 
+   124.     0.022                                                 3091500400013 
+ENDCOMMON            3          0                                 3091500400014 
+DATA                 2          8                                 3091500400015 
+MASS       DATA                                                   3091500400016 
+NO-DIM     PC/FIS                                                 3091500400017 
+       125.      0.030                                            3091500400018 
+       126.      0.055                                            3091500400019 
+       127.      0.125                                            3091500400020 
+       128.      0.350                                            3091500400021 
+       129.      0.650                                            3091500400022 
+       130.      1.70                                             3091500400023 
+       131.      2.82                                             3091500400024 
+       132.      4.20                                             3091500400025 
+ENDDATA             10          0                                 3091500400026 
+ENDSUBENT           25          0                                 3091500499999 
 ENDENTRY             4          0                                 3091599999999 

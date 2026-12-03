@@ -1,8 +1,8 @@
-ENTRY            31858   20230809                             32103185800000001 
-SUBENT        31858001   20230808                             32103185800100001 
-BIB                 15         29                                 3185800100002 
+ENTRY            31858   20260713                             32253185800000001 
+SUBENT        31858001   20260713                             32253185800100001 
+BIB                 15         30                                 3185800100002 
 TITLE      Measurement of dosimetrical cross sections with        3185800100003 
-           14.05 MeV neutrons from compact neutron generator      3185800100004 
+            14.05 MeV neutrons from compact neutron generator     3185800100004 
 AUTHOR     (M.Kostal, T.Czakoj, P.Alexa, J.Simon, M.Zmeskal,      3185800100005 
             M.Schulc, A.Krechlerova, T.Peltan, F.Mravec,          3185800100006 
             F.Cvachovec, V.Rypar, R.Uhlar, O.Harkut, Z.Matej)     3185800100007 
@@ -14,14 +14,14 @@ REL-REF    (R,,A.Trkov+,J,NDS,163,1,2020) decay data given        3185800100012
 FACILITY   (NGEN,3CZRCZR) MP-320 neutron generator at Technical   3185800100013 
                           University of Ostrava                   3185800100014 
 INC-SOURCE (REAC) Neutron emission is ~ 1 E+08 n/sec with maximum 3185800100015 
-           attainable neutron flux of about 3 E+05 cm2/sec.       3185800100016 
+            attainable neutron flux of about 3 E+05 cm2/sec.      3185800100016 
 DETECTOR   (HPGE)                                                 3185800100017 
 METHOD     (ACTIV)                                                3185800100018 
 MONITOR    (13-AL-27(N,A)11-NA-24,,SIG)                           3185800100019 
 MONIT-REF  (,,3,IRDFF-II,,2019)                                   3185800100020 
 CORRECTION Due to varying thicknesses of the foils, the           3185800100021 
-           calculational correction to the actual flux was        3185800100022 
-           performed with Geant4.                                 3185800100023 
+            calculational correction to the actual flux was       3185800100022 
+            performed with Geant4.                                3185800100023 
 ERR-ANALYS (ERR-T) Total uncertainty due to:                      3185800100024 
             - net peak area measurement                           3185800100025 
             - position uncertainty on target                      3185800100026 
@@ -30,13 +30,14 @@ ERR-ANALYS (ERR-T) Total uncertainty due to:                      3185800100024
 STATUS     (APRVD) Approved by Michal Kostal (2023-08-10)         3185800100029 
            (TABLE,,M.Kostal++,J,ANE,191,109904,2023) Table 4      3185800100030 
 HISTORY    (20230809C) VT+On                                      3185800100031 
-ENDBIB              29          0                                 3185800100032 
-COMMON               2          3                                 3185800100033 
-EN         ERR-1                                                  3185800100034 
-MEV        PER-CENT                                               3185800100035 
-      14.05        1.9                                            3185800100036 
-ENDCOMMON            3          0                                 3185800100037 
-ENDSUBENT           36          0                                 3185800199999 
+           (20260713A) VT. Revision in 005                        3185800100032 
+ENDBIB              30          0                                 3185800100033 
+COMMON               2          3                                 3185800100034 
+EN         ERR-1                                                  3185800100035 
+MEV        PER-CENT                                               3185800100036 
+      14.05        1.9                                            3185800100037 
+ENDCOMMON            3          0                                 3185800100038 
+ENDSUBENT           37          0                                 3185800199999 
 SUBENT        31858002   20230809                             32103185800200001 
 BIB                  1          1                                 3185800200002 
 REACTION   (22-TI-0(N,X)21-SC-47,,SIG)                            3185800200003 
@@ -73,19 +74,20 @@ B          PER-CENT                                               3185800400010
      0.0619        3.7                                            3185800400011 
 ENDDATA              3          0                                 3185800400012 
 ENDSUBENT           11          0                                 3185800499999 
-SUBENT        31858005   20230809                             32103185800500001 
-BIB                  3          3                                 3185800500002 
-REACTION   (41-NB-93(N,2N)41-NB-92,,SIG)                          3185800500003 
+SUBENT        31858005   20260713                             32253185800500001 
+BIB                  4          4                                 3185800500002 
+REACTION   (41-NB-93(N,2N)41-NB-92-M,,SIG)                        3185800500003 
 SAMPLE     93Nb target (dia.=1.8 cm, thick.=0.1 cm)               3185800500004 
 DECAY-DATA (41-NB-92,,DG,934.4)                                   3185800500005 
-ENDBIB               3          0                                 3185800500006 
-NOCOMMON             0          0                                 3185800500007 
-DATA                 2          1                                 3185800500008 
-DATA       ERR-T                                                  3185800500009 
-B          PER-CENT                                               3185800500010 
-      0.466        4.0                                            3185800500011 
-ENDDATA              3          0                                 3185800500012 
-ENDSUBENT           11          0                                 3185800599999 
+HISTORY    (20260713A) VT. REACTION: SF4:-M added.                3185800500006 
+ENDBIB               4          0                                 3185800500007 
+NOCOMMON             0          0                                 3185800500008 
+DATA                 2          1                                 3185800500009 
+DATA       ERR-T                                                  3185800500010 
+B          PER-CENT                                               3185800500011 
+      0.466        4.0                                            3185800500012 
+ENDDATA              3          0                                 3185800500013 
+ENDSUBENT           12          0                                 3185800599999 
 SUBENT        31858006   20230809                             32103185800600001 
 BIB                  3          4                                 3185800600002 
 REACTION   (39-Y-89(N,2N)39-Y-88,,SIG)                            3185800600003 

@@ -1,153 +1,172 @@
-ENTRY            31515   20160929                             317531515  0    1 
-SUBENT        31515001   20160929                             317531515  1    1 
-BIB                 17         63                                 31515  1    2 
-INSTITUTE  (3ARGCAB)                                              31515  1    3 
-REFERENCE  (J,JRN,244,417,2000) Data are given                    31515  1    4 
-           (J,RCA,78,11,1997) Some details of method are given    31515  1    5 
-           (J,NSE,127,245,1997) Details of the activity           31515  1    6 
-           measurements, the calculations of cross sections and   31515  1    7 
-           the evaluation of systematic uncertainties are given.  31515  1    8 
-           They are coded under INC-SPECT, DETECTOR, MONITOR and  31515  1    9 
-           DECAY-MON                                              31515  1   10 
-AUTHOR     (M.A.Arribere,I.M.Cohen,A.J.Kestelman,                 31515  1   11 
-           S.Ribeiro Guevara)                                     31515  1   12 
-TITLE      Use of the absolute parametric method to evaluate      31515  1   13 
-           the analytic significance of threshold reactions       31515  1   14 
-           on P, Si, Al and Mg by NAA                             31515  1   15 
-FACILITY   (REAC,3ARGCAB)                                         31515  1   16 
-INC-SOURCE (REAC) Neutrons from RA-6 materials test reactor       31515  1   17 
-           at Centre Atomico Barilochi with thermal neutron flux  31515  1   18 
-           about 6.0E+12 neutrons/cm**2/sec, epithermal neutron   31515  1   19 
-           flux about 3.0E+11 neutrons/cm**2/sec and fast neutron 31515  1   20 
-           flux about 2.0E+12 neutrons/cm**2/sec                  31515  1   21 
-INC-SPECT  Undisturbed U-235 fission spectrum. Set of 8           31515  1   22 
-           activation detectors having thresholds from 2.6 to     31515  1   23 
-           11.6 MeV were used to show that flux of fission        31515  1   24 
-           neutrons is undisturbed                                31515  1   25 
-SAMPLE     High purity metallic (Al - 99.9998% purity, Mg, Si -   31515  1   26 
-           spectrographic purity) and pure chemical compounds     31515  1   27 
-             (SiO2, PO4KH2, PO4K2H) dried and kept in a           31515  1   28 
-           desiccator up to a moment of irradiation               31515  1   29 
-METHOD     (ACTIV) Activation method with registration of         31515  1   30 
-           secondary gamma-ray spectra.                           31515  1   31 
-DETECTOR   (HPGE) 67 cm*3 ORTEC high-purity germanium intrinsic-N 31515  1   32 
-           coaxial detector with resolution 2 keV at 1.33 MeV.    31515  1   33 
-           The detector absolute efficiency curve was obtained    31515  1   34 
-           with IAEA standard sources (Am-241, Ba-133, Co-60,     31515  1   35 
-           Cs-137, Eu-152) calibrated within 2 per-cent           31515  1   36 
-           uncertainty. Ra-226 source was also used               31515  1   37 
-MONITOR    (28-NI-58(N,P)27-CO-58,,SIG,,FIS)                      31515  1   38 
-MONIT-REF  (,J.H.Baard+,B,BAARD,,1989)                            31515  1   39 
-DECAY-MON  (27-CO-58-G,70.82D,DG,810.772,.9944) From MONIT-REF.   31515  1   40 
-           Gamma self-attenuation factor for 811.79 keV line in   31515  1   41 
-           nickel foil and wire was calculated as 0.992           31515  1   42 
-           and 0.981, respectively.                               31515  1   43 
-ERR-ANALYS (ERR-T) The total uncertainty was determined by        31515  1   44 
-            propagation of the following partial uncertainties.   31515  1   45 
-           (ERR-S) The statistical component was obtained as      31515  1   46 
-            weighed averaged for few measurements.                31515  1   47 
-           (MONIT-ERR) reference cross section ( 2.8% )           31515  1   48 
-           (ERR-1,2.,3.) 2 to 3% - uncertainty in the detector    31515  1   49 
-           absolute efficiency determination                      31515  1   50 
-            - other systematic uncertainties                      31515  1   51 
-CORRECTION Irradiation of bare and cadmium covered samples in the 31515  1   52 
-           reactor core, and of bare samples in the thermal       31515  1   53 
-           column were used for the investigation of the          31515  1   54 
-           impurities which could respectively interfere, through 31515  1   55 
-           (n,gamma) or threshold reactions, the measurement      31515  1   56 
-           of the cross sections                                  31515  1   57 
-STATUS     Data from main reference.                              31515  1   58 
-HISTORY    (20010507C) Compiled by VP                             31515  1   59 
-           (20011105U) OS. STATUS and MONIT-REF added, other small31515  1   60 
-             BIB changes.                                         31515  1   61 
-           (20090604A) SD: shifted opening parenthesis from       31515  1   62 
-                      column 12  in SAMPLE                        31515  1   63 
-           (20160922U) VS. SF4 in MONITOR corrected.              31515  1   64 
-                       Coded info in ERR-ANALYS added.            31515  1   65 
-ENDBIB              63          0                                 31515  1   66 
-COMMON               3          3                                 31515  1   67 
-KT-DUMMY   MONIT      MONIT-ERR                                   31515  1   68 
-MEV        MB         MB                                          31515  1   69 
- 1.32       111.       3.                                         31515  1   70 
-ENDCOMMON            3          0                                 31515  1   71 
-ENDSUBENT           70          0                                 31515  199999 
-SUBENT        31515002   20010507                             00003151500200001 
-BIB                  4          6                                 3151500200002 
+ENTRY            31515   20260612                             32253151500000001 
+SUBENT        31515001   20260612                             32253151500100001 
+BIB                 17         51                                 3151500100002 
+TITLE      Use of the absolute parametric method to evaluate      3151500100003 
+            the analytic significance of threshold reactions      3151500100004 
+            on P, Si, Al and Mg by NAA                            3151500100005 
+AUTHOR     (M.A.Arribere, I.M.Cohen, A.J.Kestelman,               3151500100006 
+            S.Ribeiro Guevara)                                    3151500100007 
+INSTITUTE  (3ARGCAB,3ARGCNE)                                      3151500100008 
+REFERENCE  (J,JRN,244,417,2000)                                   3151500100009 
+REL-REF    (M,31510001,P.M.Suarez+,J,NSE,127,245,1997)            3151500100010 
+            Experimental details                                  3151500100011 
+FACILITY   (REAC,3ARGCAB)                                         3151500100012 
+INC-SOURCE (REAC) Neutrons from RA-6 materials test reactor       3151500100013 
+            at Centre Atomico Barilochi with thermal neutron flux 3151500100014 
+            about 6.0E+12 neutrons/cm**2/sec, epithermal neutron  3151500100015 
+            flux about 3.0E+11 neutrons/cm**2/sec and fast neutron3151500100016 
+            flux about 2.0E+12 neutrons/cm**2/sec                 3151500100017 
+INC-SPECT  Undisturbed U-235 fission spectrum. Set of 8           3151500100018 
+            activation detectors having thresholds from 2.6 to    3151500100019 
+            11.6 MeV were used to show that flux of fission       3151500100020 
+            neutrons is undisturbed                               3151500100021 
+SAMPLE     High purity metallic (Al-99.9998% purity, Mg, Si -     3151500100022 
+            spectrographic purity) and pure chemical compounds    3151500100023 
+            (SiO2, PO4KH2, PO4K2H) dried and kept in a            3151500100024 
+            desiccator up to a moment of irradiation              3151500100025 
+DETECTOR   (HPGE) A 67 cm3 ORTEC detector with resolution (2 keV  3151500100026 
+             at 1.33 MeV) was used. The detector absolute         3151500100027 
+            efficiency curve was obtained with IAEA standard      3151500100028 
+            sources (Am-241, Ba-133, Co-60, Cs-137, Eu-152)       3151500100029 
+            calibrated within 2% uncertainty.                     3151500100030 
+METHOD     (ACTIV) Activation method with registration of         3151500100031 
+            secondary gamma-ray spectra.                          3151500100032 
+MONITOR    (28-NI-58(N,P)27-CO-58,,SIG,,FIS)                      3151500100033 
+DECAY-MON  (27-CO-58-G,70.82D,DG,810.772,.9944) Data are taken    3151500100034 
+            from J.H. Baard, W.L. Zijp and H. Nolthenius, Nuclear 3151500100035 
+            Data Guide for Reactor Neutron Metrology, Kluwer      3151500100036 
+            Academic Publishers, Dordrecht, The Netherlands, 1989 3151500100037 
+CORRECTION Irradiation of bare and cadmium covered samples in the 3151500100038 
+            reactor core, and of bare samples in the thermal      3151500100039 
+            column were used for the investigation of the         3151500100040 
+            impurities which could respectively interfere, through3151500100041 
+            (n,gamma) or threshold reactions, the measurement     3151500100042 
+            of the cross sections                                 3151500100043 
+ERR-ANALYS (DATA-ERR) No information on source of uncertainty     3151500100044 
+STATUS     (TABLE,,M.A.Arribere+,J,JRN,244,417,2000) Abstract     3151500100045 
+HISTORY    (20010507C) Compiled by VP                             3151500100046 
+           (20011105U) OS. STATUS and MONIT-REF added, other small3151500100047 
+             BIB changes.                                         3151500100048 
+           (20090604A) SD: shifted opening parenthesis from       3151500100049 
+                      column 12  in SAMPLE                        3151500100050 
+           (20160922U) VS. SF4 in MONITOR corrected.              3151500100051 
+                       Coded info in ERR-ANALYS added.            3151500100052 
+           (20260612A) VT. Entry revised. Subents 007-009 added.  3151500100053 
+ENDBIB              51          0                                 3151500100054 
+COMMON               3          3                                 3151500100055 
+EN-DUMMY   MONIT      MONIT-ERR                                   3151500100056 
+MEV        MB         MB                                          3151500100057 
+ 1.5       111.       3.                                          3151500100058 
+ENDCOMMON            3          0                                 3151500100059 
+ENDSUBENT           58          0                                 3151500199999 
+SUBENT        31515002   20260612                             32253151500200001 
+BIB                  3          3                                 3151500200002 
 REACTION   (12-MG-24(N,P)11-NA-24,,SIG,,FIS)                      3151500200003 
-DECAY-DATA (11-NA-24,14.9590HR,DG,1368.60,1.0)                    3151500200004 
-ANALYSIS   The measurements of Mg-24(n,p) cross section was done  3151500200005 
-           for testing of the methodology. Good agreement with    3151500200006 
-           the results of latest measurements was obtained        3151500200007 
-ERR-ANALYS Total uncertainty is given                             3151500200008 
-ENDBIB               6          0                                 3151500200009 
-NOCOMMON             0          0                                 3151500200010 
-DATA                 2          1                                 3151500200011 
-DATA       ERR-T                                                  3151500200012 
-MB         MB                                                     3151500200013 
- 1.441      0.092                                                 3151500200014 
-ENDDATA              3          0                                 3151500200015 
-ENDSUBENT           14          0                                 3151500299999 
-SUBENT        31515003   20010507                             00003151500300001 
+DECAY-DATA (11-NA-24,14.9590HR,DG,1368.60,1.00)                   3151500200004 
+HISTORY    (20260615A) VT. REACTION: ERR-T->DATA-ERR replaced     3151500200005 
+ENDBIB               3          0                                 3151500200006 
+NOCOMMON             0          0                                 3151500200007 
+DATA                 2          1                                 3151500200008 
+DATA       DATA-ERR                                               3151500200009 
+MB         MB                                                     3151500200010 
+ 1.441      0.092                                                 3151500200011 
+ENDDATA              3          0                                 3151500200012 
+ENDSUBENT           11          0                                 3151500299999 
+SUBENT        31515003   20260612                             32253151500300001 
 BIB                  3          6                                 3151500300002 
 REACTION   (12-MG-25(N,P)11-NA-25,,SIG,,FIS)                      3151500300003 
-DECAY-DATA (11-NA-25,59.1SEC,DG,389.698,0.1265)                   3151500300004 
-           (11-NA-25,59.1SEC,DG,585.032,0.1296)                   3151500300005 
-           (11-NA-25,59.1SEC,DG,974.720,0.1489)                   3151500300006 
-           (11-NA-25,59.1SEC,DG,1611.703,0.0945)                  3151500300007 
-ERR-ANALYS Total uncertainty is given                             3151500300008 
+DECAY-DATA (11-NA-25,59.1SEC,DG,389.698,0.1265,                   3151500300004 
+                             DG,585.032,0.1296,                   3151500300005 
+                             DG,974.720,0.1489,                   3151500300006 
+                             DG,1611.703,0.0945)                  3151500300007 
+HISTORY    (20260615A) VT. REACTION: ERR-T->DATA-ERR replaced     3151500300008 
 ENDBIB               6          0                                 3151500300009 
 NOCOMMON             0          0                                 3151500300010 
 DATA                 2          1                                 3151500300011 
-DATA       ERR-T                                                  3151500300012 
+DATA       DATA-ERR                                               3151500300012 
 MB         MB                                                     3151500300013 
  1.57       0.12                                                  3151500300014 
 ENDDATA              3          0                                 3151500300015 
 ENDSUBENT           14          0                                 3151500399999 
-SUBENT        31515004   20010507                             00003151500400001 
-BIB                  4          6                                 3151500400002 
+SUBENT        31515004   20260612                             32253151500400001 
+BIB                  3          3                                 3151500400002 
 REACTION   (13-AL-27(N,P)12-MG-27,,SIG,,FIS)                      3151500400003 
 DECAY-DATA (12-MG-27,9.458MIN,DG,843.762,0.731)                   3151500400004 
-ANALYSIS   The measurements of Al-27(n,p) cross section was done  3151500400005 
-           for testing of the methodology. Good agreement with    3151500400006 
-           the results of latest measurements was obtained        3151500400007 
-ERR-ANALYS Statistical and total uncertainties are given          3151500400008 
-ENDBIB               6          0                                 3151500400009 
-NOCOMMON             0          0                                 3151500400010 
-DATA                 2          1                                 3151500400011 
-DATA       ERR-T                                                  3151500400012 
-MB         MB                                                     3151500400013 
- 3.84       0.18                                                  3151500400014 
-ENDDATA              3          0                                 3151500400015 
-ENDSUBENT           14          0                                 3151500499999 
-SUBENT        31515005   20010507                             00003151500500001 
-BIB                  4          6                                 3151500500002 
+HISTORY    (20260615A) VT. REACTION: ERR-T->DATA-ERR replaced     3151500400005 
+ENDBIB               3          0                                 3151500400006 
+NOCOMMON             0          0                                 3151500400007 
+DATA                 2          1                                 3151500400008 
+DATA       DATA-ERR                                               3151500400009 
+MB         MB                                                     3151500400010 
+ 3.84       0.18                                                  3151500400011 
+ENDDATA              3          0                                 3151500400012 
+ENDSUBENT           11          0                                 3151500499999 
+SUBENT        31515005   20260612                             32253151500500001 
+BIB                  3          3                                 3151500500002 
 REACTION   (13-AL-27(N,A)11-NA-24,,SIG,,FIS)                      3151500500003 
-DECAY-DATA (11-NA-24,14.9590HR,DG,1368.60,1.0)                    3151500500004 
-ANALYSIS   The measurements of Al-27(n,a) cross section was done  3151500500005 
-           for testing of the methodology. Good agreement with    3151500500006 
-           the results of latest measurements was obtained        3151500500007 
-ERR-ANALYS Statistical and total uncertainties are given          3151500500008 
-ENDBIB               6          0                                 3151500500009 
-NOCOMMON             0          0                                 3151500500010 
-DATA                 2          1                                 3151500500011 
-DATA       ERR-T                                                  3151500500012 
-MB         MB                                                     3151500500013 
- 0.721      0.028                                                 3151500500014 
-ENDDATA              3          0                                 3151500500015 
-ENDSUBENT           14          0                                 3151500599999 
-SUBENT        31515006   20010507                             00003151500600001 
+DECAY-DATA (11-NA-24,14.9590HR,DG,1368.60,1.00)                   3151500500004 
+HISTORY    (20260615A) VT. REACTION: ERR-T->DATA-ERR replaced     3151500500005 
+ENDBIB               3          0                                 3151500500006 
+NOCOMMON             0          0                                 3151500500007 
+DATA                 2          1                                 3151500500008 
+DATA       DATA-ERR                                               3151500500009 
+MB         MB                                                     3151500500010 
+ 0.721      0.028                                                 3151500500011 
+ENDDATA              3          0                                 3151500500012 
+ENDSUBENT           11          0                                 3151500599999 
+SUBENT        31515006   20260612                             32253151500600001 
 BIB                  4          5                                 3151500600002 
 REACTION   (14-SI-28(N,P)13-AL-28,,SIG,,FIS)                      3151500600003 
 DECAY-DATA (13-AL-28,2.2414MIN,DG,1778.99,1.0)                    3151500600004 
-ANALYSIS   Result of weighted avarage for 4 Si and 3 SiO2 samples 3151500600005 
-           measurements                                           3151500600006 
-ERR-ANALYS Total uncertainty is given                             3151500600007 
+ANALYSIS   Result of weighted average for 4 Si and 3 SiO2 samples 3151500600005 
+            measurements                                          3151500600006 
+HISTORY    (20260615A) VT. REACTION: ERR-T->DATA-ERR replaced     3151500600007 
 ENDBIB               5          0                                 3151500600008 
 NOCOMMON             0          0                                 3151500600009 
 DATA                 2          1                                 3151500600010 
-DATA       ERR-T                                                  3151500600011 
+DATA       DATA-ERR                                               3151500600011 
 MB         MB                                                     3151500600012 
  5.68       0.25                                                  3151500600013 
 ENDDATA              3          0                                 3151500600014 
 ENDSUBENT           13          0                                 3151500699999 
-ENDENTRY             6          0                                 3151599999999 
+SUBENT        31515007   20260612                             32253151500700001 
+BIB                  3          3                                 3151500700002 
+REACTION   (14-SI-29(N,P)13-AL-29,,SIG,,FIS)                      3151500700003 
+DECAY-DATA (13-AL-29,6.56MIN,DG,1273.36,0.9130)                   3151500700004 
+HISTORY    (20260612C) VT                                         3151500700005 
+ENDBIB               3          0                                 3151500700006 
+NOCOMMON             0          0                                 3151500700007 
+DATA                 2          1                                 3151500700008 
+DATA       DATA-ERR                                               3151500700009 
+MB         MB                                                     3151500700010 
+ 3.02       0.15                                                  3151500700011 
+ENDDATA              3          0                                 3151500700012 
+ENDSUBENT           11          0                                 3151500799999 
+SUBENT        31515008   20260612                             32253151500800001 
+BIB                  3          4                                 3151500800002 
+REACTION   (14-SI-30(N,A)12-MG-27,,SIG,,FIS)                      3151500800003 
+DECAY-DATA (12-MG-27,9.458MIN,DG,843.762,0.731,                   3151500800004 
+                              DG,1014.43,0.2910)                  3151500800005 
+HISTORY    (20260612C) VT                                         3151500800006 
+ENDBIB               4          0                                 3151500800007 
+NOCOMMON             0          0                                 3151500800008 
+DATA                 2          1                                 3151500800009 
+DATA       DATA-ERR                                               3151500800010 
+MB         MB                                                     3151500800011 
+ 0.1346       0.0090                                              3151500800012 
+ENDDATA              3          0                                 3151500800013 
+ENDSUBENT           12          0                                 3151500899999 
+SUBENT        31515009   20260612                             32253151500900001 
+BIB                  3          3                                 3151500900002 
+REACTION   (15-P-31(N,A)13-AL-28,,SIG,,FIS)                       3151500900003 
+DECAY-DATA (13-AL-28,2.2414MIN,DG,1778.99,1.00)                   3151500900004 
+HISTORY    (20260615C) VT                                         3151500900005 
+ENDBIB               3          0                                 3151500900006 
+NOCOMMON             0          0                                 3151500900007 
+DATA                 2          1                                 3151500900008 
+DATA       DATA-ERR                                               3151500900009 
+MB         MB                                                     3151500900010 
+  1.912       0.083                                               3151500900011 
+ENDDATA              3          0                                 3151500900012 
+ENDSUBENT           11          0                                 3151500999999 
+ENDENTRY             9          0                                 3151599999999 

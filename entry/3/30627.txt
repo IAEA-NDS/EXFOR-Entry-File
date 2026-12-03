@@ -1,29 +1,31 @@
-ENTRY            30627   20211005                             320230627  0    1 
-SUBENT        30627001   20211005                             320230627  1    1 
-BIB                 13         20                                 30627  1    2 
-INSTITUTE  (3MORMOH)                                              30627  1    3 
-REFERENCE  (P,MOH-4,12,1981) in French                            30627  1    4 
-AUTHOR     (M.Viennot, A.Chiadli, G.Paic)                         30627  1    5 
-TITLE      The cross-sections of (n,p) reactions on the nuclide   30627  1    6 
-           with Z =22 to 29 in the neutron energy range between   30627  1    7 
-           13.5 and 15 MeV                                        30627  1    8 
-FACILITY   (CCW,3MORMOH) Sames +-400kV accelerator                30627  1    9 
-INC-SOURCE (D-T)                                                  30627  1   10 
-SAMPLE     Metallic powder natural, pure or oxide.                30627  1   11 
-METHOD     (ACTIV)                                                30627  1   12 
-DETECTOR   (GELI) Coaxial Ge(Li) detector with a 4000-channel     30627  1   13 
-                  pulse height analyzer                           30627  1   14 
-PART-DET   (DG)                                                   30627  1   15 
-ERR-ANALYS No error given                                         30627  1   16 
-STATUS     (TABLE) Data from Annual Rep. No.4 of Univ. Mohammed V.30627  1   17 
-HISTORY    (19820525C) KO.                                        30627  1   18 
-           (19850304A) DG. Superseded subentries 002, 004-008     30627  1   19 
-           (20090429U) On. BIB updated, 003 corrected             30627  1   20 
-           (20210930A) VS. REACTION corrected to elemental cross  30627  1   21 
-                           section in 002 and 004.                30627  1   22 
-ENDBIB              20          0                                 30627  1   23 
-NOCOMMON             0          0                                 30627  1   24 
-ENDSUBENT           23          0                                 30627  199999 
+ENTRY            30627   20260819                             32253062700000001 
+SUBENT        30627001   20260819                             32253062700100001 
+BIB                 12         22                                 3062700100002 
+TITLE      The cross-sections of (n,p) reactions on the nuclide   3062700100003 
+            with Z=22 to 29 in the neutron energy range between   3062700100004 
+            13.5 and 15 MeV                                       3062700100005 
+AUTHOR     (M.Viennot, A.Chiadli, G.Paic)                         3062700100006 
+INSTITUTE  (3MORMOH)                                              3062700100007 
+REFERENCE  (P,MOH-4,12,1981) in French                            3062700100008 
+FACILITY   (CCW,3MORMOH) Sames +/-400kV accelerator               3062700100009 
+INC-SOURCE (D-T)                                                  3062700100010 
+SAMPLE     Metallic powder natural, pure or oxide.                3062700100011 
+DETECTOR   (GELI) Coaxial Ge(Li) detector with a 4000-channel     3062700100012 
+                  pulse height analyzer                           3062700100013 
+METHOD     (ACTIV)                                                3062700100014 
+MONITOR    ((MONIT1)13-AL-27(N,P)12-MG-27,,SIG)                   3062700100015 
+           ((MONIT2)13-AL-27(N,A)11-NA-24,,SIG)                   3062700100016 
+STATUS     (TABLE,,M.Viennot+,P,MOH-4,12,1981)                    3062700100017 
+HISTORY    (19820525C) KO.                                        3062700100018 
+           (19850304A) DG. Superseded subentries 002, 004-008     3062700100019 
+           (20090429U) On. BIB updated, 003 corrected             3062700100020 
+           (20210930A) VS. REACTION corrected to elemental cross  3062700100021 
+                           section in 002 and 004.                3062700100022 
+           (20260819A) VT. Entry revised. MONITOR added in 001    3062700100023 
+             from 003.                                            3062700100024 
+ENDBIB              22          0                                 3062700100025 
+NOCOMMON             0          0                                 3062700100026 
+ENDSUBENT           25          0                                 3062700199999 
 SUBENT        30627002   20211005                             320230627  2    1 
 BIB                  3          4                                 30627  2    2 
 REACTION   (22-TI-0(N,X)21-SC-46,,SIG)                            30627  2    3 
@@ -44,81 +46,128 @@ MEV        MB         MB         MB                               30627  2   11
 14.86      267.       71.2       111.3                            30627  2   18 
 ENDDATA              9          0                                 30627  2   19 
 ENDSUBENT           18          0                                 30627  299999 
-SUBENT        30627003   20090429                             31363062700300001 
-BIB                  4          8                                 3062700300002 
+SUBENT        30627003   20260819                             32253062700300001 
+BIB                  3          8                                 3062700300002 
 REACTION   ((22-TI-47(N,P)21-SC-47,,SIG)+                         3062700300003 
            (22-TI-48(N,X)21-SC-47,,SIG,,RAB))                     3062700300004 
            Cross section for natural sample divided by            3062700300005 
-           natural isotopic abundance of Ti-47                    3062700300006 
-SAMPLE     Isotopic abundance of Ti-47 used by authors is unknown.3062700300007 
-MONITOR    ((MONIT1)13-AL-27(N,P)12-MG-27,,SIG)                   3062700300008 
-           ((MONIT2)13-AL-27(N,A)11-NA-24,,SIG)                   3062700300009 
-HISTORY    (20090429A) On. REACTION corrected (Memo CP-D/546)     3062700300010 
+            natural isotopic abundance of Ti-47                   3062700300006 
+SAMPLE     Natural Ti powder                                      3062700300007 
+HISTORY    (20090429A) On. REACTION corrected (Memo CP-D/546)     3062700300008 
+           (20260819U) VT. DATA restored to the fixed point from  3062700300009 
+            TRANS.3054.                                           3062700300010 
 ENDBIB               8          0                                 3062700300011 
 NOCOMMON             0          0                                 3062700300012 
 DATA                 4          7                                 3062700300013 
 EN         DATA       MONIT1     MONIT2                           3062700300014 
 MEV        MB         MB         MB                               3062700300015 
- 1.3750E+01 1.6400E+02 7.9800E+01 1.2270E+02                      3062700300016 
- 1.3920E+01 1.8600E+02 7.8000E+01                                 3062700300017 
- 1.4110E+01 1.8600E+02 7.6800E+01 1.2190E+02                      3062700300018 
- 1.4310E+01 1.9200E+02 7.5400E+01                                 3062700300019 
- 1.4490E+01 2.1800E+02 7.3800E+01 1.1500E+02                      3062700300020 
- 1.4760E+01 2.5600E+02 7.2000E+01 1.1230E+02                      3062700300021 
- 1.4860E+01 2.7100E+02 7.1200E+01 1.1130E+02                      3062700300022 
+13.75      164.       79.8       122.7                            3062700300016 
+13.92      186.       78.                                         3062700300017 
+14.11      186.       76.8       121.9                            3062700300018 
+14.31      192.       75.4                                        3062700300019 
+14.49      218.       73.8       115.                             3062700300020 
+14.76      256.       72.        112.3                            3062700300021 
+14.86      271.       71.2       111.3                            3062700300022 
 ENDDATA              9          0                                 3062700300023 
 ENDSUBENT           22          0                                 3062700399999 
-SUBENT        30627004   20211005                             320230627  4    1 
-BIB                  3          4                                 30627  4    2 
-REACTION   (22-TI-0(N,X)21-SC-48,,SIG)                            30627  4    3 
-STATUS     (SPSDD,30644003)                                       30627  4    4 
-HISTORY    (20210930A) VS. REACTION corrected to elemental cross  30627  4    5 
-                           section. DATA restored from TRANS.3054 30627  4    6 
-ENDBIB               4          0                                 30627  4    7 
-NOCOMMON             0          0                                 30627  4    8 
-DATA                 4          7                                 30627  4    9 
-EN         DATA       MONIT1     MONIT2                           30627  4   10 
-MEV        MB         MB         MB                               30627  4   11 
-13.75      49.        79.8       122.7                            30627  4   12 
-13.92      53.        78.                                         30627  4   13 
-14.11      54.        76.8       121.9                            30627  4   14 
-14.31      53.4       75.4                                        30627  4   15 
-14.49      55.2       73.8       115.                             30627  4   16 
-14.76      57.        72.        112.3                            30627  4   17 
-14.86      57.4       71.2       111.3                            30627  4   18 
-ENDDATA              9          0                                 30627  4   19 
-ENDSUBENT           18          0                                 30627  499999 
-SUBENT        30627005   19850826                             00003062700500001 
-BIB                  2          2                                 3062700500002 
+SUBENT        30627004   20260819                             32253062700400001 
+BIB                  3          5                                 3062700400002 
+REACTION   (22-TI-0(N,X)21-SC-48,,SIG)                            3062700400003 
+STATUS     (SPSDD,30978020) Final value                           3062700400004 
+HISTORY    (20210930A) VS. REACTION corrected to elemental cross  3062700400005 
+                           section. DATA restored from TRANS.3054 3062700400006 
+           (20260819U) VT. STATUS updated                         3062700400007 
+ENDBIB               5          0                                 3062700400008 
+NOCOMMON             0          0                                 3062700400009 
+DATA                 4          7                                 3062700400010 
+EN         DATA       MONIT1     MONIT2                           3062700400011 
+MEV        MB         MB         MB                               3062700400012 
+13.75      49.        79.8       122.7                            3062700400013 
+13.92      53.        78.                                         3062700400014 
+14.11      54.        76.8       121.9                            3062700400015 
+14.31      53.4       75.4                                        3062700400016 
+14.49      55.2       73.8       115.                             3062700400017 
+14.76      57.        72.        112.3                            3062700400018 
+14.86      57.4       71.2       111.3                            3062700400019 
+ENDDATA              9          0                                 3062700400020 
+ENDSUBENT           19          0                                 3062700499999 
+SUBENT        30627005   20260819                             32253062700500001 
+BIB                  3          4                                 3062700500002 
 REACTION   (22-TI-50(N,P)21-SC-50,,SIG)                           3062700500003 
-STATUS     (SPSDD,30644004)                                       3062700500004 
-ENDBIB               2          0                                 3062700500005 
-NOCOMMON             0          0                                 3062700500006 
-NODATA               0          0                                 3062700500007 
-ENDSUBENT            6          0                                 3062700599999 
-SUBENT        30627006   19850826                             00003062700600001 
-BIB                  3          3                                 3062700600002 
+STATUS     (SPSDD,30978003) Final value                           3062700500004 
+HISTORY    (20260819U) VT. DATA restored to the fixed point from  3062700500005 
+            TRANS.3054. STATUS updated.                           3062700500006 
+ENDBIB               4          0                                 3062700500007 
+NOCOMMON             0          0                                 3062700500008 
+DATA                 4          7                                 3062700500009 
+EN         DATA       MONIT1     MONIT2                           3062700500010 
+MEV        MB         MB         MB                               3062700500011 
+13.75       7.0       79.8       122.7                            3062700500012 
+13.92       7.0       78.                                         3062700500013 
+14.11       7.5       76.8       121.9                            3062700500014 
+14.31       8.0       75.4                                        3062700500015 
+14.49       8.2       73.8       115.                             3062700500016 
+14.76      11.5       72.        112.3                            3062700500017 
+14.86      11.7       71.2       111.3                            3062700500018 
+ENDDATA              9          0                                 3062700500019 
+ENDSUBENT           18          0                                 3062700599999 
+SUBENT        30627006   20260819                             32253062700600001 
+BIB                  4          5                                 3062700600002 
 REACTION   (26-FE-54(N,P)25-MN-54,,SIG)                           3062700600003 
-FLAG       (1.) DATA IN BRACKET.                                  3062700600004 
-STATUS     (SPSDD,30644005)                                       3062700600005 
-ENDBIB               3          0                                 3062700600006 
-NOCOMMON             0          0                                 3062700600007 
-NODATA               0          0                                 3062700600008 
-ENDSUBENT            7          0                                 3062700699999 
-SUBENT        30627007   19850826                             00003062700700001 
-BIB                  2          2                                 3062700700002 
+FLAG       (1.) Data in bracket.                                  3062700600004 
+STATUS     (SPSDD,30978021) Final value                           3062700600005 
+HISTORY    (20260819U) VT. DATA restored to the fixed point from  3062700600006 
+            TRANS.3054. STATUS updated.                           3062700600007 
+ENDBIB               5          0                                 3062700600008 
+NOCOMMON             0          0                                 3062700600009 
+DATA                 5          4                                 3062700600010 
+EN         DATA       MONIT1     MONIT2     FLAG                  3062700600011 
+MEV        MB         MB         MB         NO-DIM                3062700600012 
+13.75      344.       79.8       122.7                            3062700600013 
+14.11      469.       76.8       121.9      1.                    3062700600014 
+14.49      311.       73.8       115.                             3062700600015 
+14.86      220.       71.2       111.3                            3062700600016 
+ENDDATA              6          0                                 3062700600017 
+ENDSUBENT           16          0                                 3062700699999 
+SUBENT        30627007   20260819                             32253062700700001 
+BIB                  3          4                                 3062700700002 
 REACTION   (26-FE-56(N,P)25-MN-56,,SIG)                           3062700700003 
-STATUS     (SPSDD,30644006)                                       3062700700004 
-ENDBIB               2          0                                 3062700700005 
-NOCOMMON             0          0                                 3062700700006 
-NODATA               0          0                                 3062700700007 
-ENDSUBENT            6          0                                 3062700799999 
-SUBENT        30627008   19850826                             00003062700800001 
-BIB                  2          2                                 3062700800002 
-REACTION   (26-FE-57(N,P)25-MN-57,,SIG)                           3062700800003 
-STATUS     (SPSDD,30644007)                                       3062700800004 
-ENDBIB               2          0                                 3062700800005 
-NOCOMMON             0          0                                 3062700800006 
-NODATA               0          0                                 3062700800007 
-ENDSUBENT            6          0                                 3062700899999 
+STATUS     (SPSDD,30978022) Final value                           3062700700004 
+HISTORY    (20260819U) VT. DATA restored to the fixed point from  3062700700005 
+            TRANS.3054. STATUS updated.                           3062700700006 
+ENDBIB               4          0                                 3062700700007 
+NOCOMMON             0          0                                 3062700700008 
+DATA                 4          5                                 3062700700009 
+EN         DATA       MONIT1     MONIT2                           3062700700010 
+MEV        MB         MB         MB                               3062700700011 
+13.75      117.       79.8       122.7                            3062700700012 
+14.11      117.8      76.8       121.9                            3062700700013 
+14.49      111.2      73.8       115.                             3062700700014 
+14.76      110.       72.        112.3                            3062700700015 
+14.86      107.5      71.2       111.3                            3062700700016 
+ENDDATA              7          0                                 3062700700017 
+ENDSUBENT           16          0                                 3062700799999 
+SUBENT        30627008   20260819                             32253062700800001 
+BIB                  4          7                                 3062700800002 
+REACTION   (26-FE-57(N,P)25-MN-57,,SIG,,,DERIV)                   3062700800003 
+ANALYSIS   58Fe(n,x)57Mn contribution subtracted by using the     3062700800004 
+            data measured by Qaim.                                3062700800005 
+STATUS     (SPSDD,30978006) Final value                           3062700800006 
+HISTORY    (20260819A) VT. REACTION: SF9: DERIV added.            3062700800007 
+            DATA restored to the fixed point from                 3062700800008 
+            TRANS.3054. STATUS updated.                           3062700800009 
+ENDBIB               7          0                                 3062700800010 
+NOCOMMON             0          0                                 3062700800011 
+DATA                 4          7                                 3062700800012 
+EN         DATA       MONIT1     MONIT2                           3062700800013 
+MEV        MB         MB         MB                               3062700800014 
+13.75      47.2       79.8       122.7                            3062700800015 
+13.92      47.4       78.                                         3062700800016 
+14.11      55.        76.8       121.9                            3062700800017 
+14.31      63.5       75.4                                        3062700800018 
+14.49      78.        73.8       115.                             3062700800019 
+14.76      73.        72.        112.3                            3062700800020 
+14.86      54.        71.2       111.3                            3062700800021 
+ENDDATA              9          0                                 3062700800022 
+ENDSUBENT           21          0                                 3062700899999 
 ENDENTRY             8          0                                 3062799999999 

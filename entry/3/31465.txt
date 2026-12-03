@@ -1,165 +1,522 @@
-ENTRY            31465   20010430                             00003146500000001 
-SUBENT        31465001   20010430                             00003146500100001 
-BIB                 13         34                                 3146500100002 
-INSTITUTE  (3SLKSLO) First four authors.                          3146500100003 
-           (4RUSFEI) Last author.                                 3146500100004 
-REFERENCE  (R,INDC(NDS)-412,12,199912)Final report of the IAEA CRP3146500100005 
-           (R,INDC(NDS)-357,23,199612)Data are superseded         3146500100006 
-AUTHOR     (S.HLAVAC,M.BENOVIC,E.BETAK, L.DOSTAL,I.TURZO,         3146500100007 
-            S.P.SIMAKOV)                                          3146500100008 
-TITLE      Cross sections for discrete gamma-ray production in    3146500100009 
-           interaction of 14.6 MeV neutrons with light and medium 3146500100010 
-           heavy nuclei                                           3146500100011 
-FACILITY   (CCW) Neutron generator of the Institute of Physics    3146500100012 
-           of the Slovak Academy of Sciences, Bratislava.         3146500100013 
-INC-SOURCE (D-T)                                                  3146500100014 
-METHOD     (GSPEC,ASSOP,COINC) Coincidence was required of the    3146500100015 
-           gamma rays with the associated alpha's.                3146500100016 
-DETECTOR   (HPGE,SCIN) The 244 cm**3 HPGe gamma detector was      3146500100017 
-           placed at an angle of 125 degree with respect to the   3146500100018 
-           neutron beam. The detector was housed in a tungsten    3146500100019 
-           shield to decrease the background.                     3146500100020 
-MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G) Production cross   3146500100021 
-           section of the 1434 keV transition.                    3146500100022 
-CORRECTION Corrections have been made for attenuation of gamma    3146500100023 
-           and neutron fluxes and for in-sample scattering.       3146500100024 
-ERR-ANALYS Component of uncertainties are given as:               3146500100025 
-            - Net peak area, 3-20%                                3146500100026 
-            - Reference cross section, 4-5%                       3146500100027 
-            - Detector efficiency, 3%                             3146500100028 
-            - Neutron multiple scattering, less than 3%           3146500100029 
-            - Correction for gamma absorption, 1.5%               3146500100030 
-STATUS     Data are from tables 4, 7 and  9 of                    3146500100031 
-           INDC(NDS)-412, Dec. 1999, pp. 18-19                    3146500100032 
-HISTORY    (19970424C)                                            3146500100033 
-           (20010430A) Numerical values in subentries 2-8         3146500100034 
-           were updated, monitor data added, sources of           3146500100035 
-           uncertainty added                                      3146500100036 
+ENTRY            31465   20260817                             32253146500000001 
+SUBENT        31465001   20260817                             32253146500100001 
+BIB                 12         34                                 3146500100002 
+TITLE      Cross sections for discrete gamma-ray production in    3146500100003 
+            interaction of 14.6 MeV neutrons with light and medium3146500100004 
+            heavy nuclei                                          3146500100005 
+AUTHOR     (S.Hlavac, M.Benovic, E.Betak, L.Dostal, I.Turzo,      3146500100006 
+            S.P.Simakov)                                          3146500100007 
+INSTITUTE  (3SLKSLO,4RUSFEI)                                      3146500100008 
+REFERENCE  (R,INDC(NDS)-412,12,1999)Final report of the IAEA CRP  3146500100009 
+           (C,97TRIEST,1,393,1997)                                3146500100010 
+           (R,INDC(NDS)-357,23,1996)Data are superseded           3146500100011 
+FACILITY   (CCW,3SLKSLO) Neutron generator                        3146500100012 
+INC-SOURCE (D-T)                                                  3146500100013 
+DETECTOR   (HPGE) The 244 cm**3 HPGe gamma detector was           3146500100014 
+            placed at an angle of 125 degree with respect to the  3146500100015 
+            neutron beam. The detector was housed in a tungsten   3146500100016 
+            shield to decrease the background.                    3146500100017 
+METHOD     (GSPEC,ASSOP,COINC) Coincidence was required of the    3146500100018 
+            gamma rays with the associated alpha's.               3146500100019 
+CORRECTION Corrections have been made for attenuation of gamma    3146500100020 
+            and neutron fluxes and for in-sample scattering.      3146500100021 
+EN-SEC     (E,G)                                                  3146500100022 
+ERR-ANALYS (ERR-T) Total uncertainty 7-22% propagated from:       3146500100023 
+           (ERR-S,3.,20.) Net peak area (3-20%)                   3146500100024 
+           (ERR-1) Relative Detector efficiency (3%)              3146500100025 
+           (ERR-2,,3.) Neutron multiple scattering, (<3%)         3146500100026 
+           (ERR-3) Correction for gamma absorption (1.5%)         3146500100027 
+           (ERR-4) Normalization to Cr reference cross section    3146500100028 
+                    (4%)                                          3146500100029 
+           (MONIT-ERR) Reference cross section (4-5%)             3146500100030 
+HISTORY    (19970424C)                                            3146500100031 
+           (20010430A) Numerical values in subentries 2-8         3146500100032 
+            were updated, monitor data added, sources of          3146500100033 
+            uncertainty added                                     3146500100034 
+           (20260814A) VT. Revision in 002-008. Subents 009-021   3146500100035 
+            were added, accounting for EXFOR 31466 data.          3146500100036 
 ENDBIB              34          0                                 3146500100037 
 COMMON               5          3                                 3146500100038 
-EN         EN-ERR     E-NRM      MONIT      MONIT-ERR             3146500100039 
-MEV        MEV        MEV        MB         MB                    3146500100040 
-14.6       0.2        1.434      683.       38.                   3146500100041 
+EN         EN-ERR     ERR-1      ERR-3      ERR-4                 3146500100039 
+MEV        MEV        PER-CENT   PER-CENT   PER-CENT              3146500100040 
+       14.6        0.3         3.        1.5         4.           3146500100041 
 ENDCOMMON            3          0                                 3146500100042 
 ENDSUBENT           41          0                                 3146500199999 
-SUBENT        31465002   20010430                             00003146500200001 
-BIB                  3          3                                 3146500200002 
+SUBENT        31465002   20260817                             32253146500200001 
+BIB                  5          6                                 3146500200002 
 REACTION   (11-NA-23(N,INL)11-NA-23,PAR,SIG,G)                    3146500200003 
-EN-SEC     (E,G)                                                  3146500200004 
-SAMPLE     Na4P2O7 powder sample shaped as a 4.4cm*7.0cm cylinder.3146500200005 
-ENDBIB               3          0                                 3146500200006 
-NOCOMMON             0          0                                 3146500200007 
-DATA                 5          2                                 3146500200008 
-E          DATA       DATA-ERR   E-LVL-INI  E-LVL-FIN             3146500200009 
-KEV        MB         MB         KEV        KEV                   3146500200010 
-627.5      26.        5.         2703.5     2076.                 3146500200011 
-1636.      149.       11.        2076.      440.                  3146500200012 
-ENDDATA              4          0                                 3146500200013 
-ENDSUBENT           12          0                                 3146500299999 
-SUBENT        31465003   20010430                             00003146500300001 
-BIB                  3          3                                 3146500300002 
+SAMPLE     Na4P2O7 powder sample shaped as a 4.4cm*7.0cm cylinder.3146500200004 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146500200005 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 4     3146500200006 
+HISTORY    (20260814A) VT. DATA-ERR->ERR-T replaced. DATA:        3146500200007 
+            E-LVL-INI, E-LVL-FIN deleted. STATUS added            3146500200008 
+ENDBIB               6          0                                 3146500200009 
+COMMON               3          3                                 3146500200010 
+E-NRM      MONIT      MONIT-ERR                                   3146500200011 
+MEV        MB         MB                                          3146500200012 
+      1.434       683.        38.                                 3146500200013 
+ENDCOMMON            3          0                                 3146500200014 
+DATA                 3          2                                 3146500200015 
+E          DATA       ERR-T                                       3146500200016 
+KEV        MB         MB                                          3146500200017 
+      627.5        26.         5.                                 3146500200018 
+      1636.       149.        11.                                 3146500200019 
+ENDDATA              4          0                                 3146500200020 
+ENDSUBENT           19          0                                 3146500299999 
+SUBENT        31465003   20260817                             32253146500300001 
+BIB                  5          6                                 3146500300002 
 REACTION   (11-NA-23(N,A)9-F-20,PAR,SIG,G)                        3146500300003 
-EN-SEC     (E,G)                                                  3146500300004 
-SAMPLE     Na4P2O7 powder sample shaped as a 4.4cm*7.0cm cylinder.3146500300005 
-ENDBIB               3          0                                 3146500300006 
-NOCOMMON             0          0                                 3146500300007 
-DATA                 5          2                                 3146500300008 
-E          DATA       DATA-ERR   E-LVL-INI  E-LVL-FIN             3146500300009 
-KEV        MB         MB         KEV        KEV                   3146500300010 
-656.       45.        6.         656.       0.                    3146500300011 
-822.7      13.        2.         823.       0.                    3146500300012 
-ENDDATA              4          0                                 3146500300013 
-ENDSUBENT           12          0                                 3146500399999 
-SUBENT        31465004   20010430                             00003146500400001 
-BIB                  3          4                                 3146500400002 
-REACTION   ((11-NA-23(N,N+P)10-NE-22,PAR,SIG,G)+                  3146500400003 
-           (11-NA-23(N,D)10-NE-22,PAR,SIG,G))                     3146500400004 
-EN-SEC     (E,G)                                                  3146500400005 
-SAMPLE     Na4P2O7 powder sample shaped as a 4.4cm*7.0cm cylinder.3146500400006 
-ENDBIB               4          0                                 3146500400007 
-NOCOMMON             0          0                                 3146500400008 
-DATA                 5          1                                 3146500400009 
-E          DATA       DATA-ERR   E-LVL-INI  E-LVL-FIN             3146500400010 
-KEV        MB         MB         KEV        KEV                   3146500400011 
-1274.5     194.       14.        1274.5     0.                    3146500400012 
-ENDDATA              3          0                                 3146500400013 
-ENDSUBENT           12          0                                 3146500499999 
-SUBENT        31465005   20010430                             00003146500500001 
-BIB                  3          3                                 3146500500002 
+SAMPLE     Na4P2O7 powder sample shaped as a 4.4cm*7.0cm cylinder.3146500300004 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146500300005 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 4     3146500300006 
+HISTORY    (20260814A) VT. DATA-ERR->ERR-T replaced. DATA:        3146500300007 
+            E-LVL-INI, E-LVL-FIN deleted. STATUS added            3146500300008 
+ENDBIB               6          0                                 3146500300009 
+COMMON               3          3                                 3146500300010 
+E-NRM      MONIT      MONIT-ERR                                   3146500300011 
+MEV        MB         MB                                          3146500300012 
+      1.434       683.        38.                                 3146500300013 
+ENDCOMMON            3          0                                 3146500300014 
+DATA                 3          2                                 3146500300015 
+E          DATA       ERR-T                                       3146500300016 
+KEV        MB         MB                                          3146500300017 
+       656.        45.         6.                                 3146500300018 
+      822.7        13.         2.                                 3146500300019 
+ENDDATA              4          0                                 3146500300020 
+ENDSUBENT           19          0                                 3146500399999 
+SUBENT        31465004   20260817                             32253146500400001 
+BIB                  5          7                                 3146500400002 
+REACTION   (11-NA-23(N,X)10-NE-22,PAR,SIG,G)                      3146500400003 
+SAMPLE     Na4P2O7 powder sample shaped as a 4.4cm*7.0cm cylinder.3146500400004 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146500400005 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 4     3146500400006 
+HISTORY    (20260814A) VT. REACTION: SF3: N+P->X; D->X replaced.  3146500400007 
+            DATA-ERR->ERR-T replaced. DATA: E-LVL-INI,            3146500400008 
+            E-LVL-FIN deleted. STATUS added                       3146500400009 
+ENDBIB               7          0                                 3146500400010 
+COMMON               3          3                                 3146500400011 
+E-NRM      MONIT      MONIT-ERR                                   3146500400012 
+MEV        MB         MB                                          3146500400013 
+      1.434       683.        38.                                 3146500400014 
+ENDCOMMON            3          0                                 3146500400015 
+DATA                 3          1                                 3146500400016 
+E          DATA       ERR-T                                       3146500400017 
+KEV        MB         MB                                          3146500400018 
+     1274.5       194.        14.                                 3146500400019 
+ENDDATA              3          0                                 3146500400020 
+ENDSUBENT           19          0                                 3146500499999 
+SUBENT        31465005   20260817                             32253146500500001 
+BIB                  5          6                                 3146500500002 
 REACTION   (15-P-31(N,INL)15-P-31,PAR,SIG,G)                      3146500500003 
-EN-SEC     (E,G)                                                  3146500500004 
-SAMPLE     NA4P2O7, 44 mm in diameter, 70 cm in length, 118.5 g   3146500500005 
-ENDBIB               3          0                                 3146500500006 
-NOCOMMON             0          0                                 3146500500007 
-DATA                 5          3                                 3146500500008 
-E          DATA       DATA-ERR   E-LVL-INI  E-LVL-FIN             3146500500009 
-KEV        MB         MB         KEV        KEV                   3146500500010 
-1266.1     186.       15.        1266.1     0.                    3146500500011 
-2148.3     51.        9.         3414.6     1266.3                3146500500012 
-2233.6     390.       30.        2233.6     0.                    3146500500013 
-ENDDATA              5          0                                 3146500500014 
-ENDSUBENT           13          0                                 3146500599999 
-SUBENT        31465006   20010430                             00003146500600001 
-BIB                  4          6                                 3146500600002 
+SAMPLE     NA4P2O7, 44 mm in diameter, 70 cm in length, 118.5 g   3146500500004 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146500500005 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 7     3146500500006 
+HISTORY    (20260814U) VT. DATA-ERR->ERR-T replaced. DATA:        3146500500007 
+            E-LVL-INI, E-LVL-FIN deleted. STATUS added            3146500500008 
+ENDBIB               6          0                                 3146500500009 
+COMMON               3          3                                 3146500500010 
+E-NRM      MONIT      MONIT-ERR                                   3146500500011 
+MEV        MB         MB                                          3146500500012 
+      1.434       683.        38.                                 3146500500013 
+ENDCOMMON            3          0                                 3146500500014 
+DATA                 3          3                                 3146500500015 
+E          DATA       ERR-T                                       3146500500016 
+KEV        MB         MB                                          3146500500017 
+     1266.1       186.        15.                                 3146500500018 
+     2148.3        51.         9.                                 3146500500019 
+     2233.6       390.        30.                                 3146500500020 
+ENDDATA              5          0                                 3146500500021 
+ENDSUBENT           20          0                                 3146500599999 
+SUBENT        31465006   20260817                             32253146500600001 
+BIB                  6          9                                 3146500600002 
 REACTION   (23-V-51(N,INL)23-V-51,PAR,SIG,G)                      3146500600003 
-FLAG       (1.) Mistake in the original publication, corrected by 3146500600004 
-           compiler                                               3146500600005 
-EN-SEC     (E,G)                                                  3146500600006 
-SAMPLE     V metallic hollow cyl., 30 mm outer, 20 mm inner       3146500600007 
-           diameter, 50 mm length, 120.3 g                        3146500600008 
-ENDBIB               6          0                                 3146500600009 
-NOCOMMON             0          0                                 3146500600010 
-DATA                 6          9                                 3146500600011 
-E          DATA       DATA-ERR   E-LVL-INI  E-LVL-FIN  FLAG       3146500600012 
-KEV        MB         MB         KEV        KEV        NO-DIM     3146500600013 
-928.7      46.        4.         928.7      0.                    3146500600014 
-1090.      61.        5.         2700.      1609.      1.         3146500600015 
-1437.      25.1       3.3                                         3146500600016 
-1492.9     12.5       2.2        1813.      320.                  3146500600017 
-1608.9     212.       15.        1609.      0.                    3146500600018 
-1776.7     49.0       3.5        3386.      1609.                 3146500600019 
-1813.1     70.        6.         1813.1     0.                    3146500600020 
-2004.7     12.6       2.9        3614.      1609.                 3146500600021 
-2334.9     14.5       3.2        3264.      929.                  3146500600022 
-ENDDATA             11          0                                 3146500600023 
-ENDSUBENT           22          0                                 3146500699999 
-SUBENT        31465007   20010430                             00003146500700001 
-BIB                  4          9                                 3146500700002 
+SAMPLE     The V metallic hollow cyl., 30 mm outer, 20 mm inner   3146500600004 
+            diameter, 50 mm length, 120.3 g                       3146500600005 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146500600006 
+FLAG       (1.) Mistake in reaction in the original publication,  3146500600007 
+             corrected by compiler                                3146500600008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 9     3146500600009 
+HISTORY    (20260814U) VT. DATA-ERR->ERR-T replaced. DATA:        3146500600010 
+            E-LVL-INI, E-LVL-FIN deleted. STATUS added            3146500600011 
+ENDBIB               9          0                                 3146500600012 
+COMMON               3          3                                 3146500600013 
+E-NRM      MONIT      MONIT-ERR                                   3146500600014 
+MEV        MB         MB                                          3146500600015 
+      1.434       683.        38.                                 3146500600016 
+ENDCOMMON            3          0                                 3146500600017 
+DATA                 4          9                                 3146500600018 
+E          DATA       ERR-T      FLAG                             3146500600019 
+KEV        MB         MB         NO-DIM                           3146500600020 
+      928.7        46.         4.                                 3146500600021 
+      1090.        61.         5.         1.                      3146500600022 
+      1437.       25.1        3.3                                 3146500600023 
+     1492.9       12.5        2.2                                 3146500600024 
+     1608.9       212.        15.                                 3146500600025 
+     1776.7       49.0        3.5                                 3146500600026 
+     1813.1        70.         6.                                 3146500600027 
+     2004.7       12.6        2.9                                 3146500600028 
+     2334.9       14.5        3.2                                 3146500600029 
+ENDDATA             11          0                                 3146500600030 
+ENDSUBENT           29          0                                 3146500699999 
+SUBENT        31465007   20260817                             32253146500700001 
+BIB                  6         12                                 3146500700002 
 REACTION   (23-V-51(N,2N)23-V-50,PAR,SIG,G)                       3146500700003 
-EN-SEC     (E,G)                                                  3146500700004 
-SAMPLE     V metallic hollow cyl., 30 mm outer, 20 mm inner       3146500700005 
-           diameter, 50 mm length, 120.3 g                        3146500700006 
+SAMPLE     The V metallic hollow cyl., 30 mm outer, 20 mm inner   3146500700004 
+            diameter, 50 mm length, 120.3 g                       3146500700005 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146500700006 
 FLAG       (1.) includes unresolved doublet of gamma transition   3146500700007 
-           909.8 keV (from 909.8 keV level to the ground state)   3146500700008 
-           and 912.9 keV (from 1301.4 keV to 388.5 keV level)     3146500700009 
-           (2.) Mistake in the Reference 2,          corrected by 3146500700010 
-           compiler.                                              3146500700011 
-ENDBIB               9          0                                 3146500700012 
-NOCOMMON             0          0                                 3146500700013 
-DATA                 6          5                                 3146500700014 
-E          DATA       DATA-ERR   E-LVL-INI  E-LVL-FIN  FLAG       3146500700015 
-KEV        MB         MB         KEV        KEV        NO-DIM     3146500700016 
-815.       18.9       4.9        1725.      910.                  3146500700017 
-836.3      36.0       3.3        836.3      0.0                   3146500700018 
-910.       85.        6.                               1.         3146500700019 
-946.       20.9       2.9        1301.      355.                  3146500700020 
-1173.1     22.2       2.9        1561.7     388.4      2.         3146500700021 
-ENDDATA              7          0                                 3146500700022 
-ENDSUBENT           21          0                                 3146500799999 
-SUBENT        31465008   20010430                             00003146500800001 
-BIB                  3          5                                 3146500800002 
-REACTION   ((23-V-51(N,N+P)22-TI-50,PAR,SIG,G)+                   3146500800003 
-           (23-V-51(N,D)22-TI-50,PAR,SIG,G))                      3146500800004 
-SAMPLE     V metallic hollow cyl., 30 mm outer, 20 mm inner       3146500800005 
-           diameter, 50 mm length, 120.3 g                        3146500800006 
-EN-SEC     (E,G)                                                  3146500800007 
-ENDBIB               5          0                                 3146500800008 
-NOCOMMON             0          0                                 3146500800009 
-DATA                 5          2                                 3146500800010 
-E          DATA       DATA-ERR   E-LVL-INI  E-LVL-FIN             3146500800011 
-KEV        MB         MB         KEV        KEV                   3146500800012 
-1121.1     14.5       2.3        2675.      1554.                 3146500800013 
-1553.8     34.0       3.4        1554.      0.                    3146500800014 
-ENDDATA              4          0                                 3146500800015 
-ENDSUBENT           14          0                                 3146500899999 
-ENDENTRY             8          0                                 3146599999999 
+            909.8 keV (from 909.8 keV level to the ground state)  3146500700008 
+            and 912.9 keV (from 1301.4 keV to 388.5 keV level)    3146500700009 
+           (2.) Mistake in the Reference 2,corrected by           3146500700010 
+            compiler.                                             3146500700011 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 9     3146500700012 
+HISTORY    (20260814U) VT. DATA-ERR->ERR-T replaced. DATA:        3146500700013 
+            E-LVL-INI, E-LVL-FIN deleted. STATUS added            3146500700014 
+ENDBIB              12          0                                 3146500700015 
+COMMON               3          3                                 3146500700016 
+E-NRM      MONIT      MONIT-ERR                                   3146500700017 
+MEV        MB         MB                                          3146500700018 
+      1.434       683.        38.                                 3146500700019 
+ENDCOMMON            3          0                                 3146500700020 
+DATA                 5          5                                 3146500700021 
+E          E          DATA       ERR-T      FLAG                  3146500700022 
+KEV        KEV        MB         MB         NO-DIM                3146500700023 
+       815.                  18.9        4.9                      3146500700024 
+      836.3                  36.0        3.3                      3146500700025 
+      909.8      912.9        85.         6.         1.           3146500700026 
+      946.0                  20.9        2.9                      3146500700027 
+     1173.1                  22.2        2.9         2.           3146500700028 
+ENDDATA              7          0                                 3146500700029 
+ENDSUBENT           28          0                                 3146500799999 
+SUBENT        31465008   20260817                             32253146500800001 
+BIB                  5          8                                 3146500800002 
+REACTION   (23-V-51(N,X)22-TI-50,PAR,SIG,G)                       3146500800003 
+SAMPLE     The V metallic hollow cyl., 30 mm outer, 20 mm inner   3146500800004 
+           diameter, 50 mm length, 120.3 g                        3146500800005 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146500800006 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 9     3146500800007 
+HISTORY    (20260814A) VT. REACTION: SF3: N+P->X; D->X replaced.  3146500800008 
+            DATA-ERR->ERR-T replaced. DATA:                       3146500800009 
+            E-LVL-INI, E-LVL-FIN deleted. STATUS added            3146500800010 
+ENDBIB               8          0                                 3146500800011 
+COMMON               3          3                                 3146500800012 
+E-NRM      MONIT      MONIT-ERR                                   3146500800013 
+MEV        MB         MB                                          3146500800014 
+      1.434       683.        38.                                 3146500800015 
+ENDCOMMON            3          0                                 3146500800016 
+DATA                 3          2                                 3146500800017 
+E          DATA       ERR-T                                       3146500800018 
+KEV        MB         MB                                          3146500800019 
+     1121.1       14.5        2.3                                 3146500800020 
+     1553.8       34.0        3.4                                 3146500800021 
+ENDDATA              4          0                                 3146500800022 
+ENDSUBENT           21          0                                 3146500899999 
+SUBENT        31465009   20260817                             32253146500900001 
+BIB                  5          7                                 3146500900002 
+REACTION   (14-SI-28(N,INL)14-SI-28,PAR,SIG,G)                    3146500900003 
+SAMPLE     Si samples of semiconductor purity, 100 mm in diameter 3146500900004 
+            and with thicknesses of 5 to 12 mm in order to assess 3146500900005 
+            absorption and multiple scattering.                   3146500900006 
+MONITOR    (14-SI-28(N,INL)14-SI-28,PAR,SIG,G)                    3146500900007 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 6     3146500900008 
+HISTORY    (20260817C) VT                                         3146500900009 
+ENDBIB               7          0                                 3146500900010 
+COMMON               3          3                                 3146500900011 
+E-NRM      MONIT      MONIT-ERR                                   3146500900012 
+KEV        MB         MB                                          3146500900013 
+1778.9     406.       19.                                         3146500900014 
+ENDCOMMON            3          0                                 3146500900015 
+DATA                 3          1                                 3146500900016 
+E          DATA       ERR-T                                       3146500900017 
+KEV        MB         MB                                          3146500900018 
+2838.8     99.        10.                                         3146500900019 
+ENDDATA              3          0                                 3146500900020 
+ENDSUBENT           19          0                                 3146500999999 
+SUBENT        31465010   20260817                             32253146501000001 
+BIB                  5          7                                 3146501000002 
+REACTION   (14-SI-28(N,P)13-AL-28,PAR,SIG,G)                      3146501000003 
+SAMPLE     Si samples of semiconductor purity, 100 mm in diameter 3146501000004 
+            and with thicknesses of 5 to 12 mm in order to assess 3146501000005 
+            absorption and multiple scattering.                   3146501000006 
+MONITOR    (14-SI-28(N,INL)14-SI-28,PAR,SIG,G)                    3146501000007 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 6     3146501000008 
+HISTORY    (20260817C) VT                                         3146501000009 
+ENDBIB               7          0                                 3146501000010 
+COMMON               3          3                                 3146501000011 
+E-NRM      MONIT      MONIT-ERR                                   3146501000012 
+KEV        MB         MB                                          3146501000013 
+1778.9     406.       19.                                         3146501000014 
+ENDCOMMON            3          0                                 3146501000015 
+DATA                 3          4                                 3146501000016 
+E          DATA       ERR-T                                       3146501000017 
+KEV        MB         MB                                          3146501000018 
+941.7      18.        3.                                          3146501000019 
+983.0      23.        3.                                          3146501000020 
+1013.6     28.        4.                                          3146501000021 
+1589.2     25.        4.                                          3146501000022 
+ENDDATA              6          0                                 3146501000023 
+ENDSUBENT           22          0                                 3146501099999 
+SUBENT        31465011   20260817                             32253146501100001 
+BIB                  5          7                                 3146501100002 
+REACTION   (14-SI-28(N,A)12-MG-25,PAR,SIG,G)                      3146501100003 
+SAMPLE     Si samples of semiconductor purity, 100 mm in diameter 3146501100004 
+            and with thicknesses of 5 to 12 mm in order to assess 3146501100005 
+            absorption and multiple scattering.                   3146501100006 
+MONITOR    (14-SI-28(N,INL)14-SI-28,PAR,SIG,G)                    3146501100007 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 6     3146501100008 
+HISTORY    (20260817C) VT                                         3146501100009 
+ENDBIB               7          0                                 3146501100010 
+COMMON               3          3                                 3146501100011 
+E-NRM      MONIT      MONIT-ERR                                   3146501100012 
+KEV        MB         MB                                          3146501100013 
+1778.9     406.       19.                                         3146501100014 
+ENDCOMMON            3          0                                 3146501100015 
+DATA                 3          3                                 3146501100016 
+E          DATA       ERR-T                                       3146501100017 
+KEV        MB         MB                                          3146501100018 
+389.7      26.        4.                                          3146501100019 
+585.1      75.        10.                                         3146501100020 
+974.7      41.        5.                                          3146501100021 
+ENDDATA              5          0                                 3146501100022 
+ENDSUBENT           21          0                                 3146501199999 
+SUBENT        31465012   20260817                             32253146501200001 
+BIB                  5          7                                 3146501200002 
+REACTION   (14-SI-28(N,X)13-AL-27,PAR,SIG,G)                      3146501200003 
+SAMPLE     Si samples of semiconductor purity, 100 mm in diameter 3146501200004 
+            and with thicknesses of 5 to 12 mm in order to assess 3146501200005 
+            absorption and multiple scattering.                   3146501200006 
+MONITOR    (14-SI-28(N,INL)14-SI-28,PAR,SIG,G)                    3146501200007 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 6     3146501200008 
+HISTORY    (20260817C) VT                                         3146501200009 
+ENDBIB               7          0                                 3146501200010 
+COMMON               3          3                                 3146501200011 
+E-NRM      MONIT      MONIT-ERR                                   3146501200012 
+KEV        MB         MB                                          3146501200013 
+1778.9     406.       19.                                         3146501200014 
+ENDCOMMON            3          0                                 3146501200015 
+DATA                 3          2                                 3146501200016 
+E          DATA       ERR-T                                       3146501200017 
+KEV        MB         MB                                          3146501200018 
+843.6      9.4        1.9                                         3146501200019 
+1014.4     11.5       3.                                          3146501200020 
+ENDDATA              4          0                                 3146501200021 
+ENDSUBENT           20          0                                 3146501299999 
+SUBENT        31465013   20260817                             32253146501300001 
+BIB                  5          8                                 3146501300002 
+REACTION   (42-MO-0(N,X)42-MO-92,PAR,SIG,G)                       3146501300003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146501300004 
+            diameter * 12.5 mm in length) with Cr used as         3146501300005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146501300006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146501300007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146501300008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146501300009 
+HISTORY    (20260817C) VT                                         3146501300010 
+ENDBIB               8          0                                 3146501300011 
+COMMON               3          3                                 3146501300012 
+E-NRM      MONIT      MONIT-ERR                                   3146501300013 
+KEV        MB         MB                                          3146501300014 
+1434.1     683.       38.                                         3146501300015 
+ENDCOMMON            3          0                                 3146501300016 
+DATA                 3          2                                 3146501300017 
+E          DATA       ERR-T                                       3146501300018 
+KEV        MB         MB                                          3146501300019 
+773.0      53.        6.                                          3146501300020 
+1509.7     88.        10.                                         3146501300021 
+ENDDATA              4          0                                 3146501300022 
+ENDSUBENT           21          0                                 3146501399999 
+SUBENT        31465014   20260817                             32253146501400001 
+BIB                  5          8                                 3146501400002 
+REACTION   (42-MO-0(N,X)42-MO-93,PAR,SIG,G)                       3146501400003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146501400004 
+            diameter * 12.5 mm in length) with Cr used as         3146501400005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146501400006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146501400007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146501400008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146501400009 
+HISTORY    (20260817C) VT                                         3146501400010 
+ENDBIB               8          0                                 3146501400011 
+COMMON               3          3                                 3146501400012 
+E-NRM      MONIT      MONIT-ERR                                   3146501400013 
+KEV        MB         MB                                          3146501400014 
+1434.1     683.       38.                                         3146501400015 
+ENDCOMMON            3          0                                 3146501400016 
+DATA                 3          2                                 3146501400017 
+E          DATA       ERR-T                                       3146501400018 
+KEV        MB         MB                                          3146501400019 
+943.3      14.        2.                                          3146501400020 
+1477.1     47.        6.                                          3146501400021 
+ENDDATA              4          0                                 3146501400022 
+ENDSUBENT           21          0                                 3146501499999 
+SUBENT        31465015   20260815                             32253146501500001 
+BIB                  6         10                                 3146501500002 
+REACTION   (42-MO-0(N,X)42-MO-94,PAR,SIG,G)                       3146501500003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146501500004 
+            diameter * 12.5 mm in length) with Cr used as         3146501500005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146501500006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146501500007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146501500008 
+FLAG       (1.) Unresolved doublet at 849.7 (Mo-94) and           3146501500009 
+            849.9 keV (Mo-96)                                     3146501500010 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146501500011 
+HISTORY    (20260817C) VT                                         3146501500012 
+ENDBIB              10          0                                 3146501500013 
+COMMON               3          3                                 3146501500014 
+E-NRM      MONIT      MONIT-ERR                                   3146501500015 
+KEV        MB         MB                                          3146501500016 
+1434.1     683.       38.                                         3146501500017 
+ENDCOMMON            3          0                                 3146501500018 
+DATA                 4          3                                 3146501500019 
+E          DATA       ERR-T      FLAG                             3146501500020 
+KEV        MB         MB         NO-DIM                           3146501500021 
+702.6      148.       16.                                         3146501500022 
+849.7      140.       16.        1.                               3146501500023 
+871.1      241.       26.                                         3146501500024 
+ENDDATA              5          0                                 3146501500025 
+ENDSUBENT           24          0                                 3146501599999 
+SUBENT        31465016   20260817                             32253146501600001 
+BIB                  5          8                                 3146501600002 
+REACTION   (42-MO-0(N,X)42-MO-95,PAR,SIG,G)                       3146501600003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146501600004 
+            diameter * 12.5 mm in length) with Cr used as         3146501600005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146501600006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146501600007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146501600008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146501600009 
+HISTORY    (20260817C) VT                                         3146501600010 
+ENDBIB               8          0                                 3146501600011 
+COMMON               3          3                                 3146501600012 
+E-NRM      MONIT      MONIT-ERR                                   3146501600013 
+KEV        MB         MB                                          3146501600014 
+1434.1     683.       38.                                         3146501600015 
+ENDCOMMON            3          0                                 3146501600016 
+DATA                 3          4                                 3146501600017 
+E          DATA       ERR-T                                       3146501600018 
+KEV        MB         MB                                          3146501600019 
+204.1      11.7       1.7                                         3146501600020 
+765.8      41.        5.                                          3146501600021 
+947.7      95.        11.                                         3146501600022 
+1073.7     28.        4.                                          3146501600023 
+ENDDATA              6          0                                 3146501600024 
+ENDSUBENT           23          0                                 3146501699999 
+SUBENT        31465017   20260817                             32253146501700001 
+BIB                  6         10                                 3146501700002 
+REACTION   (42-MO-0(N,X)42-MO-96,PAR,SIG,G)                       3146501700003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146501700004 
+            diameter * 12.5 mm in length) with Cr used as         3146501700005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146501700006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146501700007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146501700008 
+FLAG       (1.) Unresolved doublet at 849.7 (Mo-94) and           3146501700009 
+            849.9 keV (Mo-96)                                     3146501700010 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146501700011 
+HISTORY    (20260817C) VT                                         3146501700012 
+ENDBIB              10          0                                 3146501700013 
+COMMON               3          3                                 3146501700014 
+E-NRM      MONIT      MONIT-ERR                                   3146501700015 
+KEV        MB         MB                                          3146501700016 
+1434.1     683.       38.                                         3146501700017 
+ENDCOMMON            3          0                                 3146501700018 
+DATA                 4          3                                 3146501700019 
+E          DATA       ERR-T      FLAG                             3146501700020 
+KEV        MB         MB         NO-DIM                           3146501700021 
+778.2      192.       16.                                         3146501700022 
+812.6      28.        4.                                          3146501700023 
+849.9      140.       16.        1.0                              3146501700024 
+ENDDATA              5          0                                 3146501700025 
+ENDSUBENT           24          0                                 3146501799999 
+SUBENT        31465018   20260817                             32253146501800001 
+BIB                  5          8                                 3146501800002 
+REACTION   (42-MO-0(N,X)42-MO-97,PAR,SIG,G)                       3146501800003 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146501800004 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146501800005 
+            diameter * 12.5 mm in length) with Cr used as         3146501800006 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146501800007 
+            nuclei)  Cr2O3 - 20.1 g.                              3146501800008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146501800009 
+HISTORY    (20260817C) VT                                         3146501800010 
+ENDBIB               8          0                                 3146501800011 
+COMMON               3          3                                 3146501800012 
+E-NRM      MONIT      MONIT-ERR                                   3146501800013 
+KEV        MB         MB                                          3146501800014 
+1434.1     683.       38.                                         3146501800015 
+ENDCOMMON            3          0                                 3146501800016 
+DATA                 3          6                                 3146501800017 
+E          DATA       ERR-T                                       3146501800018 
+KEV        MB         MB                                          3146501800019 
+480.9      54.        6.                                          3146501800020 
+658.1      80.        9.                                          3146501800021 
+719.5      40.        5.                                          3146501800022 
+720.9      24.        4.                                          3146501800023 
+1024.5     40.        5.                                          3146501800024 
+1116.6     81.        9.                                          3146501800025 
+ENDDATA              8          0                                 3146501800026 
+ENDSUBENT           25          0                                 3146501899999 
+SUBENT        31465019   20260817                             32253146501900001 
+BIB                  5          8                                 3146501900002 
+REACTION   (42-MO-0(N,X)42-MO-98,PAR,SIG,G)                       3146501900003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146501900004 
+            diameter * 12.5 mm in length) with Cr used as         3146501900005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146501900006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146501900007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146501900008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146501900009 
+HISTORY    (20260817C) VT                                         3146501900010 
+ENDBIB               8          0                                 3146501900011 
+COMMON               3          3                                 3146501900012 
+E-NRM      MONIT      MONIT-ERR                                   3146501900013 
+KEV        MB         MB                                          3146501900014 
+1434.1     683.       38.                                         3146501900015 
+ENDCOMMON            3          0                                 3146501900016 
+DATA                 3          2                                 3146501900017 
+E          DATA       ERR-T                                       3146501900018 
+KEV        MB         MB                                          3146501900019 
+722.6      43.        5.                                          3146501900020 
+787.4      88.        8.                                          3146501900021 
+ENDDATA              4          0                                 3146501900022 
+ENDSUBENT           21          0                                 3146501999999 
+SUBENT        31465020   20260817                             32253146502000001 
+BIB                  5          8                                 3146502000002 
+REACTION   (42-MO-0(N,X)42-MO-100,PAR,SIG,G)                      3146502000003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146502000004 
+            diameter * 12.5 mm in length) with Cr used as         3146502000005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146502000006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146502000007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146502000008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146502000009 
+HISTORY    (20260817C) VT                                         3146502000010 
+ENDBIB               8          0                                 3146502000011 
+COMMON               3          3                                 3146502000012 
+E-NRM      MONIT      MONIT-ERR                                   3146502000013 
+KEV        MB         MB                                          3146502000014 
+1434.1     683.       38.                                         3146502000015 
+ENDCOMMON            3          0                                 3146502000016 
+DATA                 3          1                                 3146502000017 
+E          DATA       ERR-T                                       3146502000018 
+KEV        MB         MB                                          3146502000019 
+535.6      46.        5.                                          3146502000020 
+ENDDATA              3          0                                 3146502000021 
+ENDSUBENT           20          0                                 3146502099999 
+SUBENT        31465021   20260817                             32253146502100001 
+BIB                  5          8                                 3146502100002 
+REACTION   (42-MO-0(N,X)41-NB-91,PAR,SIG,G)                       3146502100003 
+SAMPLE     Mixed metallic powder (Mo+Cr2O3)sample (84 mm in       3146502100004 
+            diameter * 12.5 mm in length) with Cr used as         3146502100005 
+            monitor. Content: natural Mo - 133.1 g (0.82E+24 Mo   3146502100006 
+            nuclei)  Cr2O3 - 20.1 g.                              3146502100007 
+MONITOR    (24-CR-52(N,INL)24-CR-52,PAR,SIG,G)                    3146502100008 
+STATUS     (TABLE,,S.Hlavac+,R,INDC(NDS)-412,12,1999) Table 11    3146502100009 
+HISTORY    (20260817C) VT                                         3146502100010 
+ENDBIB               8          0                                 3146502100011 
+COMMON               3          3                                 3146502100012 
+E-NRM      MONIT      MONIT-ERR                                   3146502100013 
+KEV        MB         MB                                          3146502100014 
+1434.1     683.       38.                                         3146502100015 
+ENDCOMMON            3          0                                 3146502100016 
+DATA                 3          2                                 3146502100017 
+E          DATA       ERR-T                                       3146502100018 
+KEV        MB         MB                                          3146502100019 
+1082.9     3.         1.                                          3146502100020 
+1108.1     8.         2.                                          3146502100021 
+ENDDATA              4          0                                 3146502100022 
+ENDSUBENT           21          0                                 3146502199999 
+ENDENTRY            21          0                                 3146599999999 

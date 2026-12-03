@@ -1,215 +1,620 @@
-ENTRY            30105   20211005                             320230105  0    1 
-SUBENT        30105001   20211005                             320230105  1    1 
-BIB                 17         53                                 30105  1    2 
-INSTITUTE  (3POLIPJ,3POLWWA)                                      30105  1    3 
-REFERENCE  (J,NP,74,438,1965)method,results,comparison to theory  30105  1    4 
-           (C,64PARIS,2,825,1964) review of (n,p) cross section   30105  1    5 
-           (R,INR-461,1963) full paper, results cfd theory        30105  1    6 
-AUTHOR     (J.Brzosko,P.Decowski,K.Siwek-Diament,Z.Wilhelmi)      30105  1    7 
-TITLE      Isomeric cross section ratios for some reactions       30105  1    8 
-           induced by neutrons in Sn and Te isotopes              30105  1    9 
-REL-REF    (O,30135001,J.Brzosko+,J,NP,74,438,1965)               30105  1   10 
-                    130Te(n,2n) data                              30105  1   11 
-           (O,30136001,J.Brzosko+,J,NP,74,438,1965) 116Sn(n,p);   30105  1   12 
-             117Sn(n,p); 124Te(n,p); 128Te(n,p); 28Te(n,p) data   30105  1   13 
-FACILITY   (VDG,3POLIPJ) Van de Graaff accelerator                30105  1   14 
-INC-SOURCE (D-T) neutrons from the T(d,n)alfa reaction            30105  1   15 
-SAMPLE     Enriched targets                                       30105  1   16 
-METHOD     (ACTIV) activation method                              30105  1   17 
-DETECTOR   (SCIN) neutron flux from the T(d,n)alpha reaction      30105  1   18 
-           measured and recorded by a scintillation monitor.      30105  1   19 
-           (GEMUC)  for beta counting                             30105  1   20 
-           (NAICR) 4.4 by 5.1 cm Na-I-crystal of known absolute   30105  1   21 
-           efficiency for the gammas                              30105  1   22 
-PART-DET   (B-,DG)                                                30105  1   23 
-ANALYSIS   (DECAY) Least-squares method used to find from the     30105  1   24 
-           decay curves the initial activity of the isotopes      30105  1   25 
-           produced which are identified mainly by accurate       30105  1   26 
-           half-life measurements sometimes completed by gamma    30105  1   27 
-           spectrum measurements for better identification.       30105  1   28 
-MONITOR    (26-FE-56(N,P)25-MN-56,,SIG)                           30105  1   29 
-CORRECTION Corrections for backscattering, self-absorption,       30105  1   30 
-           window and air absorption were required for the beta   30105  1   31 
-           counting. These corrections were calculated on the     30105  1   32 
-           basis of the following references:                     30105  1   33 
-           K. Scheiser, radioactive isotope (Springer-Verlag,     30105  1   34 
-           Berlin, 1957) and K. Siegbahn, Beta and Gamma-ray      30105  1   35 
-           Spectroscopy (North-Holland Publ.Co, Amsterdam, 1955). 30105  1   36 
-           For the standard, self-absorption and backscattering   30105  1   37 
-           corrections were determined experimentally by a method 30105  1   38 
-           described in Acta Phys. Pol. 13(1954)243.              30105  1   39 
-           The neutron flux variations were taken into account.   30105  1   40 
-           Correction of the conversion electron emission was made30105  1   41 
-           on the basis of experimental or theoretical values of  30105  1   42 
-           the conversion coefficients.                           30105  1   43 
-ERR-ANALYS (DATA-ERR) statistical and errors from corrections.    30105  1   44 
-                      No details.                                 30105  1   45 
-STATUS     (TABLE) data taken from tables in NP,74,438,1965       30105  1   46 
-HISTORY    (19711019C)                                            30105  1   47 
-           (19770427A) Correction of resid-nuc in subentry .006   30105  1   48 
-                      and data-err in subentry .012, another      30105  1   49 
-                      reference added and codes corrected.    YAG.30105  1   50 
-           (20080208A) BIB section updated                        30105  1   51 
-           (20160209U) VS. DECAY-DATA in 006-008 corrected.       30105  1   52 
-                           REL-REF added                          30105  1   53 
-           (20210930A) VS. SF3=X 009-011. SF4 -M -> -M1+M2 in 003.30105  1   54 
-                          3POLIBJ -> 3POLIPJ in 001.              30105  1   55 
-ENDBIB              53          0                                 30105  1   56 
-COMMON               4          3                                 30105  1   57 
-MONIT      MONIT-ERR  EN         EN-RSL-HW                        30105  1   58 
-MB         MB         MEV        MEV                              30105  1   59 
- 1.0400E+02 1.0000E+01 1.4900E+01 5.0000E-01                      30105  1   60 
-ENDCOMMON            3          0                                 30105  1   61 
-ENDSUBENT           60          0                                 30105  199999 
-SUBENT        30105002   20080208                             31263010500200001 
-BIB                  2          2                                 3010500200002 
+ENTRY            30105   20260706                             32253010500000001 
+SUBENT        30105001   20260706                             32253010500100001 
+BIB                 13         39                                 3010500100002 
+TITLE      Isomeric cross section ratios for some reactions       3010500100003 
+            induced by neutrons in Sn and Te isotopes             3010500100004 
+AUTHOR     (J.Brzosko, P.Decowski, K.Siwek-Diament, Z.Wilhelmi)   3010500100005 
+INSTITUTE  (3POLIPJ,3POLWWA)                                      3010500100006 
+REFERENCE  (J,NP,74,438,1965)                                     3010500100007 
+           (J,NP,45,579,1963) Production cross section of         3010500100008 
+            116,117Sn and 124,128,130Te                           3010500100009 
+           (C,64PARIS,2,825,1964) review of (n,p) cross section   3010500100010 
+           (R,INR-461,1963) full paper, results cfd theory        3010500100011 
+INC-SOURCE (D-T)                                                  3010500100012 
+SAMPLE     Enriched targets                                       3010500100013 
+DETECTOR   (SCIN) neutron flux from the T(d,n)alpha reaction      3010500100014 
+           measured and recorded by a scintillation monitor.      3010500100015 
+           (GEMUC)  for beta counting                             3010500100016 
+           (NAICR) 4.4 by 5.1 cm Na-I-crystal of known absolute   3010500100017 
+           efficiency for the gammas                              3010500100018 
+METHOD     (ACTIV)                                                3010500100019 
+ANALYSIS   (DECAY) Least-squares method used to find from the     3010500100020 
+            decay curves the initial activity of the isotopes     3010500100021 
+            produced which are identified mainly by accurate      3010500100022 
+            half-life measurements sometimes completed by gamma   3010500100023 
+            spectrum measurements for better identification.      3010500100024 
+MONITOR    (26-FE-56(N,P)25-MN-56,,SIG)                           3010500100025 
+CORRECTION Corrected for:                                         3010500100026 
+           . backscattering, self-absorption, window, and         3010500100027 
+            air absorption.                                       3010500100028 
+           . neutron flux variations.                             3010500100029 
+           . conversion electron emission                         3010500100030 
+ERR-ANALYS (DATA-ERR) No information on source of uncertainty     3010500100031 
+HISTORY    (19711019C)                                            3010500100032 
+           (19770427A) Correction of RESID-NUC in subentry .006   3010500100033 
+                      and DATA-ERR in subentry .012, another      3010500100034 
+                      reference added and codes corrected.    YAG.3010500100035 
+           (20080208A) BIB section updated                        3010500100036 
+           (20160209U) VS. DECAY-DATA in 006-008 corrected.       3010500100037 
+                           REL-REF added                          3010500100038 
+           (20210930A) VS. SF3=X 009-011. SF4 -M -> -M1+M2 in 003.3010500100039 
+                          3POLIBJ -> 3POLIPJ in 001.              3010500100040 
+           (20260706A) VT. Entry revised. Subents 013-035 added   3010500100041 
+ENDBIB              39          0                                 3010500100042 
+NOCOMMON             0          0                                 3010500100043 
+ENDSUBENT           42          0                                 3010500199999 
+SUBENT        30105002   20260706                             32253010500200001 
+BIB                  5          6                                 3010500200002 
 REACTION   (50-SN-118(N,P)49-IN-118-G,,SIG)                       3010500200003 
 DECAY-DATA (49-IN-118-G,5.7SEC)                                   3010500200004 
-ENDBIB               2          0                                 3010500200005 
-NOCOMMON             0          0                                 3010500200006 
-DATA                 2          1                                 3010500200007 
-DATA       DATA-ERR                                               3010500200008 
-MB         MB                                                     3010500200009 
- 4.0000E-01 2.0000E-01                                            3010500200010 
-ENDDATA              3          0                                 3010500200011 
-ENDSUBENT           10          0                                 3010500299999 
-SUBENT        30105003   20211005                             320230105  3    1 
-BIB                  3          3                                 30105  3    2 
-REACTION   (50-SN-118(N,P)49-IN-118-M1+M2,,SIG)                   30105  3    3 
-DECAY-DATA (49-IN-118-M1,4.9MIN)                                  30105  3    4 
-HISTORY    (20210930A) VS. SF4 -M -> -M1+M2. DECAY-DATA M->M1     30105  3    5 
-ENDBIB               3          0                                 30105  3    6 
-NOCOMMON             0          0                                 30105  3    7 
-DATA                 2          1                                 30105  3    8 
-DATA       DATA-ERR                                               30105  3    9 
-MB         MB                                                     30105  3   10 
- 5.8000E+00 2.0000E-01                                            30105  3   11 
-ENDDATA              3          0                                 30105  3   12 
-ENDSUBENT           11          0                                 30105  399999 
-SUBENT        30105004   20080208                             31263010500400001 
-BIB                  3          4                                 3010500400002 
-REACTION   (50-SN-118(N,P)49-IN-118,,SIG,,,DERIV)                 3010500400003 
+FACILITY   (VDG,3POLIPJ)                                          3010500200005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010500200006 
+HISTORY    (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500200007 
+            were moved from COMMON section 001 to this subentry   3010500200008 
+ENDBIB               6          0                                 3010500200009 
+NOCOMMON             0          0                                 3010500200010 
+DATA                 6          1                                 3010500200011 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500200012 
+MEV        MEV        MB         MB         MB         MB         3010500200013 
+       14.9        0.5        0.4        0.2       104.        10.3010500200014 
+ENDDATA              3          0                                 3010500200015 
+ENDSUBENT           14          0                                 3010500299999 
+SUBENT        30105003   20260706                             32253010500300001 
+BIB                  5          7                                 3010500300002 
+REACTION   (50-SN-118(N,P)49-IN-118-M1+M2,,SIG)                   3010500300003 
+DECAY-DATA (49-IN-118-M1,4.9MIN)                                  3010500300004 
+FACILITY   (VDG,3POLIPJ)                                          3010500300005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010500300006 
+HISTORY    (20210930A) VS. SF4 -M -> -M1+M2. DECAY-DATA M->M1     3010500300007 
+           (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500300008 
+            were moved from COMMON section 001 to this subentry   3010500300009 
+ENDBIB               7          0                                 3010500300010 
+NOCOMMON             0          0                                 3010500300011 
+DATA                 6          1                                 3010500300012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500300013 
+MEV        MEV        MB         MB         MB         MB         3010500300014 
+       14.9        0.5        5.8        0.2       104.        10.3010500300015 
+ENDDATA              3          0                                 3010500300016 
+ENDSUBENT           15          0                                 3010500399999 
+SUBENT        30105004   20260706                             32253010500400001 
+BIB                  4         10                                 3010500400002 
+REACTION   (50-SN-118(N,P)49-IN-118,,SIG)                         3010500400003 
 DECAY-DATA (49-IN-118-G,5.7SEC)                                   3010500400004 
-           (49-IN-118-M,4.9MIN)                                   3010500400005 
-STATUS     (DEP,30105002) sum of data given in subentries 2 and 3.3010500400006 
-ENDBIB               4          0                                 3010500400007 
-NOCOMMON             0          0                                 3010500400008 
-DATA                 2          1                                 3010500400009 
-DATA       DATA-ERR                                               3010500400010 
-MB         MB                                                     3010500400011 
- 6.2000E+00 3.0000E-01                                            3010500400012 
-ENDDATA              3          0                                 3010500400013 
-ENDSUBENT           12          0                                 3010500499999 
-SUBENT        30105005   20080208                             31263010500500001 
-BIB                  2          2                                 3010500500002 
+           (49-IN-118-M1,4.9MIN)                                  3010500400005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010500400006 
+           (DEP,30105002) Ground state production cross section   3010500400007 
+           (DEP,30105003) Metastable state production cross       3010500400008 
+            section                                               3010500400009 
+HISTORY    (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500400010 
+            were moved from COMMON section 001 to this subentry.  3010500400011 
+            DECAY-DATA: M->M1 replaced.                           3010500400012 
+ENDBIB              10          0                                 3010500400013 
+NOCOMMON             0          0                                 3010500400014 
+DATA                 6          1                                 3010500400015 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500400016 
+MEV        MEV        MB         MB         MB         MB         3010500400017 
+       14.9        0.5        6.2        0.3       104.        10.3010500400018 
+ENDDATA              3          0                                 3010500400019 
+ENDSUBENT           18          0                                 3010500499999 
+SUBENT        30105005   20260706                             32253010500500001 
+BIB                  5          6                                 3010500500002 
 REACTION   (50-SN-119(N,P)49-IN-119-G,,SIG)                       3010500500003 
 DECAY-DATA (49-IN-119-G,2.8MIN)                                   3010500500004 
-ENDBIB               2          0                                 3010500500005 
-NOCOMMON             0          0                                 3010500500006 
-DATA                 2          1                                 3010500500007 
-DATA       DATA-ERR                                               3010500500008 
-MB         MB                                                     3010500500009 
- 4.3000E+00 1.5000E+00                                            3010500500010 
-ENDDATA              3          0                                 3010500500011 
-ENDSUBENT           10          0                                 3010500599999 
-SUBENT        30105006   20160210                             317330105  6    1 
-BIB                  3          3                                 30105  6    2 
-REACTION   (50-SN-119(N,P)49-IN-119-M,,SIG)                       30105  6    3 
-DECAY-DATA (49-IN-119-M,22.6MIN)                                  30105  6    4 
-HISTORY    (20160209U) VS. T1/2 corrected.                        30105  6    5 
-ENDBIB               3          0                                 30105  6    6 
-COMMON               2          3                                 30105  6    7 
-SPIN J     PARITY                                                 30105  6    8 
-NO-DIM     NO-DIM                                                 30105  6    9 
- 5.0000E-01-1.0000E+00                                            30105  6   10 
-ENDCOMMON            3          0                                 30105  6   11 
-DATA                 2          1                                 30105  6   12 
-DATA       DATA-ERR                                               30105  6   13 
-MB         MB                                                     30105  6   14 
- 4.3000E+00 1.4000E+00                                            30105  6   15 
-ENDDATA              3          0                                 30105  6   16 
-ENDSUBENT           15          0                                 30105  699999 
-SUBENT        30105007   20160210                             317330105  7    1 
-BIB                  4          5                                 30105  7    2 
-REACTION   (50-SN-119(N,P)49-IN-119-M/G,,SIG/RAT)                 30105  7    3 
-DECAY-DATA (49-IN-119-G,2.8MIN)                                   30105  7    4 
-           (49-IN-119-M,22.6MIN)                                  30105  7    5 
-STATUS     (DEP,30105005) ratio of data given in subents 5 and 6. 30105  7    6 
-HISTORY    (20160209U) VS. T1/2 for 119In corrected.              30105  7    7 
-ENDBIB               5          0                                 30105  7    8 
-NOCOMMON             0          0                                 30105  7    9 
-DATA                 2          1                                 30105  7   10 
-DATA       DATA-ERR                                               30105  7   11 
-NO-DIM     NO-DIM                                                 30105  7   12 
- 1.0000E+00 3.0000E-01                                            30105  7   13 
-ENDDATA              3          0                                 30105  7   14 
-ENDSUBENT           13          0                                 30105  799999 
-SUBENT        30105008   20160210                             317330105  8    1 
-BIB                  4          5                                 30105  8    2 
-REACTION   (50-SN-119(N,P)49-IN-119,,SIG,,,DERIV)                 30105  8    3 
-DECAY-DATA (49-IN-119-G,2.8MIN)                                   30105  8    4 
-           (49-IN-119-M,22.6MIN)                                  30105  8    5 
-STATUS     (DEP,30105005) sum of data given in subentries 5 and 6.30105  8    6 
-HISTORY    (20160209U) VS. T1/2 for 119In corrected.              30105  8    7 
-ENDBIB               5          0                                 30105  8    8 
-NOCOMMON             0          0                                 30105  8    9 
-DATA                 2          1                                 30105  8   10 
-DATA       DATA-ERR                                               30105  8   11 
-MB         MB                                                     30105  8   12 
- 8.6000E+00 2.0000E+00                                            30105  8   13 
-ENDDATA              3          0                                 30105  8   14 
-ENDSUBENT           13          0                                 30105  899999 
-SUBENT        30105009   20211005                             320230105  9    1 
-BIB                  3          3                                 30105  9    2 
-REACTION   (50-SN-118(N,X)49-IN-117-G,,SIG)                       30105  9    3 
-DECAY-DATA (49-IN-117-G,44.6MIN)                                  30105  9    4 
-HISTORY    (20210930A) VS. SF3=X c.f. Memo CP-D/0999.             30105  9    5 
-ENDBIB               3          0                                 30105  9    6 
-NOCOMMON             0          0                                 30105  9    7 
-DATA                 2          1                                 30105  9    8 
-DATA       DATA-ERR                                               30105  9    9 
-MB         MB                                                     30105  9   10 
- 9.3000E-01 2.6000E-01                                            30105  9   11 
-ENDDATA              3          0                                 30105  9   12 
-ENDSUBENT           11          0                                 30105  999999 
-SUBENT        30105010   20211005                             320230105 10    1 
-BIB                  3          3                                 30105 10    2 
-REACTION   (50-SN-118(N,X)49-IN-117-M,,SIG)                       30105 10    3 
-DECAY-DATA (49-IN-117-M,115.7MIN)                                 30105 10    4 
-HISTORY    (20210930A) VS. SF3=X c.f. Memo CP-D/0999.             30105 10    5 
-ENDBIB               3          0                                 30105 10    6 
-NOCOMMON             0          0                                 30105 10    7 
-DATA                 2          1                                 30105 10    8 
-DATA       DATA-ERR                                               30105 10    9 
-MB         MB                                                     30105 10   10 
- 4.9000E-01 1.4000E-01                                            30105 10   11 
-ENDDATA              3          0                                 30105 10   12 
-ENDSUBENT           11          0                                 30105 1099999 
-SUBENT        30105011   20211005                             320230105 11    1 
-BIB                  4          5                                 30105 11    2 
-REACTION   (50-SN-118(N,X)49-IN-117,,SIG)                         30105 11    3 
-DECAY-DATA (49-IN-117-G,44.6MIN)                                  30105 11    4 
-           (49-IN-117-M,115.7MIN)                                 30105 11    5 
-STATUS     (DEP,30105010) sum of data given in subentries 9 and 1030105 11    6 
-HISTORY    (20210930A) VS. SF3=X c.f. Memo CP-D/0999.             30105 11    7 
-ENDBIB               5          0                                 30105 11    8 
-NOCOMMON             0          0                                 30105 11    9 
-DATA                 2          1                                 30105 11   10 
-DATA       DATA-ERR                                               30105 11   11 
-MB         MB                                                     30105 11   12 
- 1.4200E+00 3.0000E-01                                            30105 11   13 
-ENDDATA              3          0                                 30105 11   14 
-ENDSUBENT           13          0                                 30105 1199999 
-SUBENT        30105012   20080208                             31263010501200001 
-BIB                  2          2                                 3010501200002 
+FACILITY   (VDG,3POLIPJ)                                          3010500500005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010500500006 
+HISTORY    (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500500007 
+            were moved from COMMON section 001 to this subentry   3010500500008 
+ENDBIB               6          0                                 3010500500009 
+NOCOMMON             0          0                                 3010500500010 
+DATA                 6          1                                 3010500500011 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500500012 
+MEV        MEV        MB         MB         MB         MB         3010500500013 
+       14.9        0.5        4.3        1.5       104.        10.3010500500014 
+ENDDATA              3          0                                 3010500500015 
+ENDSUBENT           14          0                                 3010500599999 
+SUBENT        30105006   20260706                             32253010500600001 
+BIB                  5          7                                 3010500600002 
+REACTION   (50-SN-119(N,P)49-IN-119-M,,SIG)                       3010500600003 
+DECAY-DATA (49-IN-119-M,22.6MIN)                                  3010500600004 
+FACILITY   (VDG,3POLIPJ)                                          3010500600005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010500600006 
+HISTORY    (20160209U) VS. T1/2 corrected.                        3010500600007 
+           (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500600008 
+            were moved from COMMON section 001 to this subentry   3010500600009 
+ENDBIB               7          0                                 3010500600010 
+NOCOMMON             0          0                                 3010500600011 
+DATA                 6          1                                 3010500600012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500600013 
+MEV        MEV        MB         MB         MB         MB         3010500600014 
+       14.9        0.5        4.3        1.4       104.        10.3010500600015 
+ENDDATA              3          0                                 3010500600016 
+ENDSUBENT           15          0                                 3010500699999 
+SUBENT        30105007   20260706                             32253010500700001 
+BIB                  5         11                                 3010500700002 
+REACTION   (50-SN-119(N,P)49-IN-119-M/G,,SIG/RAT)                 3010500700003 
+DECAY-DATA (49-IN-119-G,2.8MIN)                                   3010500700004 
+           (49-IN-119-M,22.6MIN)                                  3010500700005 
+FACILITY   (VDG,3POLIPJ)                                          3010500700006 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 2           3010500700007 
+           (DEP,30105005) Ground state production cross section   3010500700008 
+           (DEP,30105006) Metastable state production cross       3010500700009 
+            section                                               3010500700010 
+HISTORY    (20160209U) VS. T1/2 for 119In corrected.              3010500700011 
+           (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500700012 
+            were moved from COMMON section 001 to this subentry   3010500700013 
+ENDBIB              11          0                                 3010500700014 
+NOCOMMON             0          0                                 3010500700015 
+DATA                 6          1                                 3010500700016 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500700017 
+MEV        MEV        NO-DIM     NO-DIM     MB         MB         3010500700018 
+       14.9        0.5        1.0        0.3       104.        10.3010500700019 
+ENDDATA              3          0                                 3010500700020 
+ENDSUBENT           19          0                                 3010500799999 
+SUBENT        30105008   20260706                             32253010500800001 
+BIB                  4         10                                 3010500800002 
+REACTION   (50-SN-119(N,P)49-IN-119,,SIG)                         3010500800003 
+DECAY-DATA (49-IN-119-G,2.8MIN)                                   3010500800004 
+           (49-IN-119-M,22.6MIN)                                  3010500800005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010500800006 
+           (DEP,30105005) Ground state production cross section   3010500800007 
+           (DEP,30105006) Metastable state production cross       3010500800008 
+            section                                               3010500800009 
+HISTORY    (20160209U) VS. T1/2 for 119In corrected.              3010500800010 
+           (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500800011 
+            were moved from COMMON section 001 to this subentry   3010500800012 
+ENDBIB              10          0                                 3010500800013 
+NOCOMMON             0          0                                 3010500800014 
+DATA                 6          1                                 3010500800015 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500800016 
+MEV        MEV        MB         MB         MB         MB         3010500800017 
+       14.9        0.5        8.6        2.0       104.        10.3010500800018 
+ENDDATA              3          0                                 3010500800019 
+ENDSUBENT           18          0                                 3010500899999 
+SUBENT        30105009   20260706                             32253010500900001 
+BIB                  5          7                                 3010500900002 
+REACTION   (50-SN-118(N,X)49-IN-117-G,,SIG)                       3010500900003 
+DECAY-DATA (49-IN-117-G,44.6MIN)                                  3010500900004 
+FACILITY   (VDG,3POLIPJ)                                          3010500900005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010500900006 
+HISTORY    (20210930A) VS. SF3=X c.f. Memo CP-D/0999.             3010500900007 
+           (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010500900008 
+            were moved from COMMON section 001 to this subentry   3010500900009 
+ENDBIB               7          0                                 3010500900010 
+NOCOMMON             0          0                                 3010500900011 
+DATA                 6          1                                 3010500900012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010500900013 
+MEV        MEV        MB         MB         MB         MB         3010500900014 
+       14.9        0.5       0.93       0.26       104.        10.3010500900015 
+ENDDATA              3          0                                 3010500900016 
+ENDSUBENT           15          0                                 3010500999999 
+SUBENT        30105010   20260706                             32253010501000001 
+BIB                  5          7                                 3010501000002 
+REACTION   (50-SN-118(N,X)49-IN-117-M,,SIG)                       3010501000003 
+DECAY-DATA (49-IN-117-M,115.7MIN)                                 3010501000004 
+FACILITY   (VDG,3POLIPJ)                                          3010501000005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010501000006 
+HISTORY    (20210930A) VS. SF3=X c.f. Memo CP-D/0999.             3010501000007 
+           (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010501000008 
+            were moved from COMMON section 001 to this subentry   3010501000009 
+ENDBIB               7          0                                 3010501000010 
+NOCOMMON             0          0                                 3010501000011 
+DATA                 6          1                                 3010501000012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501000013 
+MEV        MEV        MB         MB         MB         MB         3010501000014 
+       14.9        0.5       0.49      0.14      104.        10.  3010501000015 
+ENDDATA              3          0                                 3010501000016 
+ENDSUBENT           15          0                                 3010501099999 
+SUBENT        30105011   20260706                             32253010501100001 
+BIB                  4         10                                 3010501100002 
+REACTION   (50-SN-118(N,X)49-IN-117,,SIG)                         3010501100003 
+DECAY-DATA (49-IN-117-G,44.6MIN)                                  3010501100004 
+           (49-IN-117-M,115.7MIN)                                 3010501100005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010501100006 
+           (DEP,30105009) Ground state production cross section   3010501100007 
+           (DEP,30105010) Metastable state production cross       3010501100008 
+            section                                               3010501100009 
+HISTORY    (20210930A) VS. SF3=X c.f. Memo CP-D/0999.             3010501100010 
+           (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010501100011 
+            were moved from COMMON section 001 to this subentry   3010501100012 
+ENDBIB              10          0                                 3010501100013 
+NOCOMMON             0          0                                 3010501100014 
+DATA                 6          1                                 3010501100015 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501100016 
+MEV        MEV        MB         MB         MB         MB         3010501100017 
+       14.9        0.5       1.42       0.30       104.        10.3010501100018 
+ENDDATA              3          0                                 3010501100019 
+ENDSUBENT           18          0                                 3010501199999 
+SUBENT        30105012   20260706                             32253010501200001 
+BIB                  5          6                                 3010501200002 
 REACTION   (50-SN-118(N,2N)50-SN-117-M,,SIG)                      3010501200003 
 DECAY-DATA (50-SN-117-M,14.0D)                                    3010501200004 
-ENDBIB               2          0                                 3010501200005 
-NOCOMMON             0          0                                 3010501200006 
-DATA                 2          1                                 3010501200007 
-DATA       DATA-ERR                                               3010501200008 
-MB         MB                                                     3010501200009 
- 1.2300E+03 3.4000E+02                                            3010501200010 
-ENDDATA              3          0                                 3010501200011 
-ENDSUBENT           10          0                                 3010501299999 
-ENDENTRY            12          0                                 3010599999999 
+FACILITY   (VDG,3POLIPJ)                                          3010501200005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Abstract          3010501200006 
+HISTORY    (20260706A) VT. DATA: MONIT, MONIT-ERR, EN, and EN-ERR 3010501200007 
+            were moved from COMMON section 001 to this subentry   3010501200008 
+ENDBIB               6          0                                 3010501200009 
+NOCOMMON             0          0                                 3010501200010 
+DATA                 6          1                                 3010501200011 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501200012 
+MEV        MEV        MB         MB         MB         MB         3010501200013 
+       14.9        0.5      1230.       340.       104.        10.3010501200014 
+ENDDATA              3          0                                 3010501200015 
+ENDSUBENT           14          0                                 3010501299999 
+SUBENT        30105013   20260706                             32253010501300001 
+BIB                  5          5                                 3010501300002 
+REACTION   (50-SN-116(N,P)49-IN-116-G,,SIG)                       3010501300003 
+DECAY-DATA (49-IN-116-G,15.6SEC)                                  3010501300004 
+FACILITY   (CCW,3POLWWA)                                          3010501300005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010501300006 
+HISTORY    (20260706C) VT                                         3010501300007 
+ENDBIB               5          0                                 3010501300008 
+NOCOMMON             0          0                                 3010501300009 
+DATA                 6          1                                 3010501300010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501300011 
+MEV        MEV        MB         MB         MB         MB         3010501300012 
+       14.2        0.2        11.         4.       124.        12.3010501300013 
+ENDDATA              3          0                                 3010501300014 
+ENDSUBENT           13          0                                 3010501399999 
+SUBENT        30105014   20260706                             32253010501400001 
+BIB                  5          5                                 3010501400002 
+REACTION   (50-SN-116(N,P)49-IN-116-M1+M2,,SIG)                   3010501400003 
+DECAY-DATA (49-IN-116-M1,56.6MIN)                                 3010501400004 
+FACILITY   (CCW,3POLWWA)                                          3010501400005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010501400006 
+HISTORY    (20260706C) VT                                         3010501400007 
+ENDBIB               5          0                                 3010501400008 
+NOCOMMON             0          0                                 3010501400009 
+DATA                 6          1                                 3010501400010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501400011 
+MEV        MEV        MB         MB         MB         MB         3010501400012 
+       14.2        0.2        11.         2.       124.        12.3010501400013 
+ENDDATA              3          0                                 3010501400014 
+ENDSUBENT           13          0                                 3010501499999 
+SUBENT        30105015   20260706                             32253010501500001 
+BIB                  4          7                                 3010501500002 
+REACTION   (50-SN-116(N,P)49-IN-116-G/M1+M2,,SIG/RAT)             3010501500003 
+FACILITY   (CCW,3POLWWA)                                          3010501500004 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 2           3010501500005 
+           (DEP,30105013) Ground state production cross section   3010501500006 
+           (DEP,30105014) metastable state production cross       3010501500007 
+            section.                                              3010501500008 
+HISTORY    (20260706C) VT                                         3010501500009 
+ENDBIB               7          0                                 3010501500010 
+NOCOMMON             0          0                                 3010501500011 
+DATA                 6          1                                 3010501500012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501500013 
+MEV        MEV        NO-DIM     NO-DIM     MB         MB         3010501500014 
+       14.2        0.2        1.0        0.3       124.        12.3010501500015 
+ENDDATA              3          0                                 3010501500016 
+ENDSUBENT           15          0                                 3010501599999 
+SUBENT        30105016   20260706                             32253010501600001 
+BIB                  4          8                                 3010501600002 
+REACTION   (50-SN-116(N,P)49-IN-116,,SIG)                         3010501600003 
+DECAY-DATA (49-IN-116-G,15.6SEC)                                  3010501600004 
+           (49-IN-116-M1,56.6MIN)                                 3010501600005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010501600006 
+           (DEP,30105013) Ground state production cross section   3010501600007 
+           (DEP,30105014) metastable state production cross       3010501600008 
+            section.                                              3010501600009 
+HISTORY    (20260706C) VT                                         3010501600010 
+ENDBIB               8          0                                 3010501600011 
+NOCOMMON             0          0                                 3010501600012 
+DATA                 6          1                                 3010501600013 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501600014 
+MEV        MEV        MB         MB         MB         MB         3010501600015 
+       14.2        0.2        22.         5.       124.        12.3010501600016 
+ENDDATA              3          0                                 3010501600017 
+ENDSUBENT           16          0                                 3010501699999 
+SUBENT        30105017   20260706                             32253010501700001 
+BIB                  5          5                                 3010501700002 
+REACTION   (50-SN-117(N,P)49-IN-117-G,,SIG)                       3010501700003 
+DECAY-DATA (49-IN-117-G,44.6MIN)                                  3010501700004 
+FACILITY   (CCW,3POLWWA)                                          3010501700005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010501700006 
+HISTORY    (20260706C) VT                                         3010501700007 
+ENDBIB               5          0                                 3010501700008 
+NOCOMMON             0          0                                 3010501700009 
+DATA                 6          1                                 3010501700010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501700011 
+MEV        MEV        MB         MB         MB         MB         3010501700012 
+       14.2        0.2       10.7        2.6       124.        12.3010501700013 
+ENDDATA              3          0                                 3010501700014 
+ENDSUBENT           13          0                                 3010501799999 
+SUBENT        30105018   20260706                             32253010501800001 
+BIB                  5          5                                 3010501800002 
+REACTION   (50-SN-117(N,P)49-IN-117-M,,SIG)                       3010501800003 
+DECAY-DATA (49-IN-117-M,115.7MIN)                                 3010501800004 
+FACILITY   (CCW,3POLWWA)                                          3010501800005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010501800006 
+HISTORY    (20260706C) VT                                         3010501800007 
+ENDBIB               5          0                                 3010501800008 
+NOCOMMON             0          0                                 3010501800009 
+DATA                 6          1                                 3010501800010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501800011 
+MEV        MEV        MB         MB         MB         MB         3010501800012 
+       14.2        0.2       5.1        1.6      124.        12.  3010501800013 
+ENDDATA              3          0                                 3010501800014 
+ENDSUBENT           13          0                                 3010501899999 
+SUBENT        30105019   20260706                             32253010501900001 
+BIB                  4          7                                 3010501900002 
+REACTION   (50-SN-117(N,P)49-IN-117-M/G,,SIG/RAT)                 3010501900003 
+FACILITY   (CCW,3POLWWA)                                          3010501900004 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 2           3010501900005 
+           (DEP,30105017) Ground state production cross section   3010501900006 
+           (DEP,30105018) Metastable state production cross       3010501900007 
+            section                                               3010501900008 
+HISTORY    (20260706C) VT                                         3010501900009 
+ENDBIB               7          0                                 3010501900010 
+NOCOMMON             0          0                                 3010501900011 
+DATA                 6          1                                 3010501900012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010501900013 
+MEV        MEV        NO-DIM     NO-DIM     MB         MB         3010501900014 
+       14.2        0.2       0.48       0.12     124.        12.  3010501900015 
+ENDDATA              3          0                                 3010501900016 
+ENDSUBENT           15          0                                 3010501999999 
+SUBENT        30105020   20260706                             32253010502000001 
+BIB                  4          8                                 3010502000002 
+REACTION   (50-SN-117(N,P)49-IN-117,,SIG)                         3010502000003 
+DECAY-DATA (49-IN-117-G,44.6MIN)                                  3010502000004 
+           (49-IN-117-M,115.7MIN)                                 3010502000005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502000006 
+           (DEP,30105017) Ground state production cross section   3010502000007 
+           (DEP,30105018) Metastable state production cross       3010502000008 
+            section                                               3010502000009 
+HISTORY    (20260706C) VT                                         3010502000010 
+ENDBIB               8          0                                 3010502000011 
+NOCOMMON             0          0                                 3010502000012 
+DATA                 6          1                                 3010502000013 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502000014 
+MEV        MEV        MB         MB         MB         MB         3010502000015 
+       14.2        0.2       15.8       3.1     124.        12.   3010502000016 
+ENDDATA              3          0                                 3010502000017 
+ENDSUBENT           16          0                                 3010502099999 
+SUBENT        30105021   20260706                             32253010502100001 
+BIB                  6          7                                 3010502100002 
+REACTION   (52-TE-124(N,P)51-SB-124-G,,SIG)                       3010502100003 
+DECAY-DATA (51-SB-124-G,59.D)                                     3010502100004 
+FACILITY   (CCW,3POLWWA)                                          3010502100005 
+CRITIQUE   Evaluator's remark: Suspicious data. Value for cross   3010502100006 
+           section and error more than 10 times large.            3010502100007 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502100008 
+HISTORY    (20260706C) VT                                         3010502100009 
+ENDBIB               7          0                                 3010502100010 
+NOCOMMON             0          0                                 3010502100011 
+DATA                 6          1                                 3010502100012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502100013 
+MEV        MEV        MB         MB         MB         MB         3010502100014 
+       14.2        0.2       144.        40.       124.        12.3010502100015 
+ENDDATA              3          0                                 3010502100016 
+ENDSUBENT           15          0                                 3010502199999 
+SUBENT        30105022   20260706                             32253010502200001 
+BIB                  5          5                                 3010502200002 
+REACTION   (52-TE-124(N,P)51-SB-124-M1,,SIG)                      3010502200003 
+DECAY-DATA (51-SB-124-M1,1.6MIN)                                  3010502200004 
+FACILITY   (CCW,3POLWWA)                                          3010502200005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502200006 
+HISTORY    (20260706C) VT                                         3010502200007 
+ENDBIB               5          0                                 3010502200008 
+NOCOMMON             0          0                                 3010502200009 
+DATA                 6          1                                 3010502200010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502200011 
+MEV        MEV        MB         MB         MB         MB         3010502200012 
+       14.2        0.2       4.5        3.1      124.        12.  3010502200013 
+ENDDATA              3          0                                 3010502200014 
+ENDSUBENT           13          0                                 3010502299999 
+SUBENT        30105023   20260706                             32253010502300001 
+BIB                  5          5                                 3010502300002 
+REACTION   (52-TE-124(N,P)51-SB-124-M2,,SIG)                      3010502300003 
+DECAY-DATA (51-SB-124-M2,21.MIN)                                  3010502300004 
+FACILITY   (CCW,3POLWWA)                                          3010502300005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502300006 
+HISTORY    (20260706C) VT                                         3010502300007 
+ENDBIB               5          0                                 3010502300008 
+NOCOMMON             0          0                                 3010502300009 
+DATA                 5          1                                 3010502300010 
+EN         EN-RSL-HW  DATA-MAX   MONIT      MONIT-ERR             3010502300011 
+MEV        MEV        MB         MB         MB                    3010502300012 
+       14.2        0.2        0.4       124.        12.           3010502300013 
+ENDDATA              3          0                                 3010502300014 
+ENDSUBENT           13          0                                 3010502399999 
+SUBENT        30105024   20260706                             32253010502400001 
+BIB                  4          7                                 3010502400002 
+REACTION   (52-TE-124(N,P)51-SB-124-G/M1,,SIG/RAT)                3010502400003 
+FACILITY   (CCW,3POLWWA)                                          3010502400004 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 2           3010502400005 
+           (DEP,30105021) Ground state production cross section   3010502400006 
+           (DEP,30105022) Metastable state production cross       3010502400007 
+            section                                               3010502400008 
+HISTORY    (20260706C) VT                                         3010502400009 
+ENDBIB               7          0                                 3010502400010 
+NOCOMMON             0          0                                 3010502400011 
+DATA                 6          1                                 3010502400012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502400013 
+MEV        MEV        NO-DIM     NO-DIM     MB         MB         3010502400014 
+       14.2        0.2        32.        21.       124.        12.3010502400015 
+ENDDATA              3          0                                 3010502400016 
+ENDSUBENT           15          0                                 3010502499999 
+SUBENT        30105025   20260706                             32253010502500001 
+BIB                  4          8                                 3010502500002 
+REACTION   (52-TE-124(N,P)51-SB-124,,SIG)                         3010502500003 
+DECAY-DATA (51-SB-124-G,59.D)                                     3010502500004 
+           (51-SB-124-M1,1.6MIN)                                  3010502500005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502500006 
+           (DEP,30105021) Ground state production cross section   3010502500007 
+           (DEP,30105022) Metastable state (M1) production cross  3010502500008 
+            section                                               3010502500009 
+HISTORY    (20260706C) VT                                         3010502500010 
+ENDBIB               8          0                                 3010502500011 
+NOCOMMON             0          0                                 3010502500012 
+DATA                 6          1                                 3010502500013 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502500014 
+MEV        MEV        MB         MB         MB         MB         3010502500015 
+       14.2        0.2       149.        40.       124.        12.3010502500016 
+ENDDATA              3          0                                 3010502500017 
+ENDSUBENT           16          0                                 3010502599999 
+SUBENT        30105026   20260706                             32253010502600001 
+BIB                  5          5                                 3010502600002 
+REACTION   (52-TE-128(N,P)51-SB-128-G,,SIG)                       3010502600003 
+DECAY-DATA (51-SB-128-G,9.6HR)                                    3010502600004 
+FACILITY   (CCW,3POLWWA)                                          3010502600005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502600006 
+HISTORY    (20260706C) VT                                         3010502600007 
+ENDBIB               5          0                                 3010502600008 
+NOCOMMON             0          0                                 3010502600009 
+DATA                 6          1                                 3010502600010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502600011 
+MEV        MEV        MB         MB         MB         MB         3010502600012 
+       14.2        0.2       2.5      0.5    124.        12.      3010502600013 
+ENDDATA              3          0                                 3010502600014 
+ENDSUBENT           13          0                                 3010502699999 
+SUBENT        30105027   20260706                             32253010502700001 
+BIB                  5          5                                 3010502700002 
+REACTION   (52-TE-128(N,P)51-SB-128-M,,SIG)                       3010502700003 
+DECAY-DATA (51-SB-128-M,7.MIN)                                    3010502700004 
+FACILITY   (CCW,3POLWWA)                                          3010502700005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502700006 
+HISTORY    (20260706C) VT                                         3010502700007 
+ENDBIB               5          0                                 3010502700008 
+NOCOMMON             0          0                                 3010502700009 
+DATA                 6          1                                 3010502700010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502700011 
+MEV        MEV        MB         MB         MB         MB         3010502700012 
+       14.2        0.2        65.        19.       124.        12.3010502700013 
+ENDDATA              3          0                                 3010502700014 
+ENDSUBENT           13          0                                 3010502799999 
+SUBENT        30105028   20260706                             32253010502800001 
+BIB                  5         10                                 3010502800002 
+REACTION   (52-TE-128(N,P)51-SB-128,,SIG)                         3010502800003 
+DECAY-DATA (51-SB-128-G,9.6HR)                                    3010502800004 
+           (51-SB-128-M,7.MIN)                                    3010502800005 
+CRITIQUE   Evaluator's remark: Suspicious data. Value for cross   3010502800006 
+           section and error more than 20 times large.            3010502800007 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502800008 
+           (DEP,30105026) Ground state production cross section   3010502800009 
+           (DEP,30105027) Metastable state (M1) production cross  3010502800010 
+            section                                               3010502800011 
+HISTORY    (20260706C) VT                                         3010502800012 
+ENDBIB              10          0                                 3010502800013 
+NOCOMMON             0          0                                 3010502800014 
+DATA                 6          1                                 3010502800015 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502800016 
+MEV        MEV        MB         MB         MB         MB         3010502800017 
+       14.2        0.2        67.        19.       124.        12.3010502800018 
+ENDDATA              3          0                                 3010502800019 
+ENDSUBENT           18          0                                 3010502899999 
+SUBENT        30105029   20260706                             32253010502900001 
+BIB                  6          6                                 3010502900002 
+REACTION   (52-TE-130(N,P)51-SB-130-M,,SIG)                       3010502900003 
+DECAY-DATA (51-SB-130-M,12.3MIN)                                  3010502900004 
+FACILITY   (CCW,3POLWWA)                                          3010502900005 
+COMMENT    Compiler's comment: This 12.3 min state is unknown.    3010502900006 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010502900007 
+HISTORY    (20260706C) VT                                         3010502900008 
+ENDBIB               6          0                                 3010502900009 
+NOCOMMON             0          0                                 3010502900010 
+DATA                 6          1                                 3010502900011 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010502900012 
+MEV        MEV        MB         MB         MB         MB         3010502900013 
+       14.2        0.2        13.         5.       124.        12.3010502900014 
+ENDDATA              3          0                                 3010502900015 
+ENDSUBENT           14          0                                 3010502999999 
+SUBENT        30105030   20260706                             32253010503000001 
+BIB                  5          5                                 3010503000002 
+REACTION   (52-TE-130(N,P)51-SB-130-G,,SIG)                       3010503000003 
+DECAY-DATA (51-SB-130-G,35.6MIN)                                  3010503000004 
+FACILITY   (CCW,3POLWWA)                                          3010503000005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010503000006 
+HISTORY    (20260706C) VT                                         3010503000007 
+ENDBIB               5          0                                 3010503000008 
+NOCOMMON             0          0                                 3010503000009 
+DATA                 6          1                                 3010503000010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010503000011 
+MEV        MEV        MB         MB         MB         MB         3010503000012 
+       14.2        0.2       2.6        0.8      124.        12.  3010503000013 
+ENDDATA              3          0                                 3010503000014 
+ENDSUBENT           13          0                                 3010503099999 
+SUBENT        30105031   20260706                             32253010503100001 
+BIB                  5          9                                 3010503100002 
+REACTION   (52-TE-130(N,P)51-SB-130,,SIG)                         3010503100003 
+DECAY-DATA (51-SB-130-M,12.3MIN)                                  3010503100004 
+           (51-SB-130-G,35.6MIN)                                  3010503100005 
+COMMENT    Compiler's comment: This 12.3 min state is unknown.    3010503100006 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010503100007 
+           (DEP,30105029) Ground state production cross section   3010503100008 
+           (DEP,30105030) Metastable state (M1) production cross  3010503100009 
+            section                                               3010503100010 
+HISTORY    (20260706C) VT                                         3010503100011 
+ENDBIB               9          0                                 3010503100012 
+NOCOMMON             0          0                                 3010503100013 
+DATA                 6          1                                 3010503100014 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010503100015 
+MEV        MEV        MB         MB         MB         MB         3010503100016 
+       14.2        0.2        16.         5.       124.        12.3010503100017 
+ENDDATA              3          0                                 3010503100018 
+ENDSUBENT           17          0                                 3010503199999 
+SUBENT        30105032   20260706                             32253010503200001 
+BIB                  5          5                                 3010503200002 
+REACTION   (52-TE-130(N,2N)52-TE-129-G,,SIG)                      3010503200003 
+DECAY-DATA (52-TE-129-G,68.7MIN)                                  3010503200004 
+FACILITY   (VDG,3POLIPJ)                                          3010503200005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010503200006 
+HISTORY    (20260706C) VT                                         3010503200007 
+ENDBIB               5          0                                 3010503200008 
+NOCOMMON             0          0                                 3010503200009 
+DATA                 6          1                                 3010503200010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010503200011 
+MEV        MEV        MB         MB         MB         MB         3010503200012 
+       14.2        0.2       210.        46.       124.        12.3010503200013 
+ENDDATA              3          0                                 3010503200014 
+ENDSUBENT           13          0                                 3010503299999 
+SUBENT        30105033   20260706                             32253010503300001 
+BIB                  5          5                                 3010503300002 
+REACTION   (52-TE-130(N,2N)52-TE-129-M,,SIG)                      3010503300003 
+DECAY-DATA (52-TE-129-M,32.D)                                     3010503300004 
+FACILITY   (VDG,3POLIPJ)                                          3010503300005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010503300006 
+HISTORY    (20260706C) VT                                         3010503300007 
+ENDBIB               5          0                                 3010503300008 
+NOCOMMON             0          0                                 3010503300009 
+DATA                 6          1                                 3010503300010 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010503300011 
+MEV        MEV        MB         MB         MB         MB         3010503300012 
+       14.2        0.2       247.        74.       124.        12.3010503300013 
+ENDDATA              3          0                                 3010503300014 
+ENDSUBENT           13          0                                 3010503399999 
+SUBENT        30105034   20260706                             32253010503400001 
+BIB                  4          7                                 3010503400002 
+REACTION   (52-TE-130(N,2N)52-TE-129-G/M,,SIG/RAT)                3010503400003 
+FACILITY   (VDG,3POLIPJ)                                          3010503400004 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 2           3010503400005 
+           (DEP,30105032) Ground state production cross section   3010503400006 
+           (DEP,30105033) Metastable state production cross       3010503400007 
+            section                                               3010503400008 
+HISTORY    (20260706C) VT                                         3010503400009 
+ENDBIB               7          0                                 3010503400010 
+NOCOMMON             0          0                                 3010503400011 
+DATA                 6          1                                 3010503400012 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010503400013 
+MEV        MEV        NO-DIM     NO-DIM     MB         MB         3010503400014 
+       14.2        0.2       0.85       0.19      124.        12. 3010503400015 
+ENDDATA              3          0                                 3010503400016 
+ENDSUBENT           15          0                                 3010503499999 
+SUBENT        30105035   20260706                             32253010503500001 
+BIB                  4          8                                 3010503500002 
+REACTION   (52-TE-130(N,2N)52-TE-129,,SIG)                        3010503500003 
+DECAY-DATA (52-TE-129-G,68.7MIN)                                  3010503500004 
+           (52-TE-129-M,32.D)                                     3010503500005 
+STATUS     (TABLE,,J.Brzosko+,J,NP,74,438,1965) Table 1           3010503500006 
+           (DEP,30105032) Ground state production cross section   3010503500007 
+           (DEP,30105033) Metastable state production cross       3010503500008 
+            section                                               3010503500009 
+HISTORY    (20260706C) VT                                         3010503500010 
+ENDBIB               8          0                                 3010503500011 
+NOCOMMON             0          0                                 3010503500012 
+DATA                 6          1                                 3010503500013 
+EN         EN-RSL-HW  DATA       DATA-ERR   MONIT      MONIT-ERR  3010503500014 
+MEV        MEV        MB         MB         MB         MB         3010503500015 
+       14.2        0.2       457.        87.       124.        12.3010503500016 
+ENDDATA              3          0                                 3010503500017 
+ENDSUBENT           16          0                                 3010503599999 
+ENDENTRY            35          0                                 3010599999999 

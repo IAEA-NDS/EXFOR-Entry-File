@@ -1,6 +1,6 @@
-ENTRY            31443   20240216                             32113144300000001 
-SUBENT        31443001   20240216                             32113144300100001 
-BIB                 14         37                                 3144300100002 
+ENTRY            31443   20260929                             32253144300000001 
+SUBENT        31443001   20260929                             32253144300100001 
+BIB                 13         37                                 3144300100002 
 TITLE      Experimental study of the prompt neutron spectra of    3144300100003 
             238U fission induced by fast neutrons                 3144300100004 
 AUTHOR     (Li An-li, Bai Xi-xiang, Wang Xiao-zhong, Wang Yu-feng,3144300100005 
@@ -17,8 +17,8 @@ SAMPLE     Natural uranium electrodeposited on both sides of      3144300100015
             0.2 mm thick plates of stainless steel with           3144300100016 
             deposition thickness of ~0.5 mg/cm2                   3144300100017 
 DETECTOR   (IOCH,SCIN) Fission fragments detected by a            3144300100018 
-            paralell-plate ionization chamber operated in         3144300100019 
-            multisegment mode and filled with pure methane at     3144300100020 
+            parallel-plate ionization chamber operated in         3144300100019 
+            multisegmented mode and filled with pure methane at   3144300100020 
             4.3 atm.                                              3144300100021 
            (SCIN) Fission neutrons detected by two liquid         3144300100022 
             scintillators both placed at 100 deg with respect to  3144300100023 
@@ -33,26 +33,79 @@ METHOD     (TOF,COINC) Fission neutrons selected by requiring     3144300100028
            (PSD) to eliminate gamma-ray background                3144300100032 
 ANALYSIS   Measured spectrum fitted by Maxwellian distribution    3144300100033 
 ERR-ANALYS (DATA-ERR) Counting statistics and detector efficiency 3144300100034 
-STATUS     (TABLE,,Li An-li+,J,CNP,16,255,1994) Table 1           3144300100035 
-HISTORY    (19941107C) HW                                         3144300100036 
-           (20100219U) SD: Updated to new date formats, lower case3144300100037 
-           (20100303A) SD: REACTION code in Subent 002            3144300100038 
-           (20240216U) On. REFERENCE(CNP): Issue number deleted.  3144300100039 
+HISTORY    (19941107C) HW                                         3144300100035 
+           (20100219U) SD: Updated to new date formats, lower case3144300100036 
+           (20100303A) SD: REACTION code in Subent 002            3144300100037 
+           (20240216U) On. REFERENCE(CNP): Issue number deleted.  3144300100038 
+           (20260929A) VT. Revision in 002 and subent 003 created 3144300100039 
 ENDBIB              37          0                                 3144300100040 
 NOCOMMON             0          0                                 3144300100041 
 ENDSUBENT           40          0                                 3144300199999 
-SUBENT        31443002   20100306                             31443144300200001 
-BIB                  2          3                                 3144300200002 
+SUBENT        31443002   20260929                             32253144300200001 
+BIB                  3          5                                 3144300200002 
 REACTION   (92-U-238(N,F)0-NN-1,PR,KE)                            3144300200003 
-HISTORY    (20100303A) SD: REACTION code was changed              3144300200004 
-               according to EXFOR rules.                          3144300200005 
-ENDBIB               3          0                                 3144300200006 
-NOCOMMON             0          0                                 3144300200007 
-DATA                 3          2                                 3144300200008 
-EN         DATA       DATA-ERR                                    3144300200009 
-MEV        MEV        MEV                                         3144300200010 
-10.17      2.10       0.06                                        3144300200011 
-12.12      2.21       0.06                                        3144300200012 
-ENDDATA              4          0                                 3144300200013 
-ENDSUBENT           12          0                                 3144300299999 
-ENDENTRY             2          0                                 3144399999999 
+STATUS     (TABLE,,Li An-li+,J,CNP,16,255,1994) Table 1           3144300200004 
+HISTORY    (20100303A) SD: REACTION code was changed              3144300200005 
+               according to EXFOR rules.                          3144300200006 
+           (20260929U) VT. STATUS added.                          3144300200007 
+ENDBIB               5          0                                 3144300200008 
+NOCOMMON             0          0                                 3144300200009 
+DATA                 3          2                                 3144300200010 
+EN         DATA       DATA-ERR                                    3144300200011 
+MEV        MEV        MEV                                         3144300200012 
+10.17      2.10       0.06                                        3144300200013 
+12.12      2.21       0.06                                        3144300200014 
+ENDDATA              4          0                                 3144300200015 
+ENDSUBENT           14          0                                 3144300299999 
+SUBENT        31443003   20260929                             32253144300300001 
+BIB                  3          3                                 3144300300002 
+REACTION   (92-U-238(N,F),PR,NU/DE,,MXD)                          3144300300003 
+STATUS     (CURVE,,Li An-li+,J,CNP,16,255,1994) Fig.4(a-b)        3144300300004 
+HISTORY    (20260929C) VT                                         3144300300005 
+ENDBIB               3          0                                 3144300300006 
+NOCOMMON             0          0                                 3144300300007 
+DATA                 5         39                                 3144300300008 
+EN         KT-NRM     E          DATA       DATA-ERR              3144300300009 
+MEV        MEV        MEV        NO-DIM     NO-DIM                3144300300010 
+      10.17       1.40  7.477E-01      0.869      0.173           3144300300011 
+      10.17       1.40  8.856E-01      0.826      0.146           3144300300012 
+      10.17       1.40  1.072E+00      0.881      0.058           3144300300013 
+      10.17       1.40  1.318E+00      0.867      0.056           3144300300014 
+      10.17       1.40  1.531E+00      0.940      0.040           3144300300015 
+      10.17       1.40  1.779E+00      0.984      0.044           3144300300016 
+      10.17       1.40  2.011E+00      1.029      0.040           3144300300017 
+      10.17       1.40  2.304E+00      1.058      0.056           3144300300018 
+      10.17       1.40  2.684E+00      1.053      0.054           3144300300019 
+      10.17       1.40  3.127E+00      1.053      0.050           3144300300020 
+      10.17       1.40  3.667E+00      1.008      0.044           3144300300021 
+      10.17       1.40  4.157E+00      0.996      0.040           3144300300022 
+      10.17       1.40  4.762E+00      1.000      0.037           3144300300023 
+      10.17       1.40  5.202E+00      1.025      0.040           3144300300024 
+      10.17       1.40  5.738E+00      0.984      0.040           3144300300025 
+      10.17       1.40  6.397E+00      0.991      0.050           3144300300026 
+      10.17       1.40  7.304E+00      1.008      0.054           3144300300027 
+      10.17       1.40  8.253E+00      0.998      0.102           3144300300028 
+      10.17       1.40  9.199E+00      0.990      0.113           3144300300029 
+      10.17       1.40  1.015E+01      0.972      0.125           3144300300030 
+      10.17       1.40  1.139E+01      0.999      0.156           3144300300031 
+      12.12       1.47  8.765E-01      0.891      0.115           3144300300032 
+      12.12       1.47  1.089E+00      0.903      0.095           3144300300033 
+      12.12       1.47  1.304E+00      0.877      0.062           3144300300034 
+      12.12       1.47  1.519E+00      0.902      0.047           3144300300035 
+      12.12       1.47  1.759E+00      0.964      0.037           3144300300036 
+      12.12       1.47  2.003E+00      1.018      0.038           3144300300037 
+      12.12       1.47  2.286E+00      1.000      0.038           3144300300038 
+      12.12       1.47  2.619E+00      1.028      0.035           3144300300039 
+      12.12       1.47  3.051E+00      1.024      0.038           3144300300040 
+      12.12       1.47  3.665E+00      1.022      0.036           3144300300041 
+      12.12       1.47  4.183E+00      1.023      0.040           3144300300042 
+      12.12       1.47  4.663E+00      1.016      0.040           3144300300043 
+      12.12       1.47  5.197E+00      0.997      0.044           3144300300044 
+      12.12       1.47  5.641E+00      1.046      0.040           3144300300045 
+      12.12       1.47  6.286E+00      1.008      0.029           3144300300046 
+      12.12       1.47  7.201E+00      1.018      0.059           3144300300047 
+      12.12       1.47  8.107E+00      0.989      0.104           3144300300048 
+      12.12       1.47  9.157E+00      0.937      0.142           3144300300049 
+ENDDATA             41          0                                 3144300300050 
+ENDSUBENT           49          0                                 3144300399999 
+ENDENTRY             3          0                                 3144399999999 

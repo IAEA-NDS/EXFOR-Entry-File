@@ -1,101 +1,112 @@
-ENTRY            31773   20170602                             317931773  0    1 
-SUBENT        31773001   20170602                             317931773  1    1 
-BIB                 15         31                                 31773  1    2 
-TITLE      Neutron capture cross section measurements and         31773  1    3 
-           theoretical calculation for the 186W(n,gamma)187W      31773  1    4 
-           reaction                                               31773  1    5 
-AUTHOR     (M.Al-Abyad,G.Y.Mohamed)                               31773  1    6 
-INSTITUTE  (3EGYCAI)                                              31773  1    7 
-REFERENCE  (J,RCA,105,347,2017)                                   31773  1    8 
-           #doi:10.1515/react-2016-2635                           31773  1    9 
-FACILITY   (REAC,3EGYCAI)                                         31773  1   10 
-FLAG       (1.) Data obtained using Am-Be source.                 31773  1   11 
-           (2.) Data obtained using the research reactor.         31773  1   12 
-INC-SOURCE (AM-BE) Am-Be source 5 Ci 241Am activity surrounded    31773  1   13 
-           by a cylinder of paraffin wax for moderation of fast   31773  1   14 
-           neutrons.                                              31773  1   15 
-           (REAC)                                                 31773  1   16 
-INC-SPECT  Am-Be source neutron flux shape alpha value=0.06       31773  1   17 
-           Reactor neutron flux shape alpha value = -0.05         31773  1   18 
-SAMPLE     (74-W-186,NAT=0.2842) Natural tungsten metallic foils, 31773  1   19 
-           10 mm2 in area by 0.2 mm in thickness.                 31773  1   20 
-METHOD     (CADMB)                                                31773  1   21 
-           (GSPEC)                                                31773  1   22 
-DETECTOR   (HPGE)                                                 31773  1   23 
-CORRECTION Corrections were applied for:                          31773  1   24 
-           -Cadmium correction factor                             31773  1   25 
-           -Thermal neutron self-shielding factor                 31773  1   26 
-           -Westcott correction factor                            31773  1   27 
-            197Au(n,gamma)198Au = 1.006                           31773  1   28 
-            186W(n,gamma)187W = 1.002                             31773  1   29 
-           -Cadmium transmission factor for epithermal neutrons.  31773  1   30 
-DECAY-DATA (74-W-187,23.72HR,DG,479.5,0.218,DG,685.8,0.273)       31773  1   31 
-DECAY-MON  (79-AU-198-G,2.69D,DG,411.8,0.9558)                    31773  1   32 
-HISTORY    (20170602C) VS.                                        31773  1   33 
-ENDBIB              31          0                                 31773  1   34 
-NOCOMMON             0          0                                 31773  1   35 
-ENDSUBENT           34          0                                 31773  199999 
-SUBENT        31773002   20170602                             317931773  2    1 
-BIB                  4         12                                 31773  2    2 
-REACTION   (74-W-186(N,G)74-W-187,,SIG)                           31773  2    3 
-MONITOR    (79-AU-197(N,G)79-AU-198,,SIG)                         31773  2    4 
-ERR-ANALYS (ERR-T) The total uncertainties were estimated from    31773  2    5 
-           the following partial uncertainties:                   31773  2    6 
-           (ERR-1,1.,3.) absolute abundance of the used gamma-    31773  2    7 
-           lines (1-3%)                                           31773  2    8 
-           (ERR-2,1.,4.) determination of the peak areas          31773  2    9 
-           including statistical errors (1-4%)                    31773  2   10 
-           (ERR-3) sample mass 2%                                 31773  2   11 
-           (ERR-4,1.,3.) detector efficiency                      31773  2   12 
-           (MONIT-ERR)                                            31773  2   13 
-STATUS     (TABLE) Table 3 of Radiochim.Acta105(2017)347.         31773  2   14 
-ENDBIB              12          0                                 31773  2   15 
-COMMON               4          3                                 31773  2   16 
-EN         ERR-3      MONIT      MONIT-ERR                        31773  2   17 
-EV         PER-CENT   B          B                                31773  2   18 
-     0.0253         2.      98.65       0.09                      31773  2   19 
-ENDCOMMON            3          0                                 31773  2   20 
-DATA                 3          2                                 31773  2   21 
-DATA       ERR-T      FLAG                                        31773  2   22 
-B          B          NO-DIM                                      31773  2   23 
-  38.75      1.0      1.                                          31773  2   24 
-  39.1       2.6      2.                                          31773  2   25 
-ENDDATA              4          0                                 31773  2   26 
-ENDSUBENT           25          0                                 31773  299999 
-SUBENT        31773003   20170602                             317931773  3    1 
-BIB                  5         17                                 31773  3    2 
-REACTION   (74-W-186(N,G)74-W-187,,RI)                            31773  3    3 
-MONITOR    (79-AU-197(N,G)79-AU-198,,SIG)                         31773  3    4 
-ASSUMED    (ASSUM1,79-AU-197(N,G)79-AU-198,,SIG)                  31773  3    5 
-           (ASSUM2,74-W-186(N,G)74-W-187,,SIG)                    31773  3    6 
-                 Thermal cross sections                           31773  3    7 
-ERR-ANALYS (ERR-T) The total uncertainties were estimated from    31773  3    8 
-           the following partial uncertainties:                   31773  3    9 
-           (ERR-1,1.,3.) absolute abundance of the used gamma-    31773  3   10 
-           lines (1-3%)                                           31773  3   11 
-           (ERR-2,5.,14.) determination of the peak areas         31773  3   12 
-           including statistical errors (1-4%)                    31773  3   13 
-           (ERR-3) sample mass 2%                                 31773  3   14 
-           (ERR-4,1.,3.) detector efficiency                      31773  3   15 
-           (ERR-5,2.3,3.5) cadmium correction factor (2.3-3.5%)   31773  3   16 
-           (ERR-6,1.5,2.5) cadmium ratio (1.5,2.5%)               31773  3   17 
-           (MONIT-ERR)                                            31773  3   18 
-STATUS     (TABLE) Table 4 of Radiochim.Acta105(2017)347.         31773  3   19 
-ENDBIB              17          0                                 31773  3   20 
-COMMON               4          3                                 31773  3   21 
-EN-MIN     ERR-3      MONIT      MONIT-ERR                        31773  3   22 
-EV         PER-CENT   B          B                                31773  3   23 
-0.55          2.         1550.      28.                           31773  3   24 
-ENDCOMMON            3          0                                 31773  3   25 
-DATA                 7          2                                 31773  3   26 
-DATA       ERR-T      ASSUM1     ASSUM1-ERR ASSUM2     ASSUM2-ERR 31773  3   27 
-FLAG                                                              31773  3   28 
-B          B          B          B          B          B          31773  3   29 
-NO-DIM                                                            31773  3   30 
-  439.6       36.           98.65       0.09  38.75      1.0      31773  3   31 
-1.                                                                31773  3   32 
-  418.5       74.           98.65       0.09  39.1       2.6      31773  3   33 
-2.                                                                31773  3   34 
-ENDDATA              8          0                                 31773  3   35 
-ENDSUBENT           34          0                                 31773  399999 
+ENTRY            31773   20260610                             32253177300000001 
+SUBENT        31773001   20260610                             32253177300100001 
+BIB                 13         32                                 3177300100002 
+TITLE      Neutron capture cross section measurements and         3177300100003 
+            theoretical calculation for the 186W(n,gamma)187W     3177300100004 
+            reaction                                              3177300100005 
+AUTHOR     (M.Al-Abyad, G.Y.Mohamed)                              3177300100006 
+INSTITUTE  (3EGYCAI)                                              3177300100007 
+REFERENCE  (J,RCA,105,347,2017)                                   3177300100008 
+           #doi:10.1515/ract-2016-2635                            3177300100009 
+FACILITY   (REAC,3EGYCAI)                                         3177300100010 
+INC-SOURCE (AM-BE) Am-Be source 5 Ci 241Am activity surrounded    3177300100011 
+            by a cylinder of paraffin wax for moderation of fast  3177300100012 
+            neutrons.                                             3177300100013 
+           (REAC)                                                 3177300100014 
+INC-SPECT  Am-Be source neutron flux shape alpha value is 0.06;   3177300100015 
+           reactor neutron flux shape alpha value = -0.05         3177300100016 
+SAMPLE     (74-W-186,NAT=0.2842) Natural tungsten metallic foils, 3177300100017 
+            10 mm2 in area by 0.2 mm in thickness.                3177300100018 
+DETECTOR   (HPGE)                                                 3177300100019 
+METHOD     (CADMB)                                                3177300100020 
+           (GSPEC)                                                3177300100021 
+CORRECTION Corrections were applied for:                          3177300100022 
+           . Cadmium correction factor                            3177300100023 
+           . Thermal neutron self-shielding factor                3177300100024 
+           . Westcott correction factor                           3177300100025 
+           197Au(n,gamma)198Au = 1.006                            3177300100026 
+           186W(n,gamma)187W = 1.002                              3177300100027 
+           . Cadmium transmission factor for epithermal neutrons. 3177300100028 
+FLAG       (1.) Data obtained using Am-Be source.                 3177300100029 
+           (2.) Data obtained using the research reactor.         3177300100030 
+HISTORY    (20170602C) VS.                                        3177300100031 
+           (20260611U) VT. Entry revised. DOI code corrected and  3177300100032 
+            DECAY-MON, DECAY-DATA were shifted from 001 to        3177300100033 
+            002-003.                                              3177300100034 
+ENDBIB              32          0                                 3177300100035 
+NOCOMMON             0          0                                 3177300100036 
+ENDSUBENT           35          0                                 3177300199999 
+SUBENT        31773002   20260610                             32253177300200001 
+BIB                  7         17                                 3177300200002 
+REACTION   (74-W-186(N,G)74-W-187,,SIG)                           3177300200003 
+DECAY-DATA (74-W-187,23.72HR,DG,479.5,0.218,                      3177300200004 
+                             DG,685.8,0.273)                      3177300200005 
+MONITOR    (79-AU-197(N,G)79-AU-198,,SIG)                         3177300200006 
+DECAY-MON  (79-AU-198-G,2.69D,DG,411.8,0.9558)                    3177300200007 
+ERR-ANALYS (ERR-T) The total uncertainties were estimated from    3177300200008 
+            the following partial uncertainties:                  3177300200009 
+           (ERR-1,1.,3.) Absolute abundance of the used gamma-    3177300200010 
+            lines (1-3%)                                          3177300200011 
+           (ERR-2,1.,4.) Determination of the peak areas          3177300200012 
+            including statistical errors (1-4%)                   3177300200013 
+           (ERR-3) Sample mass 2%                                 3177300200014 
+           (ERR-4,1.,3.) Detector efficiency                      3177300200015 
+           (MONIT-ERR) Monitor cross section                      3177300200016 
+STATUS     (TABLE,,M.Al-Abyad+,J,RCA,105,347,2017) Table 3        3177300200017 
+HISTORY    (20260611U) VT. STATUS updated and DECAY-MON,          3177300200018 
+             DECAY-DATA added                                     3177300200019 
+ENDBIB              17          0                                 3177300200020 
+COMMON               4          3                                 3177300200021 
+EN         ERR-3      MONIT      MONIT-ERR                        3177300200022 
+EV         PER-CENT   B          B                                3177300200023 
+     0.0253         2.      98.65       0.09                      3177300200024 
+ENDCOMMON            3          0                                 3177300200025 
+DATA                 3          2                                 3177300200026 
+DATA       ERR-T      FLAG                                        3177300200027 
+B          B          NO-DIM                                      3177300200028 
+  38.75      1.0      1.                                          3177300200029 
+  39.1       2.6      2.                                          3177300200030 
+ENDDATA              4          0                                 3177300200031 
+ENDSUBENT           30          0                                 3177300299999 
+SUBENT        31773003   20260610                             32253177300300001 
+BIB                  8         22                                 3177300300002 
+REACTION   (74-W-186(N,G)74-W-187,,RI)                            3177300300003 
+DECAY-DATA (74-W-187,23.72HR,DG,479.5,0.218,                      3177300300004 
+                             DG,685.8,0.273)                      3177300300005 
+MONITOR    (79-AU-197(N,G)79-AU-198,,SIG)                         3177300300006 
+ASSUMED    (ASSUM1,79-AU-197(N,G)79-AU-198,,SIG)                  3177300300007 
+           (ASSUM2,74-W-186(N,G)74-W-187,,SIG)                    3177300300008 
+                 Thermal cross sections                           3177300300009 
+DECAY-MON  (79-AU-198-G,2.69D,DG,411.8,0.9558)                    3177300300010 
+ERR-ANALYS (ERR-T) The total uncertainties were estimated from    3177300300011 
+            the following partial uncertainties:                  3177300300012 
+           (ERR-1,1.,3.) Absolute abundance of the used gamma-    3177300300013 
+            lines (1-3%)                                          3177300300014 
+           (ERR-2,5.,14.) Determination of the peak areas         3177300300015 
+            including statistical errors (5-14%)                  3177300300016 
+           (ERR-3) Sample mass 2%                                 3177300300017 
+           (ERR-4,1.,3.) Detector efficiency                      3177300300018 
+           (ERR-5,2.3,3.5) Cadmium correction factor (2.3-3.5%)   3177300300019 
+           (ERR-6,1.5,2.5) Cadmium ratio (1.5,2.5%)               3177300300020 
+           (MONIT-ERR) Monitor cross section                      3177300300021 
+STATUS     (TABLE,,M.Al-Abyad+,J,RCA,105,347,2017) Table 4        3177300300022 
+HISTORY    (20260611U) VT. STATUS updated and DECAY-MON,          3177300300023 
+             DECAY-DATA added                                     3177300300024 
+ENDBIB              22          0                                 3177300300025 
+COMMON               4          3                                 3177300300026 
+EN-MIN     ERR-3      MONIT      MONIT-ERR                        3177300300027 
+EV         PER-CENT   B          B                                3177300300028 
+0.55          2.         1550.      28.                           3177300300029 
+ENDCOMMON            3          0                                 3177300300030 
+DATA                 7          2                                 3177300300031 
+DATA       ERR-T      ASSUM1     ASSUM1-ERR ASSUM2     ASSUM2-ERR 3177300300032 
+FLAG                                                              3177300300033 
+B          B          B          B          B          B          3177300300034 
+NO-DIM                                                            3177300300035 
+  439.6       36.           98.65       0.09  38.75      1.0      3177300300036 
+1.                                                                3177300300037 
+  418.5       74.           98.65       0.09  39.1       2.6      3177300300038 
+2.                                                                3177300300039 
+ENDDATA              8          0                                 3177300300040 
+ENDSUBENT           39          0                                 3177300399999 
 ENDENTRY             3          0                                 3177399999999 
