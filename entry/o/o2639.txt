@@ -1,0 +1,133 @@
+ENTRY            O2639   20251215                             O101O263900000001 
+SUBENT        O2639001   20251215                             O101O263900100001 
+BIB                 12         29                                 O263900100002 
+TITLE      Total cross sections of the 87Rb(p,g)88Sr reaction     O263900100003 
+            measured via in-beam gamma-ray spectroscopy           O263900100004 
+AUTHOR     (S.Wilden, B.Machliner, M.Mueller, A.Zilges)           O263900100005 
+INSTITUTE  (2GERKLN)                                              O263900100006 
+REFERENCE  (J,EPJ/A,61,142,2025)                                  O263900100007 
+FACILITY   (VDGT,2GERKLN)                                         O263900100008 
+SAMPLE     (37-RB-87,ENR=0.992) 87Rb target was produced by       O263900100009 
+            evaporating Rb2CO3 onto a gold backing of thickness   O263900100010 
+            90 mg/cm2.                                            O263900100011 
+DETECTOR   (HPGE) The HORUS gamma-ray spectrometer with           O263900100012 
+            14 hype-pure germanium detectors, six of which had    O263900100013 
+            bismuth germanate (BGO) for active Compton-suppressionO263900100014 
+METHOD     (GSPEC) High-resolution in-beam gamma-ray spectroscopy O263900100015 
+            was used to measure the 1836 keV transition from the  O263900100016 
+            2+ excited state to the ground state.                 O263900100017 
+ANALYSIS   Prompt gamma-rays from the compound nucleus were       O263900100018 
+            measured at five angles. Yields were corrected for    O263900100019 
+            efficiency and dead time, and a Legendre polynomial   O263900100020 
+            fit was used to extract angular distribution and the  O263900100021 
+            angle-integrated coefficient A0 for all gamma-ray     O263900100022 
+            transition                                            O263900100023 
+ERR-ANALYS (ERR-T) Total uncertainty propagated from:             O263900100024 
+           (ERR-1) Number of projectiles (~5%)                    O263900100025 
+           (ERR-2) Target thickness (~10%)                        O263900100026 
+           (ERR-3,0.5,11.) Full-energy peak efficiency (~0.5-11%) O263900100027 
+           (ERR-4,1.,10.) Statistical uncertainty from the        O263900100028 
+                   Legendre-polynomial fit (~1-10%)               O263900100029 
+STATUS     (TABLE,,S.Wilden+,J,EPJ/A,61,142,2025) Table 2         O263900100030 
+HISTORY    (20251215C) VT                                         O263900100031 
+ENDBIB              29          0                                 O263900100032 
+COMMON               2          3                                 O263900100033 
+ERR-1      ERR-2                                                  O263900100034 
+PER-CENT   PER-CENT                                               O263900100035 
+         5.        10.                                            O263900100036 
+ENDCOMMON            3          0                                 O263900100037 
+ENDSUBENT           36          0                                 O263900199999 
+SUBENT        O2639002   20251215                             O101O263900200001 
+BIB                  2          4                                 O263900200002 
+REACTION   (37-RB-87(P,G)38-SR-88,,SIG)                           O263900200003 
+FLAG       (1.) At Ep=2.0 MeV, low statistics allowed detection ofO263900200004 
+            only strongest 2+ ->0+ transition, thus 0.041 ub      O263900200005 
+            represents lower-limit error.                         O263900200006 
+ENDBIB               4          0                                 O263900200007 
+NOCOMMON             0          0                                 O263900200008 
+DATA                 6          6                                 O263900200009 
+EN-CM      EN-ERR     DATA       DATA-MAX   ERR-T      FLAG       O263900200010 
+MEV        MEV        MICRO-B    MICRO-B    MICRO-B    NO-DIM     O263900200011 
+      1.947      0.023                 0.307                    1.O263900200012 
+      2.744      0.023        4.5                   1.1           O263900200013 
+      3.440      0.022       18.7                   4.0           O263900200014 
+      3.936      0.022        85.                   14.           O263900200015 
+      4.432      0.022       154.                   27.           O263900200016 
+      4.928      0.022       156.                   54.           O263900200017 
+ENDDATA              8          0                                 O263900200018 
+ENDSUBENT           17          0                                 O263900299999 
+SUBENT        O2639003   20251215                             O101O263900300001 
+BIB                  2          4                                 O263900300002 
+REACTION   (37-RB-87(P,G)38-SR-88,PAR,SIG)                        O263900300003 
+FLAG       (1.) At Ep=2.0 MeV, low statistics allowed detection ofO263900300004 
+            only strongest 2+ ->0+ transition, thus 0.041 ub      O263900300005 
+            represents lower-limit error.                         O263900300006 
+ENDBIB               4          0                                 O263900300007 
+NOCOMMON             0          0                                 O263900300008 
+DATA                 7         20                                 O263900300009 
+E          EN-CM      EN-ERR     DATA       DATA-MAX   ERR-T      O263900300010 
+FLAG                                                              O263900300011 
+KEV        MEV        MEV        MICRO-B    MICRO-B    MICRO-B    O263900300012 
+NO-DIM                                                            O263900300013 
+      1836.      1.947      0.023                 0.307           O263900300014 
+         1.                                                       O263900300015 
+      1836.      2.744      0.023       3.45                  0.39O263900300016 
+                                                                  O263900300017 
+      1836.      3.440      0.022       15.1                   1.7O263900300018 
+                                                                  O263900300019 
+      1836.      3.936      0.022        78.                    8.O263900300020 
+                                                                  O263900300021 
+      1836.      4.432      0.022       144.                   26.O263900300022 
+                                                                  O263900300023 
+      1836.      4.928      0.022       143.                   17.O263900300024 
+                                                                  O263900300025 
+      2734.      2.744      0.023      0.041                 0.005O263900300026 
+                                                                  O263900300027 
+      2734.      3.440      0.022       0.26                  0.03O263900300028 
+                                                                  O263900300029 
+      2734.      3.936      0.022       0.61                  0.07O263900300030 
+                                                                  O263900300031 
+      2734.      4.432      0.022       1.31                  0.14O263900300032 
+                                                                  O263900300033 
+      2734.      4.928      0.022        2.6                   0.3O263900300034 
+                                                                  O263900300035 
+      3485.      2.744      0.023       0.42                  0.05O263900300036 
+                                                                  O263900300037 
+      3485.      3.440      0.022       1.64                  0.20O263900300038 
+                                                                  O263900300039 
+      3485.      3.936      0.022       3.06                  0.34O263900300040 
+                                                                  O263900300041 
+      3485.      4.432      0.022       3.82                  0.50O263900300042 
+                                                                  O263900300043 
+      3485.      4.928      0.022        7.4                   2.4O263900300044 
+                                                                  O263900300045 
+      4035.      2.744      0.023      0.164                 0.033O263900300046 
+                                                                  O263900300047 
+      4035.      3.440      0.022       0.77                  0.10O263900300048 
+                                                                  O263900300049 
+      4035.      3.936      0.022       1.38                  0.18O263900300050 
+                                                                  O263900300051 
+      4035.      4.432      0.022       2.24                  0.29O263900300052 
+                                                                  O263900300053 
+ENDDATA             44          0                                 O263900300054 
+ENDSUBENT           53          0                                 O263900399999 
+SUBENT        O2639004   20251215                             O101O263900400001 
+BIB                  1          1                                 O263900400002 
+REACTION   (37-RB-87(P,G)38-SR-88,PAR,SIG)                        O263900400003 
+ENDBIB               1          0                                 O263900400004 
+COMMON               1          3                                 O263900400005 
+E-LVL                                                             O263900400006 
+KEV                                                               O263900400007 
+         0.                                                       O263900400008 
+ENDCOMMON            3          0                                 O263900400009 
+DATA                 4          5                                 O263900400010 
+EN-CM      EN-ERR     DATA       ERR-T                            O263900400011 
+MEV        MEV        MICRO-B    MICRO-B                          O263900400012 
+      2.744      0.023       0.39       0.06                      O263900400013 
+      3.440      0.022       0.93       0.18                      O263900400014 
+      3.936      0.022        2.7        0.4                      O263900400015 
+      4.432      0.022        2.4        0.4                      O263900400016 
+      4.928      0.022        3.3        0.5                      O263900400017 
+ENDDATA              7          0                                 O263900400018 
+ENDSUBENT           17          0                                 O263900499999 
+ENDENTRY             4          0                                 O263999999999 
