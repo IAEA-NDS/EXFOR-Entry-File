@@ -1,147 +1,146 @@
-ENTRY            S0200   20161103                             S021S0200  0    1 
-SUBENT        S0200001   20161103                             S021S0200  1    1 
-BIB                 10         30                                 S0200  1    2 
-TITLE      The production of residual nuclides in Pb irradiated   S0200  1    3 
-           by 400 MeV/u carbon ions                               S0200  1    4 
-AUTHOR     (H.L.Ge, F.Ma, X.Y.Zhang, Y.Q.Ju, H.B.Zhang, L.Chen,   S0200  1    5 
-           P.Luo, B.Zhou, Y.B.Zhang, J.Y.Li, J.K.Xu, T.J.Liang,   S0200  1    6 
-           S.L.Wang, Y.W.Yang, L.Yang)                            S0200  1    7 
-INSTITUTE  (3CPRIMP,3CPRIHP)                                      S0200  1    8 
-           (3CPRCPR) Institute of Physics, Chinese Academy of     S0200  1    9 
-           Sciences                                               S0200  1   10 
-REFERENCE  (J,NIM/B,337,34,2014)                                  S0200  1   11 
-           #doi:10.1016/j.nimb.2014.07.024                        S0200  1   12 
-FACILITY   (CYCLO,3CPRIMP)Irradiation experiment was performed    S0200  1   13 
-           at the HIRFL-CSR in Lanzhou, China.                    S0200  1   14 
-SAMPLE     A Pb foil with 100 mm diameter and 0.15 mm thickness.  S0200  1   15 
-DETECTOR   (HPGE)                                                 S0200  1   16 
-           (IOCH) An ionization chamber was placed in front of    S0200  1   17 
-           the Pb foil to monitor the beam current.               S0200  1   18 
-METHOD     (ACTIV) The irradiation was lasted about 20 h to make  S0200  1   19 
-           the beam fluence enough. The average beam intensity    S0200  1   20 
-           was 1.72*10**7 particles/s.                            S0200  1   21 
-           (GSPEC) After irradiation, the gamma spectra of Pb     S0200  1   22 
-           foil were measured by a off-line gamma-spectrometry    S0200  1   23 
-           method. Three measurements were performed at 8 h, 28 h S0200  1   24 
-           and 10 days after the end of irradiation.              S0200  1   25 
-ERR-ANALYS (DATA-ERR) Errors concern the statistical error, the   S0200  1   26 
-           coincidence summing effect of gamma transition and     S0200  1   27 
-           inaccuracy of efficiency.                              S0200  1   28 
-           (ERR-SYS) Systematic errors, such as the inaccuracy    S0200  1   29 
-           of the beam intensity and direction, contribute about  S0200  1   30 
-           10%.                                                   S0200  1   31 
-HISTORY    (20161103C)                                            S0200  1   32 
-ENDBIB              30          0                                 S0200  1   33 
-COMMON               2          3                                 S0200  1   34 
-ERR-SYS    EN                                                     S0200  1   35 
-PER-CENT   MEV/A                                                  S0200  1   36 
-        10.       400.                                            S0200  1   37 
-ENDCOMMON            3          0                                 S0200  1   38 
-ENDSUBENT           37          0                                 S0200  199999 
-SUBENT        S0200002   20161103                             S021S0200  2    1 
-BIB                  3          9                                 S0200  2    2 
-REACTION   (82-PB-0(6-C-0,X)ELEM/MASS,IND,SIG)                    S0200  2    3 
-DECAY-DATA (39-Y-88,106.65D,DG,898.04,0.937)                      S0200  2    4 
-           (45-RH-100-G,20.8HR,DG,539.59,0.784)                   S0200  2    5 
-           (83-BI-204,11.22HR,DG,899.15,0.98)                     S0200  2    6 
-           (83-BI-206,6.243D,DG,803.1,0.99) )                     S0200  2    7 
-STATUS     (TABLE) The measured reactions data are taken from     S0200  2    8 
-           Table II at page 36 in J,NIM/B,337,34,2014. And the    S0200  2    9 
-           decay data from the Table I at page 36 in J,NIM/B,337, S0200  2   10 
-           34,2014.                                               S0200  2   11 
-ENDBIB               9          0                                 S0200  2   12 
-NOCOMMON             0          0                                 S0200  2   13 
-DATA                 4          4                                 S0200  2   14 
-ELEMENT    MASS       DATA       DATA-ERR                         S0200  2   15 
-NO-DIM     NO-DIM     MB         MB                               S0200  2   16 
-        39.        88.       3.88       0.22                      S0200  2   17 
-        45.       100.       1.36       0.08                      S0200  2   18 
-        83.       204.       4.95       0.26                      S0200  2   19 
-        83.       206.       5.00       0.30                      S0200  2   20 
-ENDDATA              6          0                                 S0200  2   21 
-ENDSUBENT           20          0                                 S0200  299999 
-SUBENT        S0200003   20161103                             S021S0200  3    1 
-BIB                  3         11                                 S0200  3    2 
-REACTION   (82-PB-0(6-C-0,X)ELEM/MASS,,SIG)                       S0200  3    3 
-DECAY-DATA (25-MN-54,312.3D,DG,834.85,0.99976)                    S0200  3    4 
-           (37-RB-84-G,32.77D,DG,881.61,0.69)                     S0200  3    5 
-           (43-TC-96-G,4.28D,DG,778.22,1.00)                      S0200  3    6 
-           (79-AU-196-G,6.183D,DG,355.68,0.87)                    S0200  3    7 
-           (79-AU-198-G,2.695D,DG,411.8,0.96)                     S0200  3    8 
-           (81-TL-202,12.23D,DG,439.59,0.91)                      S0200  3    9 
-STATUS     (TABLE) The measured reactions data are taken from     S0200  3   10 
-           Table II at page 36 in J,NIM/B,337,34,2014. And the    S0200  3   11 
-           decay data from the Table I at page 36 in J,NIM/B,337, S0200  3   12 
-           34,2014.                                               S0200  3   13 
-ENDBIB              11          0                                 S0200  3   14 
-NOCOMMON             0          0                                 S0200  3   15 
-DATA                 4          6                                 S0200  3   16 
-ELEMENT    MASS       DATA       DATA-ERR                         S0200  3   17 
-NO-DIM     NO-DIM     MB         MB                               S0200  3   18 
-        25.        54.       4.14       0.26                      S0200  3   19 
-        37.        84.      14.86       0.76                      S0200  3   20 
-        43.        96.       2.61       0.16                      S0200  3   21 
-        79.       196.       1.45       0.09                      S0200  3   22 
-        79.       198.       1.76       0.13                      S0200  3   23 
-        81.       202.      15.03       0.77                      S0200  3   24 
-ENDDATA              8          0                                 S0200  3   25 
-ENDSUBENT           24          0                                 S0200  399999 
-SUBENT        S0200004   20161103                             S021S0200  4    1 
-BIB                  3         27                                 S0200  4    2 
-REACTION   (82-PB-0(6-C-0,X)ELEM/MASS,CUM,SIG)                    S0200  4    3 
-DECAY-DATA (12-MG-28,20.91HR,DG,1342.27,0.526)                    S0200  4    4 
-           (18-AR-41,109.34MIN,DG,1293.59,0.991)                  S0200  4    5 
-           (19-K-43, 22.3HR,DG,617.49,0.792)                      S0200  4    6 
-           (26-FE-59,44.5D,DG,1099.25,0.565)                      S0200  4    7 
-           (35-BR-77-G,57.036HR,DG,239.,0.23)                     S0200  4    8 
-           (39-Y-86-G,14.74HR,DG,777.35,0.224)                    S0200  4    9 
-           (52-TE-119-G,16.03HR,DG,644.01,0.84)                   S0200  4   10 
-           (52-TE-121-G,16.78D,DG,573.14,0.803)                   S0200  4   11 
-           (54-XE-127-G,36.4D,DG,202.86,0.68)                     S0200  4   12 
-           (56-BA-131-G,11.5D,DG,496.32,0.47)                     S0200  4   13 
-           (57-LA-132-G,4.8HR,DG,464.55,0.76)                     S0200  4   14 
-           (66-DY-155,9.9HR,DG,226.92,0.684)                      S0200  4   15 
-           (70-YB-169-G,32.026D,DG,197.96,0.358)                  S0200  4   16 
-           (71-LU-171-G,8.24D,DG,739.79,0.478)                    S0200  4   17 
-           (75-RE-182-G,64.HR,DG,229.32,0.26)                     S0200  4   18 
-           (76-OS-185,93.6D,DG,646.12,0.780)                      S0200  4   19 
-           (80-HG-193-M,11.8HR,DG,257.97,0.61)                    S0200  4   20 
-           (81-TL-200,26.1HR,DG,367.94,0.87)                      S0200  4   21 
-           (81-TL-201,72.9HR,DG,167.45,0.10)                      S0200  4   22 
-           (82-PB-201-G,9.33HR,DG,331.19,0.79)                    S0200  4   23 
-           (82-PB-203-G,51.873HR,DG,279.2,0.81)                   S0200  4   24 
-           (83-BI-205,15.31D,DG,703.44,0.31)                      S0200  4   25 
-STATUS     (TABLE) The measured reactions data are taken from     S0200  4   26 
-           Table II at page 36 in J,NIM/B,337,34,2014. And the    S0200  4   27 
-           decay data from the Table I at page 36 in J,NIM/B,337, S0200  4   28 
-           34,2014.                                               S0200  4   29 
-ENDBIB              27          0                                 S0200  4   30 
-NOCOMMON             0          0                                 S0200  4   31 
-DATA                 5         22                                 S0200  4   32 
-ELEMENT    MASS       ISOMER     DATA       DATA-ERR              S0200  4   33 
-NO-DIM     NO-DIM     NO-DIM     MB         MB                    S0200  4   34 
-        12.        28.                  4.47       0.25           S0200  4   35 
-        18.        41.                  5.79       0.32           S0200  4   36 
-        19.        43.                  2.09       0.12           S0200  4   37 
-        26.        59.                  5.71       0.31           S0200  4   38 
-        35.        77.                  4.27       0.25           S0200  4   39 
-        39.        86.                  0.65       0.06           S0200  4   40 
-        52.       119.         0.       0.96       0.06           S0200  4   41 
-        52.       121.                 22.40       1.14           S0200  4   42 
-        54.       127.                  4.46       0.24           S0200  4   43 
-        56.       131.                  7.59       0.42           S0200  4   44 
-        57.       132.                  1.53       0.09           S0200  4   45 
-        66.       155.                  1.35       0.08           S0200  4   46 
-        70.       169.                 12.40       0.68           S0200  4   47 
-        71.       171.                  9.34       0.53           S0200  4   48 
-        75.       182.                  3.30       0.18           S0200  4   49 
-        76.       185.                 14.05       0.75           S0200  4   50 
-        80.       193.                  3.05       0.17           S0200  4   51 
-        81.       200.                 24.06       1.22           S0200  4   52 
-        81.       201.                 30.45       1.54           S0200  4   53 
-        82.       201.                 18.32       0.95           S0200  4   54 
-        82.       203.                 44.27       2.25           S0200  4   55 
-        83.       205.                  9.16       0.47           S0200  4   56 
-ENDDATA             24          0                                 S0200  4   57 
-ENDSUBENT           56          0                                 S0200  499999 
+ENTRY            S0200   20261117                             S036S020000000001 
+SUBENT        S0200001   20261117                             S036S020000100001 
+BIB                 12         37                                 S020000100002 
+TITLE      The production of residual nuclides in Pb irradiated   S020000100003 
+            by 400 MeV/u carbon ions                              S020000100004 
+AUTHOR     (H.L.Ge, F.Ma, X.Y.Zhang, Y.Q.Ju, H.B.Zhang, L.Chen,   S020000100005 
+            P.Luo, B.Zhou, Y.B.Zhang, J.Y.Li, J.K.Xu, T.J.Liang,  S020000100006 
+            S.L.Wang, Y.W.Yang, L.Yang)                           S020000100007 
+INSTITUTE  (3CPRIMP,3CPRIHP)                                      S020000100008 
+           (3CPRCPR) Institute of Physics, Chinese Academy of     S020000100009 
+            Sciences                                              S020000100010 
+REFERENCE  (J,NIM/B,337,34,2014)                                  S020000100011 
+           #doi:10.1016/j.nimb.2014.07.024                        S020000100012 
+FACILITY   (CYCLO,3CPRIMP)Irradiation experiment was performed    S020000100013 
+            at the HIRFL-CSR in Lanzhou, China.                   S020000100014 
+SAMPLE     A Pb foil with 100 mm diameter and 0.15 mm thickness.  S020000100015 
+DETECTOR   (HPGE)                                                 S020000100016 
+           (IOCH) An ionization chamber was placed in front of    S020000100017 
+            the Pb foil to monitor the beam current.              S020000100018 
+METHOD     (ACTIV) The irradiation was lasted about 20 h to make  S020000100019 
+            the beam fluence enough. The average beam intensity   S020000100020 
+            was 1.72*10**7 particles/s.                           S020000100021 
+           (GSPEC) After irradiation, the gamma spectra of Pb     S020000100022 
+            foil were measured by a off-line gamma-spectrometry   S020000100023 
+            method. Three measurements were performed at 8 h,     S020000100024 
+            28 h and 10 days after the end of irradiation.        S020000100025 
+ERR-ANALYS (DATA-ERR) Errors concern the statistical error, the   S020000100026 
+            coincidence summing effect of gamma transition and    S020000100027 
+            inaccuracy of efficiency.                             S020000100028 
+           (ERR-SYS) Systematic errors, such as the inaccuracy    S020000100029 
+            of the beam intensity and direction, contribute about S020000100030 
+            10%.                                                  S020000100031 
+COMMENT    6-C-0 must be 6-C-12, otherwise the accelerator        S020000100032 
+            cannot accelerate the beam particle.                  S020000100033 
+            (F.Ma, 2026-02-05)                                    S020000100034 
+STATUS     (TABLE,,H.L.Ge+,J,NIM/B,337,34,2014) Table II          S020000100035 
+HISTORY    (20161103C)                                            S020000100036 
+           (20261117A) Jimin Wang: REACTION corrected in 002-004. S020000100037 
+            STATUS was moved to 001 and the information was       S020000100038 
+            corrected. COMMENT was added.                         S020000100039 
+ENDBIB              37          0                                 S020000100040 
+COMMON               2          3                                 S020000100041 
+ERR-SYS    EN                                                     S020000100042 
+PER-CENT   MEV/A                                                  S020000100043 
+        10.       400.                                            S020000100044 
+ENDCOMMON            3          0                                 S020000100045 
+ENDSUBENT           44          0                                 S020000199999 
+SUBENT        S0200002   20261117                             S036S020000200001 
+BIB                  3          6                                 S020000200002 
+REACTION   (82-PB-0(6-C-12,X)ELEM/MASS,,SIG)                      S020000200003 
+DECAY-DATA (39-Y-88,106.65D,DG,898.04,0.937)                      S020000200004 
+           (45-RH-100-G,20.8HR,DG,539.59,0.784)                   S020000200005 
+           (83-BI-204,11.22HR,DG,899.15,0.98)                     S020000200006 
+           (83-BI-206,6.243D,DG,803.1,0.99) )                     S020000200007 
+HISTORY    (20261117A) Jimin Wang. REACTION: 6-C-0 --> 6-C-12     S020000200008 
+ENDBIB               6          0                                 S020000200009 
+NOCOMMON             0          0                                 S020000200010 
+DATA                 4          4                                 S020000200011 
+ELEMENT    MASS       DATA       DATA-ERR                         S020000200012 
+NO-DIM     NO-DIM     MB         MB                               S020000200013 
+        39.        88.       3.88       0.22                      S020000200014 
+        45.       100.       1.36       0.08                      S020000200015 
+        83.       204.       4.95       0.26                      S020000200016 
+        83.       206.       5.00       0.30                      S020000200017 
+ENDDATA              6          0                                 S020000200018 
+ENDSUBENT           17          0                                 S020000299999 
+SUBENT        S0200003   20261117                             S036S020000300001 
+BIB                  3          9                                 S020000300002 
+REACTION   (82-PB-0(6-C-12,X)ELEM/MASS,,SIG)                      S020000300003 
+DECAY-DATA (25-MN-54,312.3D,DG,834.85,0.99976)                    S020000300004 
+           (37-RB-84-G,32.77D,DG,881.61,0.69)                     S020000300005 
+           (43-TC-96-G,4.28D,DG,778.22,1.00)                      S020000300006 
+           (79-AU-196-G,6.183D,DG,355.68,0.87)                    S020000300007 
+           (79-AU-198-G,2.695D,DG,411.8,0.96)                     S020000300008 
+           (81-TL-202,12.23D,DG,439.59,0.91)                      S020000300009 
+HISTORY    (20261117A) Jimin Wang. REACTION: 6-C-0 --> 6-C-12,    S020000300010 
+                       IND was removed.                           S020000300011 
+ENDBIB               9          0                                 S020000300012 
+NOCOMMON             0          0                                 S020000300013 
+DATA                 4          6                                 S020000300014 
+ELEMENT    MASS       DATA       DATA-ERR                         S020000300015 
+NO-DIM     NO-DIM     MB         MB                               S020000300016 
+        25.        54.       4.14       0.26                      S020000300017 
+        37.        84.      14.86       0.76                      S020000300018 
+        43.        96.       2.61       0.16                      S020000300019 
+        79.       196.       1.45       0.09                      S020000300020 
+        79.       198.       1.76       0.13                      S020000300021 
+        81.       202.      15.03       0.77                      S020000300022 
+ENDDATA              8          0                                 S020000300023 
+ENDSUBENT           22          0                                 S020000399999 
+SUBENT        S0200004   20261117                             S036S020000400001 
+BIB                  3         24                                 S020000400002 
+REACTION   (82-PB-0(6-C-12,X)ELEM/MASS,CUM,SIG)                   S020000400003 
+DECAY-DATA (12-MG-28,20.91HR,DG,1342.27,0.526)                    S020000400004 
+           (18-AR-41,109.34MIN,DG,1293.59,0.991)                  S020000400005 
+           (19-K-43, 22.3HR,DG,617.49,0.792)                      S020000400006 
+           (26-FE-59,44.5D,DG,1099.25,0.565)                      S020000400007 
+           (35-BR-77-G,57.036HR,DG,239.,0.23)                     S020000400008 
+           (39-Y-86-G,14.74HR,DG,777.35,0.224)                    S020000400009 
+           (52-TE-119-G,16.03HR,DG,644.01,0.84)                   S020000400010 
+           (52-TE-121-G,16.78D,DG,573.14,0.803)                   S020000400011 
+           (54-XE-127-G,36.4D,DG,202.86,0.68)                     S020000400012 
+           (56-BA-131-G,11.5D,DG,496.32,0.47)                     S020000400013 
+           (57-LA-132-G,4.8HR,DG,464.55,0.76)                     S020000400014 
+           (66-DY-155,9.9HR,DG,226.92,0.684)                      S020000400015 
+           (70-YB-169-G,32.026D,DG,197.96,0.358)                  S020000400016 
+           (71-LU-171-G,8.24D,DG,739.79,0.478)                    S020000400017 
+           (75-RE-182-G,64.HR,DG,229.32,0.26)                     S020000400018 
+           (76-OS-185,93.6D,DG,646.12,0.780)                      S020000400019 
+           (80-HG-193-M,11.8HR,DG,257.97,0.61)                    S020000400020 
+           (81-TL-200,26.1HR,DG,367.94,0.87)                      S020000400021 
+           (81-TL-201,72.9HR,DG,167.45,0.10)                      S020000400022 
+           (82-PB-201-G,9.33HR,DG,331.19,0.79)                    S020000400023 
+           (82-PB-203-G,51.873HR,DG,279.2,0.81)                   S020000400024 
+           (83-BI-205,15.31D,DG,703.44,0.31)                      S020000400025 
+HISTORY    (20261117A) Jimin Wang. REACTION: 6-C-0 --> 6-C-12     S020000400026 
+ENDBIB              24          0                                 S020000400027 
+NOCOMMON             0          0                                 S020000400028 
+DATA                 5         22                                 S020000400029 
+ELEMENT    MASS       ISOMER     DATA       DATA-ERR              S020000400030 
+NO-DIM     NO-DIM     NO-DIM     MB         MB                    S020000400031 
+        12.        28.                  4.47       0.25           S020000400032 
+        18.        41.                  5.79       0.32           S020000400033 
+        19.        43.                  2.09       0.12           S020000400034 
+        26.        59.                  5.71       0.31           S020000400035 
+        35.        77.                  4.27       0.25           S020000400036 
+        39.        86.                  0.65       0.06           S020000400037 
+        52.       119.         0.       0.96       0.06           S020000400038 
+        52.       121.                 22.40       1.14           S020000400039 
+        54.       127.                  4.46       0.24           S020000400040 
+        56.       131.                  7.59       0.42           S020000400041 
+        57.       132.                  1.53       0.09           S020000400042 
+        66.       155.                  1.35       0.08           S020000400043 
+        70.       169.                 12.40       0.68           S020000400044 
+        71.       171.                  9.34       0.53           S020000400045 
+        75.       182.                  3.30       0.18           S020000400046 
+        76.       185.                 14.05       0.75           S020000400047 
+        80.       193.                  3.05       0.17           S020000400048 
+        81.       200.                 24.06       1.22           S020000400049 
+        81.       201.                 30.45       1.54           S020000400050 
+        82.       201.                 18.32       0.95           S020000400051 
+        82.       203.                 44.27       2.25           S020000400052 
+        83.       205.                  9.16       0.47           S020000400053 
+ENDDATA             24          0                                 S020000400054 
+ENDSUBENT           53          0                                 S020000499999 
 ENDENTRY             4          0                                 S020099999999 

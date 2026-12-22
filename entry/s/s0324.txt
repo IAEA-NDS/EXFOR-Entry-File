@@ -1,0 +1,87 @@
+ENTRY            S0324   20261103                             S036S032400000001 
+SUBENT        S0324001   20261103                             S036S032400100001 
+BIB                  9         31                                 S032400100002 
+TITLE      Low-energy S-factor measurement for the 10B(p,a)7Be    S032400100003 
+            reaction via an activation method                     S032400100004 
+AUTHOR     (N.Tian, J.Hu, S.W.Xu, K.H.Fang, Y.Y.Li, J.B.Liu,      S032400100005 
+            J.F.Lv, N.Lu, Y.F.Han, X.Y.Han, J.J.Zhou, J.Li)       S032400100006 
+INSTITUTE  (3CPRIMP,3CPRUCA,3CPRLNZ)                              S032400100007 
+REFERENCE  (J,PR/C,110,045806,2024)                               S032400100008 
+           #doi:10.1103/PhysRevC.110.045806                       S032400100009 
+FACILITY   (ACCEL,3CPRIMP) 320-kV platform with highly charged    S032400100010 
+            ions at the Institute of Modern Physics (IMP) in      S032400100011 
+            Lanzhou                                               S032400100012 
+SAMPLE     (5-B-10,ENR=0.90) Several 30 ug/cm2 thick 10B targets  S032400100013 
+            with 20 mm in diameter made of boron powder enriched  S032400100014 
+            up to 90% in 10B evaporated evaporated on 1.0 mm      S032400100015 
+            thick copper backings.                                S032400100016 
+DETECTOR   (NAICR) To check the status of the target              S032400100017 
+            deterioration, a NaI detector was placed downstream   S032400100018 
+            of the target for detecting the gamma ray produced    S032400100019 
+            mainly from the 11B(p,g)12C.                          S032400100020 
+           (HPGE) The activation of each sample was measured      S032400100021 
+            off-line by using a lead shielded HPGe detector with  S032400100022 
+            25% relative efficiency (ORTEC Corp., GEM25-76).      S032400100023 
+METHOD     (ACTIV)                                                S032400100024 
+            Ep/keV Eeff/keV Irradiation/h Interval/h Measurement/hS032400100025 
+            273.   239.     8.            450.       10.          S032400100026 
+            120.   101.     25.           353.       22.          S032400100027 
+            163.   138.     17.           282.       9.           S032400100028 
+            180.   152.     16.           188.       10.          S032400100029 
+            220.   191.     14.           317.       15.          S032400100030 
+            274.   241.     8.            38.        10.          S032400100031 
+HISTORY    (20250122R) Data received from Hu Jun                  S032400100032 
+           (20261103C) Yangyang LIU and Jimin WANG                S032400100033 
+ENDBIB              31          0                                 S032400100034 
+NOCOMMON             0          0                                 S032400100035 
+ENDSUBENT           34          0                                 S032400199999 
+SUBENT        S0324002   20261103                             S036S032400200001 
+BIB                  4          7                                 S032400200002 
+REACTION   (5-B-10(P,A)4-BE-7,,SIG)                               S032400200003 
+DECAY-DATA (4-BE-7,53.22D,DG,478.,0.1061)                         S032400200004 
+ERR-ANALYS (ERR-T) Total uncertainty                              S032400200005 
+           (ERR-S) Statistical uncertainty                        S032400200006 
+           (ERR-SYS) Systematic uncertainty                       S032400200007 
+STATUS     (TABLE,,N.Tian+,J,PR/C,110,045806,2024)                S032400200008 
+            Data presented by author                              S032400200009 
+ENDBIB               7          0                                 S032400200010 
+NOCOMMON             0          0                                 S032400200011 
+DATA                 5          6                                 S032400200012 
+EN         DATA       ERR-T      ERR-S      ERR-SYS               S032400200013 
+KEV        B          B          B          B                     S032400200014 
+       120.   1.61E-04   2.62E-05   2.40E-06   2.73E-05           S032400200015 
+       163.   6.09E-04   9.50E-05   6.45E-06   1.03E-04           S032400200016 
+       180.   5.58E-04   8.72E-05   6.57E-06   9.47E-05           S032400200017 
+       220.   1.19E-03   1.85E-04   1.06E-05   2.02E-04           S032400200018 
+       273.   2.02E-03   2.11E-04   1.78E-05   3.42E-04           S032400200019 
+       274.   2.14E-03   3.32E-04   1.65E-05   3.63E-04           S032400200020 
+ENDDATA              8          0                                 S032400200021 
+ENDSUBENT           20          0                                 S032400299999 
+SUBENT        S0324003   20261026                             S036S032400300001 
+BIB                  3         12                                 S032400300002 
+REACTION   (5-B-10(P,A)4-BE-7,,SIG,,SFC)                          S032400300003 
+ERR-ANALYS (ERR-S) Statistical uncertainty                        S032400300004 
+           (ERR-SYS) Systematic uncertainty                       S032400300005 
+            - Beam intensity measured by the Faraday cup, ~1%.    S032400300006 
+            - Absolute efficiency of HPGe detector, ~6.6%.        S032400300007 
+              Including deviation (~4.0%) between the simulated   S032400300008 
+              and empirical efficiency, and an additional         S032400300009 
+              uncertainty (~5.3%) caused by the close counting    S032400300010 
+              geometry in practice.                               S032400300011 
+            - Target thickness, ~5.4%, mainly from the difference S032400300012 
+              of weighing and the quartz crystal monitor.         S032400300013 
+STATUS     (TABLE,,N.Tian+,J,PR/C,110,045806,2024) Table II       S032400300014 
+ENDBIB              12          0                                 S032400300015 
+NOCOMMON             0          0                                 S032400300016 
+DATA                 4          6                                 S032400300017 
+EN-CM      DATA       ERR-S      ERR-SYS                          S032400300018 
+KEV        B*MEV      B*MEV      B*MEV                            S032400300019 
+       102.      45.34       0.67       7.73                      S032400300020 
+       138.      28.30       0.30       4.81                      S032400300021 
+       153.      15.54       0.18       2.65                      S032400300022 
+       192.      11.30       0.10       1.92                      S032400300023 
+       239.       7.66       0.07       1.30                      S032400300024 
+       241.       7.89       0.07       1.34                      S032400300025 
+ENDDATA              8          0                                 S032400300026 
+ENDSUBENT           25          0                                 S032400399999 
+ENDENTRY             3          0                                 S032499999999 
