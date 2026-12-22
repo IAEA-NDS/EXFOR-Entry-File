@@ -1,323 +1,337 @@
-ENTRY            B0084   20160824                             B025B0084  0    1 
-SUBENT        B0084001   20160824                             B025B0084  1    1 
-BIB                  7         13                                 B0084  1    2 
-TITLE      Excitation functions and yields of (d,a) reaction on   B0084  1    3 
-            natural molybdenum up to the deuteron energy of 13 MeVB0084  1    4 
-AUTHOR     (Z.Randa, K.Svoboda)                                   B0084  1    5 
-INSTITUTE  (3CZRCZR) Inst. of Mineral Raw Materials, Kutna Hora   B0084  1    6 
-           (3CZRUJV)                                              B0084  1    7 
-REFERENCE  (J,ARI,28,555,1977)                                    B0084  1    8 
-REL-REF    (M,,Z.Randa+,J,IP,11,386,1975) Experimental details    B0084  1    9 
-FACILITY   (CYCLO,3CZRUJV) U-120 cyclotron                        B0084  1   10 
-HISTORY    (19781031C) Lapf                                       B0084  1   11 
-           (19940707A) Some corrections included by CAJaD         B0084  1   12 
-           (19970923A) Reaction lines are corrected.              B0084  1   13 
-           (20011010U) Last checking has been done.               B0084  1   14 
-           (20160824A) On. 006-008 moved to D0822. 009-012 added. B0084  1   15 
-ENDBIB              13          0                                 B0084  1   16 
-NOCOMMON             0          0                                 B0084  1   17 
-ENDSUBENT           16          0                                 B0084  199999 
-SUBENT        B0084002   20160824                             B025B0084  2    1 
-BIB                 11         27                                 B0084  2    2 
-REACTION  1(42-MO-92(D,A)41-NB-90,,SIG) Stack 1                   B0084  2    3 
-          2(42-MO-92(D,A)41-NB-90,,SIG) Stack 2                   B0084  2    4 
-SAMPLE    1Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B0084  2    5 
-            foils (3.02 mg/cm2 thick).                            B0084  2    6 
-          2Mo foils (20.37 mg/cm2 thick)                          B0084  2    7 
-DECAY-DATA (41-NB-90-G,0.6083D,DG,139.7,0.75,                     B0084  2    8 
-                               DG,1128.,0.97,                     B0084  2    9 
-                               DG,2187.,0.14,                     B0084  2   10 
-                               DG,2319.,0.82)                     B0084  2   11 
-MONITOR   1(13-AL-27(D,X)11-NA-24,,SIG)                           B0084  2   12 
-MONIT-REF 1(B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B0084  2   13 
-DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B0084  2   14 
-METHOD     (STTA) Energy loss was calculated by range and         B0084  2   15 
-            mass stopping power table by Williamson (1962).       B0084  2   16 
-           (BCINT) Faraday cup used in parallel with calorimetric B0084  2   17 
-            determination and by means of monitor reaction        B0084  2   18 
-          1(ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B0084  2   19 
-           (REC,MOSEP)                                            B0084  2   20 
-          2(ACTIV)  5.0 min irradiation, E0=12.0 MeV, 5.3 uA      B0084  2   21 
-REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B0084  2   22 
-            Range and mass stopping power table given             B0084  2   23 
-ERR-ANALYS Relative accuracy of cross section determination       B0084  2   24 
-            better than 10% except at highest and low energies    B0084  2   25 
-            where errors can amount to as much as 40%.            B0084  2   26 
-STATUS     (TABLE) Table 2 of Appl.Radiat.Isotopes 28(1977)555    B0084  2   27 
-HISTORY    (20160824A) On. Thick target yields moved to 009;      B0084  2   28 
-            REACTION(SF4-SF5): -G,M+ deleted.                     B0084  2   29 
-ENDBIB              27          0                                 B0084  2   30 
-NOCOMMON             0          0                                 B0084  2   31 
-DATA                 3         17                                 B0084  2   32 
-EN         DATA      1DATA      2                                 B0084  2   33 
-MEV        MB         MB                                          B0084  2   34 
- 12.7       22.6                                                  B0084  2   35 
- 11.9       16.0                                                  B0084  2   36 
- 11.3                  6.9                                        B0084  2   37 
- 11.2       13.4                                                  B0084  2   38 
- 10.6                  9.8                                        B0084  2   39 
- 10.2       10.9                                                  B0084  2   40 
-  9.85                 5.3                                        B0084  2   41 
-  9.3        7.2                                                  B0084  2   42 
-  9.0                  6.5                                        B0084  2   43 
-  8.4        4.7                                                  B0084  2   44 
-  8.2                  3.8                                        B0084  2   45 
-  7.4        3.1                                                  B0084  2   46 
-  7.3                  2.26                                       B0084  2   47 
-  6.4        0.91                                                 B0084  2   48 
-  6.3                  0.69                                       B0084  2   49 
-  4.9        0.10                                                 B0084  2   50 
-  3.4        0.017                                                B0084  2   51 
-ENDDATA             19          0                                 B0084  2   52 
-ENDSUBENT           51          0                                 B0084  299999 
-SUBENT        B0084003   20160824                             B025B0084  3    1 
-BIB                 13         32                                 B0084  3    2 
-REACTION  1(42-MO-94(D,A)41-NB-92-M,,SIG) Stack 1                 B0084  3    3 
-          2(42-MO-94(D,A)41-NB-92-M,,SIG) Stack 2                 B0084  3    4 
-SAMPLE    1Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B0084  3    5 
-            foils (3.02 mg/cm2 thick).                            B0084  3    6 
-          2Mo foils (20.37 mg/cm2 thick)                          B0084  3    7 
-DECAY-DATA (41-NB-92-M,10.16D,DG,934.5,0.975)                     B0084  3    8 
-MONITOR   1(13-AL-27(D,X)11-NA-24,,SIG)                           B0084  3    9 
-MONIT-REF 1(B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B0084  3   10 
-DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B0084  3   11 
-METHOD     (STTA) Energy loss was calculated by range and         B0084  3   12 
-            mass stopping power table by Williamson (1962).       B0084  3   13 
-           (BCINT) Faraday cup used in parallel with calorimetric B0084  3   14 
-            determination and by means of monitor reaction        B0084  3   15 
-          1(ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B0084  3   16 
-           (REC,MOSEP)                                            B0084  3   17 
-          2(ACTIV)  5.0 min irradiation, E0=12.0 MeV, 5.3 uA      B0084  3   18 
-REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B0084  3   19 
-            Range and mass stopping power table given             B0084  3   20 
-CORRECTION Contribution of (n,p) reaction was determined by       B0084  3   21 
-            activity of Mo foils placed beyond the deuteron       B0084  3   22 
-            range.                                                B0084  3   23 
-CRITIQUE   By KaChaPaG:                                           B0084  3   24 
-            Above ~7 MeV the 95Mo(d,a+n)92Nb even with larger     B0084  3   25 
-            abundance contributes increasingly. The values given  B0084  3   26 
-            in the DATA section have to be recorrected for the    B0084  3   27 
-            natural target.                                       B0084  3   28 
-ERR-ANALYS Relative accuracy of cross section determination       B0084  3   29 
-            better than 10% except at highest and low energies    B0084  3   30 
-            where errors can amount to as much as 40%.            B0084  3   31 
-STATUS     (TABLE) Table 2 of Appl.Radiat.Isotopes 28(1977)555    B0084  3   32 
-HISTORY    (20160824A) On. Thick target yields moved to 009.      B0084  3   33 
-            REACTION: SF1 changed from 42-MO-0, SF8=FCT deleted.  B0084  3   34 
-ENDBIB              32          0                                 B0084  3   35 
-NOCOMMON             0          0                                 B0084  3   36 
-DATA                 3         16                                 B0084  3   37 
-EN         DATA      1DATA      2                                 B0084  3   38 
-MEV        MB         MB                                          B0084  3   39 
- 12.7       20.0                                                  B0084  3   40 
- 11.9       13.2                                                  B0084  3   41 
- 11.3                  12.2                                       B0084  3   42 
- 11.2       10.0                                                  B0084  3   43 
- 10.6                  10.5                                       B0084  3   44 
- 10.2        7.6                                                  B0084  3   45 
-  9.85                  8.0                                       B0084  3   46 
-  9.3        5.4                                                  B0084  3   47 
-  9.0                   5.4                                       B0084  3   48 
-  8.4        4.0                                                  B0084  3   49 
-  8.2                   4.4                                       B0084  3   50 
-  7.4        2.4                                                  B0084  3   51 
-  7.3                   1.98                                      B0084  3   52 
-  6.4        1.10                                                 B0084  3   53 
-  6.3                   1.42                                      B0084  3   54 
-  4.9        0.066                                                B0084  3   55 
-ENDDATA             18          0                                 B0084  3   56 
-ENDSUBENT           55          0                                 B0084  399999 
-SUBENT        B0084004   20160824                             B025B0084  4    1 
-BIB                 13         34                                 B0084  4    2 
-REACTION  G(42-MO-97(D,A)41-NB-95-G,M-,SIG)                       B0084  4    3 
-          M(42-MO-97(D,A)41-NB-95-M,,SIG)                         B0084  4    4 
-SAMPLE     Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B0084  4    5 
-            foils (3.02 mg/cm2 thick).                            B0084  4    6 
-DECAY-DATAG(41-NB-95-G,35.0D,DG,765.8,1.00)                       B0084  4    7 
-          M(41-NB-95-M,3.75D,DG,235.7,0.247)                      B0084  4    8 
-MONITOR    (13-AL-27(D,X)11-NA-24,,SIG)                           B0084  4    9 
-MONIT-REF  (B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B0084  4   10 
-DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B0084  4   11 
-METHOD     (STTA) Energy loss was calculated by range and         B0084  4   12 
-            mass stopping power table by Williamson (1962).       B0084  4   13 
-           (BCINT) Faraday cup used in parallel with calorimetric B0084  4   14 
-            determination and by means of monitor reaction        B0084  4   15 
-           (ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B0084  4   16 
-           (REC,MOSEP)                                            B0084  4   17 
-REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B0084  4   18 
-            Range and mass stopping power table given             B0084  4   19 
-CORRECTION Contribution of (n,p) reaction was determined by       B0084  4   20 
-            activity of Mo foils placed beyond the deuteron       B0084  4   21 
-            range.                                                B0084  4   22 
-           Contribution of 95mNb production subtracted from the   B0084  4   23 
-            95gNb production cross section (amounts to ~20% of    B0084  4   24 
-            the primarily produced 95gNb).                        B0084  4   25 
-CRITIQUE   By KaChaPaG:                                           B0084  4   26 
-            Above ~7 MeV the 98Mo(d,a+n)95Nb even with larger     B0084  4   27 
-            abundance contributes increasingly. The values given  B0084  4   28 
-            in the DATA section have to be recorrected for the    B0084  4   29 
-            natural target.                                       B0084  4   30 
-ERR-ANALYS Relative accuracy of cross section determination       B0084  4   31 
-            better than 10% except at highest and low energies    B0084  4   32 
-            where errors can amount to as much as 40%.            B0084  4   33 
-STATUS     (TABLE) Table 2 of Appl.Radiat.Isotopes 28(1977)555    B0084  4   34 
-HISTORY    (20160824A) On. Thick target yields moved to 009.      B0084  4   35 
-            REACTION: SF1 changed from 42-MO-0, SF8=FCT deleted.  B0084  4   36 
-ENDBIB              34          0                                 B0084  4   37 
-NOCOMMON             0          0                                 B0084  4   38 
-DATA                 3          9                                 B0084  4   39 
-EN         DATA      GDATA      M                                 B0084  4   40 
-MEV        MB         MB                                          B0084  4   41 
- 12.7       14.3       3.7                                        B0084  4   42 
- 11.9        9.8       2.3                                        B0084  4   43 
- 11.2        8.2       2.0                                        B0084  4   44 
- 10.2        5.8       1.62                                       B0084  4   45 
-  9.3        4.2       1.39                                       B0084  4   46 
-  8.4        3.8       1.08                                       B0084  4   47 
-  7.4       1.94       0.80                                       B0084  4   48 
-  6.4       0.53       0.38                                       B0084  4   49 
-  3.4       0.025      0.043                                      B0084  4   50 
-ENDDATA             11          0                                 B0084  4   51 
-ENDSUBENT           50          0                                 B0084  499999 
-SUBENT        B0084005   20160824                             B025B0084  5    1 
-BIB                 11         27                                 B0084  5    2 
-REACTION  1(42-MO-98(D,A)41-NB-96,,SIG) Stack 1                   B0084  5    3 
-          2(42-MO-98(D,A)41-NB-96,,SIG) Stack 2                   B0084  5    4 
-SAMPLE    1Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B0084  5    5 
-            foils (3.02 mg/cm2 thick).                            B0084  5    6 
-          2Mo foils (20.37 mg/cm2 thick)                          B0084  5    7 
-DECAY-DATA (41-NB-96,0.973D,DG,460.0,0.28,                        B0084  5    8 
-                            DG,569.1,0.59,                        B0084  5    9 
-                            DG,777.8,0.97,                        B0084  5   10 
-                            DG,1090.5,0.49,                       B0084  5   11 
-                            DG,1198.,0.21)                        B0084  5   12 
-MONITOR   1(13-AL-27(D,X)11-NA-24,,SIG)                           B0084  5   13 
-MONIT-REF 1(B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B0084  5   14 
-DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B0084  5   15 
-METHOD     (STTA) Energy loss was calculated by range and         B0084  5   16 
-            mass stopping power table by Williamson (1962).       B0084  5   17 
-           (BCINT) Faraday cup used in parallel with calorimetric B0084  5   18 
-            determination and by means of monitor reaction        B0084  5   19 
-          1(ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B0084  5   20 
-           (REC,MOSEP)                                            B0084  5   21 
-          2(ACTIV)  5.0 min irradiation, E0=12.0 MeV, 5.3 uA      B0084  5   22 
-REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B0084  5   23 
-            Range and mass stopping power table given             B0084  5   24 
-ERR-ANALYS Relative accuracy of cross section determination       B0084  5   25 
-            better than 10% except at highest and low energies    B0084  5   26 
-            where errors can amount to as much as 40%.            B0084  5   27 
-STATUS     (TABLE) Table 2 of Appl.Radiat.Isotopes 28(1977)555    B0084  5   28 
-HISTORY    (20160824A) On. Thick target yields moved to 009.      B0084  5   29 
-ENDBIB              27          0                                 B0084  5   30 
-NOCOMMON             0          0                                 B0084  5   31 
-DATA                 3         17                                 B0084  5   32 
-EN         DATA      1DATA      2                                 B0084  5   33 
-MEV        MB         MB                                          B0084  5   34 
- 12.7       9.2                                                   B0084  5   35 
- 11.9       6.1                                                   B0084  5   36 
- 11.3                  6.3                                        B0084  5   37 
- 11.2       5.4                                                   B0084  5   38 
- 10.6                  6.2                                        B0084  5   39 
- 10.2       5.0                                                   B0084  5   40 
-  9.85                 5.4                                        B0084  5   41 
-  9.3       4.2                                                   B0084  5   42 
-  9.0                  3.85                                       B0084  5   43 
-  8.4       3.7                                                   B0084  5   44 
-  8.2                  3.78                                       B0084  5   45 
-  7.4       2.8                                                   B0084  5   46 
-  7.3                  2.9                                        B0084  5   47 
-  6.4       1.05                                                  B0084  5   48 
-  6.3                  1.63                                       B0084  5   49 
-  4.9       0.45                                                  B0084  5   50 
-  3.4       0.013                                                 B0084  5   51 
-ENDDATA             19          0                                 B0084  5   52 
-ENDSUBENT           51          0                                 B0084  599999 
+ENTRY            B0084   20260616                             B038B008400000001 
+SUBENT        B0084001   20260616                             B038B008400100001 
+BIB                  7         13                                 B008400100002 
+TITLE      Excitation functions and yields of (d,a) reaction on   B008400100003 
+            natural molybdenum up to the deuteron energy of 13 MeVB008400100004 
+AUTHOR     (Z.Randa, K.Svoboda)                                   B008400100005 
+INSTITUTE  (3CZRUJV)                                              B008400100006 
+           (3CZRCZR) Inst. of Mineral Raw Materials, Kutna Hora   B008400100007 
+REFERENCE  (J,ARI,28,555,1977)                                    B008400100008 
+REL-REF    (M,,Z.Randa+,J,IP,11,386,1975) Experimental details    B008400100009 
+FACILITY   (CYCLO,3CZRUJV) U-120 cyclotron                        B008400100010 
+HISTORY    (19781031C) Lapf                                       B008400100011 
+           (19940707A) Some corrections included by CAJaD         B008400100012 
+           (19970923A) Reaction lines are corrected.              B008400100013 
+           (20160824A) On. 006-008 moved to D0822. 009-012 added. B008400100014 
+           (20260616A) VT. Entry revised                          B008400100015 
+ENDBIB              13          0                                 B008400100016 
+NOCOMMON             0          0                                 B008400100017 
+ENDSUBENT           16          0                                 B008400199999 
+SUBENT        B0084002   20260616                             B038B008400200001 
+BIB                 11         29                                 B008400200002 
+REACTION  1(42-MO-92(D,A)41-NB-90,,SIG) Stack 1                   B008400200003 
+          2(42-MO-92(D,A)41-NB-90,,SIG) Stack 2                   B008400200004 
+SAMPLE    1Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B008400200005 
+            foils (3.02 mg/cm2 thick).                            B008400200006 
+          2Mo foils (20.37 mg/cm2 thick)                          B008400200007 
+DECAY-DATA (41-NB-90-G,0.6083D,DG,139.7,0.75,                     B008400200008 
+                               DG,1128.,0.97,                     B008400200009 
+                               DG,2187.,0.14,                     B008400200010 
+                               DG,2319.,0.82)                     B008400200011 
+MONITOR    (13-AL-27(D,X)11-NA-24,,SIG) Stack 1                   B008400200012 
+MONIT-REF  (B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B008400200013 
+DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B008400200014 
+METHOD     (STTA) Energy loss was calculated by range and         B008400200015 
+            mass stopping power table by Williamson (1962).       B008400200016 
+           (BCINT) Faraday cup used in parallel with calorimetric B008400200017 
+            determination and by means of monitor reaction        B008400200018 
+          1(ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B008400200019 
+           (REC,MOSEP)                                            B008400200020 
+          2(ACTIV) 5.0 min irradiation, E0=12.0 MeV, 5.3 uA       B008400200021 
+REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B008400200022 
+            Range and mass stopping power table given             B008400200023 
+ERR-ANALYS Relative accuracy of cross section determination       B008400200024 
+            better than 10% except at highest and low energies    B008400200025 
+            where errors can amount to as much as 40%.            B008400200026 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 2            B008400200027 
+HISTORY    (20160824A) On. Thick target yields moved to 009;      B008400200028 
+            REACTION(SF4-SF5): -G,M+ deleted.                     B008400200029 
+           (20260616U) VT. STATUS updated. MONITOR: pointer       B008400200030 
+            deleted                                               B008400200031 
+ENDBIB              29          0                                 B008400200032 
+NOCOMMON             0          0                                 B008400200033 
+DATA                 3         17                                 B008400200034 
+EN         DATA      1DATA      2                                 B008400200035 
+MEV        MB         MB                                          B008400200036 
+       12.7       22.6                                            B008400200037 
+       11.9       16.0                                            B008400200038 
+       11.3                   6.9                                 B008400200039 
+       11.2       13.4                                            B008400200040 
+       10.6                   9.8                                 B008400200041 
+       10.2       10.9                                            B008400200042 
+       9.85                   5.3                                 B008400200043 
+        9.3        7.2                                            B008400200044 
+        9.0                   6.5                                 B008400200045 
+        8.4        4.7                                            B008400200046 
+        8.2                   3.8                                 B008400200047 
+        7.4        3.1                                            B008400200048 
+        7.3                  2.26                                 B008400200049 
+        6.4       0.91                                            B008400200050 
+        6.3                  0.69                                 B008400200051 
+        4.9       0.10                                            B008400200052 
+        3.4      0.017                                            B008400200053 
+ENDDATA             19          0                                 B008400200054 
+ENDSUBENT           53          0                                 B008400299999 
+SUBENT        B0084003   20260616                             B038B008400300001 
+BIB                 13         34                                 B008400300002 
+REACTION  1(42-MO-94(D,A)41-NB-92-M,,SIG) Stack 1                 B008400300003 
+          2(42-MO-94(D,A)41-NB-92-M,,SIG) Stack 2                 B008400300004 
+SAMPLE    1Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B008400300005 
+            foils (3.02 mg/cm2 thick).                            B008400300006 
+          2Mo foils (20.37 mg/cm2 thick)                          B008400300007 
+DECAY-DATA (41-NB-92-M,10.16D,DG,934.5,0.975)                     B008400300008 
+MONITOR    (13-AL-27(D,X)11-NA-24,,SIG) Stack 1                   B008400300009 
+MONIT-REF  (B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B008400300010 
+DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B008400300011 
+METHOD     (STTA) Energy loss was calculated by range and         B008400300012 
+            mass stopping power table by Williamson (1962).       B008400300013 
+           (BCINT) Faraday cup used in parallel with calorimetric B008400300014 
+            determination and by means of monitor reaction        B008400300015 
+          1(ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B008400300016 
+           (REC,MOSEP)                                            B008400300017 
+          2(ACTIV)  5.0 min irradiation, E0=12.0 MeV, 5.3 uA      B008400300018 
+REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B008400300019 
+            Range and mass stopping power table given             B008400300020 
+CORRECTION Contribution of (n,p) reaction was determined by       B008400300021 
+            activity of Mo foils placed beyond the deuteron       B008400300022 
+            range.                                                B008400300023 
+CRITIQUE   By KaChaPaG:                                           B008400300024 
+            Above ~7 MeV the 95Mo(d,a+n)92Nb even with larger     B008400300025 
+            abundance contributes increasingly. The values given  B008400300026 
+            in the DATA section have to be recorrected for the    B008400300027 
+            natural target.                                       B008400300028 
+ERR-ANALYS Relative accuracy of cross section determination       B008400300029 
+            better than 10% except at highest and low energies    B008400300030 
+            where errors can amount to as much as 40%.            B008400300031 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 2            B008400300032 
+HISTORY    (20160824A) On. Thick target yields moved to 009.      B008400300033 
+            REACTION: SF1 changed from 42-MO-0, SF8=FCT deleted.  B008400300034 
+           (20260616U) VT. STATUS updated. MONITOR: pointer       B008400300035 
+            deleted                                               B008400300036 
+ENDBIB              34          0                                 B008400300037 
+NOCOMMON             0          0                                 B008400300038 
+DATA                 3         16                                 B008400300039 
+EN         DATA      1DATA      2                                 B008400300040 
+MEV        MB         MB                                          B008400300041 
+       12.7       20.0                                            B008400300042 
+       11.9       13.2                                            B008400300043 
+       11.3                  12.2                                 B008400300044 
+       11.2       10.0                                            B008400300045 
+       10.6                  10.5                                 B008400300046 
+       10.2        7.6                                            B008400300047 
+       9.85                   8.0                                 B008400300048 
+        9.3        5.4                                            B008400300049 
+        9.0                   5.4                                 B008400300050 
+        8.4        4.0                                            B008400300051 
+        8.2                   4.4                                 B008400300052 
+        7.4        2.4                                            B008400300053 
+        7.3                  1.98                                 B008400300054 
+        6.4       1.10                                            B008400300055 
+        6.3                  1.42                                 B008400300056 
+        4.9      0.066                                            B008400300057 
+ENDDATA             18          0                                 B008400300058 
+ENDSUBENT           57          0                                 B008400399999 
+SUBENT        B0084004   20260616                             B038B008400400001 
+BIB                 13         36                                 B008400400002 
+REACTION  G(42-MO-97(D,A)41-NB-95-G,,SIG)                         B008400400003 
+          M(42-MO-97(D,A)41-NB-95-M,,SIG)                         B008400400004 
+SAMPLE     Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B008400400005 
+            foils (3.02 mg/cm2 thick).                            B008400400006 
+DECAY-DATAG(41-NB-95-G,35.0D,DG,765.8,1.00)                       B008400400007 
+          M(41-NB-95-M,3.75D,DG,235.7,0.247)                      B008400400008 
+MONITOR    (13-AL-27(D,X)11-NA-24,,SIG)                           B008400400009 
+MONIT-REF  (B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B008400400010 
+DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B008400400011 
+METHOD     (STTA) Energy loss was calculated by range and         B008400400012 
+            mass stopping power table by Williamson (1962).       B008400400013 
+           (BCINT) Faraday cup used in parallel with calorimetric B008400400014 
+            determination and by means of monitor reaction        B008400400015 
+           (ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B008400400016 
+           (REC,MOSEP)                                            B008400400017 
+REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B008400400018 
+            Range and mass stopping power table given             B008400400019 
+CORRECTION Contribution of (n,p) reaction was determined by       B008400400020 
+            activity of Mo foils placed beyond the deuteron       B008400400021 
+            range.                                                B008400400022 
+           Contribution of 95mNb production subtracted from the   B008400400023 
+            95gNb production cross section (amounts to ~20% of    B008400400024 
+            the primarily produced 95gNb).                        B008400400025 
+CRITIQUE   By KaChaPaG:                                           B008400400026 
+            Above ~7 MeV the 98Mo(d,a+n)95Nb even with larger     B008400400027 
+            abundance contributes increasingly. The values given  B008400400028 
+            in the DATA section have to be recorrected for the    B008400400029 
+            natural target.                                       B008400400030 
+ERR-ANALYS Relative accuracy of cross section determination       B008400400031 
+            better than 10% except at highest and low energies    B008400400032 
+            where errors can amount to as much as 40%.            B008400400033 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 2            B008400400034 
+HISTORY    (20160824A) On. Thick target yields moved to 009.      B008400400035 
+            REACTION: SF1 changed from 42-MO-0, SF8=FCT deleted.  B008400400036 
+           (20260616A) VT. REACTION: SF5: M- deleted.             B008400400037 
+            STATUS updated                                        B008400400038 
+ENDBIB              36          0                                 B008400400039 
+NOCOMMON             0          0                                 B008400400040 
+DATA                 3          9                                 B008400400041 
+EN         DATA      GDATA      M                                 B008400400042 
+MEV        MB         MB                                          B008400400043 
+ 12.7       14.3       3.7                                        B008400400044 
+ 11.9        9.8       2.3                                        B008400400045 
+ 11.2        8.2       2.0                                        B008400400046 
+ 10.2        5.8       1.62                                       B008400400047 
+  9.3        4.2       1.39                                       B008400400048 
+  8.4        3.8       1.08                                       B008400400049 
+  7.4       1.94       0.80                                       B008400400050 
+  6.4       0.53       0.38                                       B008400400051 
+  3.4       0.025      0.043                                      B008400400052 
+ENDDATA             11          0                                 B008400400053 
+ENDSUBENT           52          0                                 B008400499999 
+SUBENT        B0084005   20260616                             B038B008400500001 
+BIB                 11         29                                 B008400500002 
+REACTION  1(42-MO-98(D,A)41-NB-96,,SIG) Stack 1                   B008400500003 
+          2(42-MO-98(D,A)41-NB-96,,SIG) Stack 2                   B008400500004 
+SAMPLE    1Mo foils (17.82 mg/cm2 thick, >99% purity) and Al      B008400500005 
+            foils (3.02 mg/cm2 thick).                            B008400500006 
+          2Mo foils (20.37 mg/cm2 thick)                          B008400500007 
+DECAY-DATA (41-NB-96,0.973D,DG,460.0,0.28,                        B008400500008 
+                            DG,569.1,0.59,                        B008400500009 
+                            DG,777.8,0.97,                        B008400500010 
+                            DG,1090.5,0.49,                       B008400500011 
+                            DG,1198.,0.21)                        B008400500012 
+MONITOR    (13-AL-27(D,X)11-NA-24,,SIG) Stack 1                   B008400500013 
+MONIT-REF  (B0099004,H.F.Roehm+,J,JIN,31,3345,1969)               B008400500014 
+DETECTOR   (GELI) Resolution 2.6 KeV (FWHM) At 1332.5 KeV         B008400500015 
+METHOD     (STTA) Energy loss was calculated by range and         B008400500016 
+            mass stopping power table by Williamson (1962).       B008400500017 
+           (BCINT) Faraday cup used in parallel with calorimetric B008400500018 
+            determination and by means of monitor reaction        B008400500019 
+          1(ACTIV) 17.78 hr irradiation, E0=13.5 MeV, 3.4 uA      B008400500020 
+           (REC,MOSEP)                                            B008400500021 
+          2(ACTIV)  5.0 min irradiation, E0=12.0 MeV, 5.3 uA      B008400500022 
+REL-REF    (R,,C.Williamson+,R,CEA-2189,1962)                     B008400500023 
+            Range and mass stopping power table given             B008400500024 
+ERR-ANALYS Relative accuracy of cross section determination       B008400500025 
+            better than 10% except at highest and low energies    B008400500026 
+            where errors can amount to as much as 40%.            B008400500027 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 2            B008400500028 
+HISTORY    (20160824A) On. Thick target yields moved to 009.      B008400500029 
+           (20260616U) VT. STATUS updated. MONITOR: pointer       B008400500030 
+            deleted.                                              B008400500031 
+ENDBIB              29          0                                 B008400500032 
+NOCOMMON             0          0                                 B008400500033 
+DATA                 3         17                                 B008400500034 
+EN         DATA      1DATA      2                                 B008400500035 
+MEV        MB         MB                                          B008400500036 
+ 12.7       9.2                                                   B008400500037 
+ 11.9       6.1                                                   B008400500038 
+ 11.3                  6.3                                        B008400500039 
+ 11.2       5.4                                                   B008400500040 
+ 10.6                  6.2                                        B008400500041 
+ 10.2       5.0                                                   B008400500042 
+  9.85                 5.4                                        B008400500043 
+  9.3       4.2                                                   B008400500044 
+  9.0                  3.85                                       B008400500045 
+  8.4       3.7                                                   B008400500046 
+  8.2                  3.78                                       B008400500047 
+  7.4       2.8                                                   B008400500048 
+  7.3                  2.9                                        B008400500049 
+  6.4       1.05                                                  B008400500050 
+  6.3                  1.63                                       B008400500051 
+  4.9       0.45                                                  B008400500052 
+  3.4       0.013                                                 B008400500053 
+ENDDATA             19          0                                 B008400500054 
+ENDSUBENT           53          0                                 B008400599999 
 NOSUBENT      B0084006   20160824                             B025B0084  6    1 
 NOSUBENT      B0084007   20160824                             B025B0084  7    1 
 NOSUBENT      B0084008   20160824                             B025B0084  8    1 
-SUBENT        B0084009   20160824                             B025B0084  9    1 
-BIB                  5         10                                 B0084  9    2 
-REACTION  1(42-MO-0(D,X)41-NB-90,,TTY,,PHY,DERIV)                 B0084  9    3 
-          2(42-MO-0(D,X)41-NB-90,,TTY,,SAT,DERIV)                 B0084  9    4 
-ANALYSIS   Integration of excitation function                     B0084  9    5 
-COMMENT    By NDS (2016-08-24):                                   B0084  9    6 
-            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B0084  9    7 
-            as the "saturation product rate", the Y ("thick       B0084  9    8 
-            target yield") was coded as the physical yield.       B0084  9    9 
-           (DEP,B0084002) Excitation function given               B0084  9   10 
-STATUS     (TABLE) Table 4 of Appl.Radiat.Isotopes 28(1977)555    B0084  9   11 
-HISTORY    (20160824C) On. Moved from 002. Saturation yield added.B0084  9   12 
-ENDBIB              10          0                                 B0084  9   13 
-NOCOMMON             0          0                                 B0084  9   14 
-DATA                 3          2                                 B0084  9   15 
-EN         DATA      1DATA      2                                 B0084  9   16 
-MEV        MUCI/MUAHR MUCI/MUA                                    B0084  9   17 
- 13.0       21.4       451.                                       B0084  9   18 
- 11.7        6.0       126.                                       B0084  9   19 
-ENDDATA              4          0                                 B0084  9   20 
-ENDSUBENT           19          0                                 B0084  999999 
-SUBENT        B0084010   20160824                             B025B0084 10    1 
-BIB                  5         10                                 B0084 10    2 
-REACTION  1(42-MO-0(D,X)41-NB-92-M,,TTY,,PHY,DERIV)               B0084 10    3 
-          2(42-MO-0(D,X)41-NB-92-M,,TTY,,SAT,DERIV)               B0084 10    4 
-ANALYSIS   Integration of excitation function                     B0084 10    5 
-COMMENT    By NDS (2016-08-24):                                   B0084 10    6 
-            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B0084 10    7 
-            as the "saturation product rate", the Y ("thick       B0084 10    8 
-            target yield") was coded as the physical yield.       B0084 10    9 
-STATUS     (TABLE) Table 4 of Appl.Radiat.Isotopes 28(1977)555    B0084 10   10 
-           (DEP,B0084003) Excitation function given               B0084 10   11 
-HISTORY    (20160824C) On. Moved from 003. Saturation yield added.B0084 10   12 
-ENDBIB              10          0                                 B0084 10   13 
-NOCOMMON             0          0                                 B0084 10   14 
-DATA                 3          2                                 B0084 10   15 
-EN         DATA      1DATA      2                                 B0084 10   16 
-MEV        MUCI/MUAHR MUCI/MUA                                    B0084 10   17 
- 13.0       0.408      144.                                       B0084 10   18 
- 11.7       0.25        83.                                       B0084 10   19 
-ENDDATA              4          0                                 B0084 10   20 
-ENDSUBENT           19          0                                 B0084 1099999 
-SUBENT        B0084011   20160824                             B025B0084 11    1 
-BIB                  5         12                                 B0084 11    2 
-REACTION  1(42-MO-0(D,X)41-NB-95-G,M-,TTY,,PHY,DERIV)             B0084 11    3 
-          2(42-MO-0(D,X)41-NB-95-M,,TTY,,PHY,DERIV)               B0084 11    4 
-          3(42-MO-0(D,X)41-NB-95-G,M-,TTY,,SAT,DERIV)             B0084 11    5 
-          4(42-MO-0(D,X)41-NB-95-M,,TTY,,SAT,DERIV)               B0084 11    6 
-ANALYSIS   Integration of excitation function                     B0084 11    7 
-COMMENT    By NDS (2016-08-24):                                   B0084 11    8 
-            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B0084 11    9 
-            as the "saturation product rate", the Y ("thick       B0084 11   10 
-            target yield") was coded as the physical yield.       B0084 11   11 
-STATUS     (TABLE) Table 4 of Appl.Radiat.Isotopes 28(1977)555    B0084 11   12 
-           (DEP,B0084004) Excitation function given               B0084 11   13 
-HISTORY    (20160824C) On. Moved from 004. Saturation yield added.B0084 11   14 
-ENDBIB              12          0                                 B0084 11   15 
-NOCOMMON             0          0                                 B0084 11   16 
-DATA                 5          1                                 B0084 11   17 
-EN         DATA      1DATA      2DATA      3DATA      4           B0084 11   18 
-MEV        MUCI/MUAHR MUCI/MUAHR MUCI/MUA   MUCI/MUA              B0084 11   19 
- 13.        0.089      0.245      108.       31.8                 B0084 11   20 
-ENDDATA              3          0                                 B0084 11   21 
-ENDSUBENT           20          0                                 B0084 1199999 
-SUBENT        B0084012   20160824                             B025B0084 12    1 
-BIB                  5         10                                 B0084 12    2 
-REACTION  1(42-MO-0(D,X)41-NB-96,,TTY,,PHY,DERIV)                 B0084 12    3 
-          2(42-MO-0(D,X)41-NB-96,,TTY,,SAT,DERIV)                 B0084 12    4 
-ANALYSIS   Integration of excitation function                     B0084 12    5 
-COMMENT    By NDS (2016-08-24):                                   B0084 12    6 
-            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B0084 12    7 
-            as the "saturation product rate", the Y ("thick       B0084 12    8 
-            target yield") was coded as the physical yield.       B0084 12    9 
-STATUS     (TABLE) Table 4 of Appl.Radiat.Isotopes 28(1977)555    B0084 12   10 
-           (DEP,B0084005) Excitation function given               B0084 12   11 
-HISTORY    (20160824C) On. Moved from 005. Saturation yield added.B0084 12   12 
-ENDBIB              10          0                                 B0084 12   13 
-NOCOMMON             0          0                                 B0084 12   14 
-DATA                 3          2                                 B0084 12   15 
-EN         DATA      1DATA      2                                 B0084 12   16 
-MEV        MUCI/MUAHR MUCI/MUA                                    B0084 12   17 
- 13.0       8.33       281.                                       B0084 12   18 
- 11.7       4.5        151.                                       B0084 12   19 
-ENDDATA              4          0                                 B0084 12   20 
-ENDSUBENT           19          0                                 B0084 1299999 
+SUBENT        B0084009   20260616                             B038B008400900001 
+BIB                  5         12                                 B008400900002 
+REACTION  1(42-MO-0(D,X)41-NB-90,,TTY,,PHY,DERIV)                 B008400900003 
+          2(42-MO-0(D,X)41-NB-90,,TTY,,SAT,DERIV)                 B008400900004 
+ANALYSIS   (INTEF)                                                B008400900005 
+COMMENT    By NDS (2016-08-24):                                   B008400900006 
+            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B008400900007 
+            as the "saturation product rate", the Y ("thick       B008400900008 
+            target yield") was coded as the physical yield.       B008400900009 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 4            B008400900010 
+           (DEP,B0084002) Excitation function given               B008400900011 
+HISTORY    (20160824C) On. Moved from 002. Saturation yield added.B008400900012 
+           (20260616U) VT. STATUS record was shifted from COMMENT B008400900013 
+            to STATUS.                                            B008400900014 
+ENDBIB              12          0                                 B008400900015 
+NOCOMMON             0          0                                 B008400900016 
+DATA                 3          2                                 B008400900017 
+EN         DATA      1DATA      2                                 B008400900018 
+MEV        MUCI/MUAHR MUCI/MUA                                    B008400900019 
+ 13.0       21.4       451.                                       B008400900020 
+ 11.7        6.0       126.                                       B008400900021 
+ENDDATA              4          0                                 B008400900022 
+ENDSUBENT           21          0                                 B008400999999 
+SUBENT        B0084010   20260616                             B038B008401000001 
+BIB                  5         11                                 B008401000002 
+REACTION  1(42-MO-0(D,X)41-NB-92-M,,TTY,,PHY,DERIV)               B008401000003 
+          2(42-MO-0(D,X)41-NB-92-M,,TTY,,SAT,DERIV)               B008401000004 
+ANALYSIS   (INTEF)                                                B008401000005 
+COMMENT    By NDS (2016-08-24):                                   B008401000006 
+            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B008401000007 
+            as the "saturation product rate", the Y ("thick       B008401000008 
+            target yield") was coded as the physical yield.       B008401000009 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 4            B008401000010 
+           (DEP,B0084003) Excitation function given               B008401000011 
+HISTORY    (20160824C) On. Moved from 003. Saturation yield added.B008401000012 
+           (20260616U) VT. STATUS updated                         B008401000013 
+ENDBIB              11          0                                 B008401000014 
+NOCOMMON             0          0                                 B008401000015 
+DATA                 3          2                                 B008401000016 
+EN         DATA      1DATA      2                                 B008401000017 
+MEV        MUCI/MUAHR MUCI/MUA                                    B008401000018 
+ 13.0       0.408      144.                                       B008401000019 
+ 11.7       0.25        83.                                       B008401000020 
+ENDDATA              4          0                                 B008401000021 
+ENDSUBENT           20          0                                 B008401099999 
+SUBENT        B0084011   20260616                             B038B008401100001 
+BIB                  5         14                                 B008401100002 
+REACTION  1(42-MO-0(D,X)41-NB-95-G,,TTY,,PHY,DERIV)               B008401100003 
+          2(42-MO-0(D,X)41-NB-95-M,,TTY,,PHY,DERIV)               B008401100004 
+          3(42-MO-0(D,X)41-NB-95-G,,TTY,,SAT,DERIV)               B008401100005 
+          4(42-MO-0(D,X)41-NB-95-M,,TTY,,SAT,DERIV)               B008401100006 
+ANALYSIS   (INTEF)                                                B008401100007 
+COMMENT    By NDS (2016-08-24):                                   B008401100008 
+            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B008401100009 
+            as the "saturation product rate", the Y ("thick       B008401100010 
+            target yield") was coded as the physical yield.       B008401100011 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 4            B008401100012 
+           (DEP,B0084004) Excitation function given               B008401100013 
+HISTORY    (20160824C) On. Moved from 004. Saturation yield added.B008401100014 
+           (20260616U) VT. REACTION2,4: SF5: M- deleted and       B008401100015 
+            STATUS updated                                        B008401100016 
+ENDBIB              14          0                                 B008401100017 
+NOCOMMON             0          0                                 B008401100018 
+DATA                 5          1                                 B008401100019 
+EN         DATA      1DATA      2DATA      3DATA      4           B008401100020 
+MEV        MUCI/MUAHR MUCI/MUAHR MUCI/MUA   MUCI/MUA              B008401100021 
+ 13.        0.089      0.245      108.       31.8                 B008401100022 
+ENDDATA              3          0                                 B008401100023 
+ENDSUBENT           22          0                                 B008401199999 
+SUBENT        B0084012   20260616                             B038B008401200001 
+BIB                  5         11                                 B008401200002 
+REACTION  1(42-MO-0(D,X)41-NB-96,,TTY,,PHY,DERIV)                 B008401200003 
+          2(42-MO-0(D,X)41-NB-96,,TTY,,SAT,DERIV)                 B008401200004 
+ANALYSIS   (INTEF)                                                B008401200005 
+COMMENT    By NDS (2016-08-24):                                   B008401200006 
+            Because R/Y=ln(2)/T in Eqs.(2-3) and R is introduced  B008401200007 
+            as the "saturation product rate", the Y ("thick       B008401200008 
+            target yield") was coded as the physical yield.       B008401200009 
+STATUS     (TABLE,,Z.Randa+,J,ARI,28,555,1977) Table 4            B008401200010 
+           (DEP,B0084005) Excitation function given               B008401200011 
+HISTORY    (20160824C) On. Moved from 005. Saturation yield added.B008401200012 
+           (20260616U) VT. STATUS updated                         B008401200013 
+ENDBIB              11          0                                 B008401200014 
+NOCOMMON             0          0                                 B008401200015 
+DATA                 3          2                                 B008401200016 
+EN         DATA      1DATA      2                                 B008401200017 
+MEV        MUCI/MUAHR MUCI/MUA                                    B008401200018 
+ 13.0       8.33       281.                                       B008401200019 
+ 11.7       4.5        151.                                       B008401200020 
+ENDDATA              4          0                                 B008401200021 
+ENDSUBENT           20          0                                 B008401299999 
 ENDENTRY            12          0                                 B008499999999 

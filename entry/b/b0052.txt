@@ -1,39 +1,39 @@
-ENTRY            B0052   20190120                             B029B0052  0    1 
-SUBENT        B0052001   20190120                             B029B0052  1    1 
-BIB                 13         30                                 B0052  1    2 
-TITLE      Survey of (p,n) reactions at 12 MeV                    B0052  1    3 
-AUTHOR     (H.G.Blosser, T.H.Handley)                             B0052  1    4 
-INSTITUTE  (1USAORL)                                              B0052  1    5 
-REFERENCE  (J,PR,100,1340,1955)                                   B0052  1    6 
-FACILITY   (CYCLO,1USAORL).86 inch pole face diameter             B0052  1    7 
-DETECTOR   (GEMUC)                                                B0052  1    8 
-MONITOR    (29-CU-63(P,N)30-ZN-63,,SIG)                           B0052  1    9 
-MONIT-REF  (B0017005,S.N.Ghoshal,J,PR,80,939,1950)                B0052  1   10 
-METHOD     (INTB,EDEG)                                            B0052  1   11 
-           The proton energy was degraded to 12 MeV by passing    B0052  1   12 
-           the beam through an appropriate Cu-Absorber            B0052  1   13 
-CORRECTION Corrections for absorption in the air and in the       B0052  1   14 
-           counter windows, for self-scattering and self-         B0052  1   15 
-           absorption in the samples were made.                   B0052  1   16 
-ERR-ANALYS (DATA-ERR) The quoted errors are the standard          B0052  1   17 
-           deviations resulting from 4 to 12 irradiations each,   B0052  1   18 
-           enlarged by from 10 to 20% to take account of  possibleB0052  1   19 
-           additional beta-counting errors. Excluded are          B0052  1   20 
-           systematic errors of decay scheme data.                B0052  1   21 
-STATUS     (TABLE) Table I, Phys.Rev.,100,1340,1955               B0052  1   22 
-HISTORY    (19761216C)Lapf                                        B0052  1   23 
-           (19940630A) Some corrections have been included by     B0052  1   24 
-            CAJAD                                                 B0052  1   25 
-           (19971126A) Method and reactions are corrected. Lower  B0052  1   26 
-           case.                                                  B0052  1   27 
-           (20001029A) Correction according to O.Schwerer remarks.B0052  1   28 
-           (20011109U) Last checking has been done.               B0052  1   29 
-           (20190120A) So NDS. Delete -G,M+ from REACTION in 016. B0052  1   30 
-                       Deleted RAD-DET from all subentries.       B0052  1   31 
-                       Delete SF9=EXP from all subentries.        B0052  1   32 
-ENDBIB              30          0                                 B0052  1   33 
-NOCOMMON             0          0                                 B0052  1   34 
-ENDSUBENT           33          0                                 B0052  199999 
+ENTRY            B0052   20260619                             B038B005200000001 
+SUBENT        B0052001   20260619                             B038B005200100001 
+BIB                 13         30                                 B005200100002 
+TITLE      Survey of (p,n) reactions at 12 MeV                    B005200100003 
+AUTHOR     (H.G.Blosser, T.H.Handley)                             B005200100004 
+INSTITUTE  (1USAORL)                                              B005200100005 
+REFERENCE  (J,PR,100,1340,1955)                                   B005200100006 
+FACILITY   (CYCLO,1USAORL) 86 inch pole face diameter             B005200100007 
+DETECTOR   (GEMUC)                                                B005200100008 
+MONITOR    (29-CU-63(P,N)30-ZN-63,,SIG)                           B005200100009 
+MONIT-REF  (B0017005,S.N.Ghoshal,J,PR,80,939,1950)                B005200100010 
+METHOD     (ACTIV)                                                B005200100011 
+           (INTB,EDEG) The proton energy was degraded to 12 MeV   B005200100012 
+            by passing the beam through an appropriate Cu-AbsorberB005200100013 
+CORRECTION Corrections for absorption in the air and in the       B005200100014 
+            counter windows, for self-scattering and self-        B005200100015 
+            absorption in the samples were made.                  B005200100016 
+ERR-ANALYS (DATA-ERR) The quoted errors are standard deviations   B005200100017 
+             from 4-12 irradiations, increased by 10-20% for      B005200100018 
+             beta-counting errors, excluding systematic           B005200100019 
+             decay-scheme errors.                                 B005200100020 
+STATUS     (TABLE,,H.G.Blosser+,J,PR,100,1340,1955) Table I       B005200100021 
+HISTORY    (19761216C) Lapf                                       B005200100022 
+           (19940630A) Some corrections have been included by     B005200100023 
+            CAJAD                                                 B005200100024 
+           (19971126A) Method and reactions are corrected. Lower  B005200100025 
+           case.                                                  B005200100026 
+           (20001029A) Correction according to O.Schwerer remarks.B005200100027 
+           (20190120A) So NDS. Delete -G,M+ from REACTION in 016. B005200100028 
+                       Deleted RAD-DET from all subentries.       B005200100029 
+                       Delete SF9=EXP from all subentries.        B005200100030 
+           (20260619A) VT. Revision in 003 and 010 subents.       B005200100031 
+                          METHOD: ACTIV added in 001              B005200100032 
+ENDBIB              30          0                                 B005200100033 
+NOCOMMON             0          0                                 B005200100034 
+ENDSUBENT           33          0                                 B005200199999 
 SUBENT        B0052002   20190120                             B029B0052  2    1 
 BIB                  4          8                                 B0052  2    2 
 REACTION   (21-SC-45(P,N)22-TI-45,,SIG)                           B0052  2    3 
@@ -52,22 +52,23 @@ MEV        MB         MB                                          B0052  2   15
         12.       350.       130.                                 B0052  2   16 
 ENDDATA              3          0                                 B0052  2   17 
 ENDSUBENT           16          0                                 B0052  299999 
-SUBENT        B0052003   20190120                             B029B0052  3    1 
-BIB                  4          6                                 B0052  3    2 
-REACTION  M(24-CR-52(P,N)25-MN-52-M,,SIG)                         B0052  3    3 
-          G(24-CR-52(P,N)25-MN-52-G,M-,SIG)                       B0052  3    4 
-DECAY-DATAM(25-MN-52-M,21.MIN,B+,,0.99)                           B0052  3    5 
-          G(25-MN-52-G,5.6D,B+,,0.35)                             B0052  3    6 
-SAMPLE     Finely ground mixture of Cr-fluoride and Cu-oxide      B0052  3    7 
-METHOD     (SITA,MOMIX)                                           B0052  3    8 
-ENDBIB               6          0                                 B0052  3    9 
-NOCOMMON             0          0                                 B0052  3   10 
-DATA                 5          1                                 B0052  3   11 
-EN         DATA      MDATA-ERR  MDATA      GDATA-ERR  G           B0052  3   12 
-MEV        MB         MB         MB         MB                    B0052  3   13 
-        12.       210.        40.        75.        15.           B0052  3   14 
-ENDDATA              3          0                                 B0052  3   15 
-ENDSUBENT           14          0                                 B0052  399999 
+SUBENT        B0052003   20260619                             B038B005200300001 
+BIB                  5          7                                 B005200300002 
+REACTION  M(24-CR-52(P,N)25-MN-52-M,,SIG)                         B005200300003 
+          G(24-CR-52(P,N)25-MN-52-G,,SIG)                         B005200300004 
+DECAY-DATAM(25-MN-52-M,21.MIN,B+,,0.99)                           B005200300005 
+          G(25-MN-52-G,5.6D,B+,,0.35)                             B005200300006 
+SAMPLE     Finely ground mixture of Cr-fluoride and Cu-oxide      B005200300007 
+METHOD     (SITA,MOMIX)                                           B005200300008 
+HISTORY    (20260619A) VT. REACTION G: SF5: M- deleted.           B005200300009 
+ENDBIB               7          0                                 B005200300010 
+NOCOMMON             0          0                                 B005200300011 
+DATA                 5          1                                 B005200300012 
+EN         DATA      MDATA-ERR  MDATA      GDATA-ERR  G           B005200300013 
+MEV        MB         MB         MB         MB                    B005200300014 
+        12.       210.        40.        75.        15.           B005200300015 
+ENDDATA              3          0                                 B005200300016 
+ENDSUBENT           15          0                                 B005200399999 
 SUBENT        B0052004   20190120                             B029B0052  4    1 
 BIB                  4          9                                 B0052  4    2 
 REACTION   (28-NI-60(P,N)29-CU-60,,SIG)                           B0052  4    3 
@@ -161,20 +162,21 @@ MEV        MB         MB                                          B0052  9   11
         12.       960.       350.                                 B0052  9   12 
 ENDDATA              3          0                                 B0052  9   13 
 ENDSUBENT           12          0                                 B0052  999999 
-SUBENT        B0052010   20190120                             B029B0052 10    1 
-BIB                  4          4                                 B0052 10    2 
-REACTION   (35-BR-79(P,N)36-KR-79-G,M+,SIG)                       B0052 10    3 
-DECAY-DATA (36-KR-79-G,34.HR,B+/E,,0.070)                         B0052 10    4 
-SAMPLE     Finely ground mixture of Na-bromide and Cu-oxide       B0052 10    5 
-METHOD     (SITA,MOMIX)                                           B0052 10    6 
-ENDBIB               4          0                                 B0052 10    7 
-NOCOMMON             0          0                                 B0052 10    8 
-DATA                 3          1                                 B0052 10    9 
-EN         DATA       DATA-ERR                                    B0052 10   10 
-MEV        MB         MB                                          B0052 10   11 
-        12.      1050.       350.                                 B0052 10   12 
-ENDDATA              3          0                                 B0052 10   13 
-ENDSUBENT           12          0                                 B0052 1099999 
+SUBENT        B0052010   20260619                             B038B005201000001 
+BIB                  5          5                                 B005201000002 
+REACTION   (35-BR-79(P,N)36-KR-79,,SIG)                           B005201000003 
+DECAY-DATA (36-KR-79-G,34.HR,B+/E,,0.070)                         B005201000004 
+SAMPLE     Finely ground mixture of Na-bromide and Cu-oxide       B005201000005 
+METHOD     (SITA,MOMIX)                                           B005201000006 
+HISTORY    (20260619A) VT. REACTION: SF4-SF5: -G,M+ deleted.      B005201000007 
+ENDBIB               5          0                                 B005201000008 
+NOCOMMON             0          0                                 B005201000009 
+DATA                 3          1                                 B005201000010 
+EN         DATA       DATA-ERR                                    B005201000011 
+MEV        MB         MB                                          B005201000012 
+        12.      1050.       350.                                 B005201000013 
+ENDDATA              3          0                                 B005201000014 
+ENDSUBENT           13          0                                 B005201099999 
 SUBENT        B0052011   20190120                             B029B0052 11    1 
 BIB                  4          4                                 B0052 11    2 
 REACTION   (37-RB-87(P,N)38-SR-87-M,,SIG)                         B0052 11    3 

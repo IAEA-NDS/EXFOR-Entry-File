@@ -1,30 +1,28 @@
-ENTRY            B0048   20190120                             B029B0048  0    1 
-SUBENT        B0048001   20190120                             B029B0048  1    1 
-BIB                 10         21                                 B0048  1    2 
-TITLE      Fonctions d'excitation de la reaction (p,n). I         B0048  1    3 
-AUTHOR     (J.-P.Blaser, F.Boehm, P.Marmier, D.C.Peaslee)         B0048  1    4 
-INSTITUTE  (2SWTETH)                                              B0048  1    5 
-REFERENCE  (J,HPA,24,3,1951)                                      B0048  1    6 
-FACILITY   (CYCLO,2SWTETH)                                        B0048  1    7 
-METHOD     (EXTB,BCINT,STTA,EDEG)                                 B0048  1    8 
-           (ACTIV)                                                B0048  1    9 
-           The maximum energy of the protons was 6.5 MeV. The     B0048  1   10 
-           energy degradation was calculated according to         B0048  1   11 
-           J.H.Smith, phys.Rev.71,32(1947).                       B0048  1   12 
-DETECTOR   (GEMUC)                                                B0048  1   13 
-ERR-ANALYS No errors are specified. In a following paper (J.P.    B0048  1   14 
-           Blaser et al. Helv. Phys.Acta,24,441,1951) a global    B0048  1   15 
-           error discussion for similar experiments is contained. B0048  1   16 
-STATUS     (CPX) Helvetica Physica Acta,24,3,1951.                B0048  1   17 
-HISTORY    (19770504C) Pfkw                                       B0048  1   18 
-           (19971212A) Comment for some decay data are included.  B0048  1   19 
-           Reaction lines are corrected. Lower.Case.              B0048  1   20 
-           (20011108U) Last checking has been done.               B0048  1   21 
-           (20190120A) So NDS. Delete -G,M+ from reaction in 010. B0048  1   22 
-                               Delete SF9=EXP from all subentries.B0048  1   23 
-ENDBIB              21          0                                 B0048  1   24 
-NOCOMMON             0          0                                 B0048  1   25 
-ENDSUBENT           24          0                                 B0048  199999 
+ENTRY            B0048   20260721                             B038B004800000001 
+SUBENT        B0048001   20260721                             B038B004800100001 
+BIB                  9         19                                 B004800100002 
+TITLE      Fonctions d'excitation de la reaction (p,n). I         B004800100003 
+AUTHOR     (J.-P.Blaser, F.Boehm, P.Marmier, D.C.Peaslee)         B004800100004 
+INSTITUTE  (2SWTETH)                                              B004800100005 
+REFERENCE  (J,HPA,24,3,1951)                                      B004800100006 
+FACILITY   (CYCLO,2SWTETH)                                        B004800100007 
+DETECTOR   (GEMUC)                                                B004800100008 
+METHOD     (EXTB,BCINT,STTA,EDEG)                                 B004800100009 
+           (ACTIV)                                                B004800100010 
+           The maximum energy of the protons was 6.5 MeV. The     B004800100011 
+            energy degradation was calculated according to        B004800100012 
+            J.H.Smith, phys.Rev.71,32(1947).                      B004800100013 
+STATUS     (CPX)                                                  B004800100014 
+           (CURVE,,J.-P.Blaser+,J,HPA,24,3,1951)                  B004800100015 
+HISTORY    (19770504C) Pfkw                                       B004800100016 
+           (19971212A) Comment for some decay data are included.  B004800100017 
+           Reaction lines are corrected. Lower.Case.              B004800100018 
+           (20190120A) So NDS. Delete -G,M+ from reaction in 010. B004800100019 
+                               Delete SF9=EXP from all subentries.B004800100020 
+           (20260721A) VT. Revision in 011, 014-015               B004800100021 
+ENDBIB              19          0                                 B004800100022 
+NOCOMMON             0          0                                 B004800100023 
+ENDSUBENT           22          0                                 B004800199999 
 SUBENT        B0048002   20190120                             B029B0048  2    1 
 BIB                  3          7                                 B0048  2    2 
 REACTION   (29-CU-63(P,N)30-ZN-63,,SIG)                           B0048  2    3 
@@ -283,40 +281,41 @@ MEV        MB                                                     B0048 10   13
         6.4      2.E+2                                            B0048 10   31 
 ENDDATA             20          0                                 B0048 10   32 
 ENDSUBENT           31          0                                 B0048 1099999 
-SUBENT        B0048011   20190120                             B029B0048 11    1 
-BIB                  3          7                                 B0048 11    2 
-REACTION   (48-CD-112(P,N)49-IN-112-G,M+,SIG)                     B0048 11    3 
-SAMPLE     Foils of natural cadmium, thickness 4.92 mg/cm**2      B0048 11    4 
-DECAY-DATA (49-IN-112-M,23.MIN)                                   B0048 11    5 
-           (49-IN-112-G,9.MIN)                                    B0048 11    6 
-           Branches were estimated by means of the Fermi theory.  B0048 11    7 
-           For the isomeric transition in In-112 a total          B0048 11    8 
-           conversion coefficient of 90% was used.                B0048 11    9 
-ENDBIB               7          0                                 B0048 11   10 
-NOCOMMON             0          0                                 B0048 11   11 
-DATA                 2         18                                 B0048 11   12 
-EN         DATA                                                   B0048 11   13 
-MEV        MB                                                     B0048 11   14 
-       3.14      0.023                                            B0048 11   15 
-       3.31       0.14                                            B0048 11   16 
-       3.56        0.4                                            B0048 11   17 
-       3.82       0.83                                            B0048 11   18 
-       4.06        1.5                                            B0048 11   19 
-       4.27        2.7                                            B0048 11   20 
-       4.46        4.1                                            B0048 11   21 
-       4.67        6.3                                            B0048 11   22 
-       4.87        10.                                            B0048 11   23 
-       5.06        14.                                            B0048 11   24 
-       5.24        20.                                            B0048 11   25 
-       5.41        25.                                            B0048 11   26 
-       5.58        32.                                            B0048 11   27 
-       5.75        39.                                            B0048 11   28 
-       5.92        47.                                            B0048 11   29 
-       6.09        59.                                            B0048 11   30 
-       6.25        70.                                            B0048 11   31 
-        6.4        84.                                            B0048 11   32 
-ENDDATA             20          0                                 B0048 11   33 
-ENDSUBENT           32          0                                 B0048 1199999 
+SUBENT        B0048011   20260721                             B038B004801100001 
+BIB                  4          8                                 B004801100002 
+REACTION   (48-CD-112(P,N)49-IN-112,,SIG)                         B004801100003 
+SAMPLE     Foils of natural cadmium, thickness 4.92 mg/cm**2      B004801100004 
+DECAY-DATA (49-IN-112-M,23.MIN)                                   B004801100005 
+           (49-IN-112-G,9.MIN)                                    B004801100006 
+           Branches were estimated by means of the Fermi theory.  B004801100007 
+            For the isomeric transition in In-112 a total         B004801100008 
+            conversion coefficient of 90% was used.               B004801100009 
+HISTORY    (20260721A) VT. REACTION: SF4:-G; SF5: M+ deleted      B004801100010 
+ENDBIB               8          0                                 B004801100011 
+NOCOMMON             0          0                                 B004801100012 
+DATA                 2         18                                 B004801100013 
+EN         DATA                                                   B004801100014 
+MEV        MB                                                     B004801100015 
+       3.14      0.023                                            B004801100016 
+       3.31       0.14                                            B004801100017 
+       3.56        0.4                                            B004801100018 
+       3.82       0.83                                            B004801100019 
+       4.06        1.5                                            B004801100020 
+       4.27        2.7                                            B004801100021 
+       4.46        4.1                                            B004801100022 
+       4.67        6.3                                            B004801100023 
+       4.87        10.                                            B004801100024 
+       5.06        14.                                            B004801100025 
+       5.24        20.                                            B004801100026 
+       5.41        25.                                            B004801100027 
+       5.58        32.                                            B004801100028 
+       5.75        39.                                            B004801100029 
+       5.92        47.                                            B004801100030 
+       6.09        59.                                            B004801100031 
+       6.25        70.                                            B004801100032 
+        6.4        84.                                            B004801100033 
+ENDDATA             20          0                                 B004801100034 
+ENDSUBENT           33          0                                 B004801199999 
 SUBENT        B0048012   20190120                             B029B0048 12    1 
 BIB                  4          7                                 B0048 12    2 
 REACTION   (48-CD-114(P,N)49-IN-114-M,,SIG)                       B0048 12    3 
@@ -376,59 +375,61 @@ MEV        MB                                                     B0048 13   12
        6.39        72.                                            B0048 13   25 
 ENDDATA             15          0                                 B0048 13   26 
 ENDSUBENT           25          0                                 B0048 1399999 
-SUBENT        B0048014   20190120                             B029B0048 14    1 
-BIB                  3          5                                 B0048 14    2 
-REACTION   (50-SN-120(P,N)51-SB-120-G,M-,SIG) Shielded.           B0048 14    3 
-SAMPLE     Foils of natural tin, thickness 6.0 mg/cm**2           B0048 14    4 
-DECAY-DATA (51-SB-120-G,14.5MIN)                                  B0048 14    5 
-           Decay-data used are not further specified              B0048 14    6 
-           preliminary results from the authors.                  B0048 14    7 
-ENDBIB               5          0                                 B0048 14    8 
-NOCOMMON             0          0                                 B0048 14    9 
-DATA                 2         14                                 B0048 14   10 
-EN         DATA                                                   B0048 14   11 
-MEV        MB                                                     B0048 14   12 
-       3.56      0.062                                            B0048 14   13 
-        3.8       0.51                                            B0048 14   14 
-       4.01        1.5                                            B0048 14   15 
-       4.28        4.5                                            B0048 14   16 
-       4.52         8.                                            B0048 14   17 
-       4.76        14.                                            B0048 14   18 
-       4.99        21.                                            B0048 14   19 
-        5.2        30.                                            B0048 14   20 
-       5.39        39.                                            B0048 14   21 
-        5.6        50.                                            B0048 14   22 
-        5.8        64.                                            B0048 14   23 
-         6.        80.                                            B0048 14   24 
-       6.19      1.E+2                                            B0048 14   25 
-       6.39     1.2E+2                                            B0048 14   26 
-ENDDATA             16          0                                 B0048 14   27 
-ENDSUBENT           26          0                                 B0048 1499999 
-SUBENT        B0048015   20190120                             B029B0048 15    1 
-BIB                  3          5                                 B0048 15    2 
-REACTION   (50-SN-122(P,N)51-SB-122-G,M+,SIG) Shielded.           B0048 15    3 
-SAMPLE     Foils of natural tin, thickness 6.0 mg/cm**2           B0048 15    4 
-DECAY-DATA (51-SB-122-G,2.63D)                                    B0048 15    5 
-           decay-data given by Mattauch-Flammersfeld, Isotopen-   B0048 15    6 
-           Bericht (1949) were used.                              B0048 15    7 
-ENDBIB               5          0                                 B0048 15    8 
-NOCOMMON             0          0                                 B0048 15    9 
-DATA                 2         13                                 B0048 15   10 
-EN         DATA                                                   B0048 15   11 
-MEV        MB                                                     B0048 15   12 
-       3.74        1.8                                            B0048 15   13 
-       4.03        3.6                                            B0048 15   14 
-       4.29        6.9                                            B0048 15   15 
-       4.51        11.                                            B0048 15   16 
-       4.75        18.                                            B0048 15   17 
-       5.01        26.                                            B0048 15   18 
-       5.21        37.                                            B0048 15   19 
-       5.41        48.                                            B0048 15   20 
-        5.6        63.                                            B0048 15   21 
-        5.8        82.                                            B0048 15   22 
-       5.99      1.E+2                                            B0048 15   23 
-        6.2     1.2E+2                                            B0048 15   24 
-        6.4     1.5E+2                                            B0048 15   25 
-ENDDATA             15          0                                 B0048 15   26 
-ENDSUBENT           25          0                                 B0048 1599999 
+SUBENT        B0048014   20260721                             B038B004801400001 
+BIB                  4          6                                 B004801400002 
+REACTION   (50-SN-120(P,N)51-SB-120-G,,SIG)                       B004801400003 
+SAMPLE     Foils of natural tin, thickness 6.0 mg/cm**2           B004801400004 
+DECAY-DATA (51-SB-120-G,14.5MIN)                                  B004801400005 
+           Decay-data used are not further specified              B004801400006 
+            preliminary results from the authors.                 B004801400007 
+HISTORY    (20260721A) VT. REACTION: SF5: M- deleted.             B004801400008 
+ENDBIB               6          0                                 B004801400009 
+NOCOMMON             0          0                                 B004801400010 
+DATA                 2         14                                 B004801400011 
+EN         DATA                                                   B004801400012 
+MEV        MB                                                     B004801400013 
+       3.56      0.062                                            B004801400014 
+        3.8       0.51                                            B004801400015 
+       4.01        1.5                                            B004801400016 
+       4.28        4.5                                            B004801400017 
+       4.52         8.                                            B004801400018 
+       4.76        14.                                            B004801400019 
+       4.99        21.                                            B004801400020 
+        5.2        30.                                            B004801400021 
+       5.39        39.                                            B004801400022 
+        5.6        50.                                            B004801400023 
+        5.8        64.                                            B004801400024 
+         6.        80.                                            B004801400025 
+       6.19      1.E+2                                            B004801400026 
+       6.39     1.2E+2                                            B004801400027 
+ENDDATA             16          0                                 B004801400028 
+ENDSUBENT           27          0                                 B004801499999 
+SUBENT        B0048015   20260721                             B038B004801500001 
+BIB                  4          6                                 B004801500002 
+REACTION   (50-SN-122(P,N)51-SB-122,,SIG)                         B004801500003 
+SAMPLE     Foils of natural tin, thickness 6.0 mg/cm**2           B004801500004 
+DECAY-DATA (51-SB-122-G,2.63D)                                    B004801500005 
+            decay-data given by Mattauch-Flammersfeld, Isotopen-  B004801500006 
+            Bericht (1949) were used.                             B004801500007 
+HISTORY    (20260721A) VT. REACTION: SF4: -G; SF5:M+ deleted.     B004801500008 
+ENDBIB               6          0                                 B004801500009 
+NOCOMMON             0          0                                 B004801500010 
+DATA                 2         13                                 B004801500011 
+EN         DATA                                                   B004801500012 
+MEV        MB                                                     B004801500013 
+       3.74        1.8                                            B004801500014 
+       4.03        3.6                                            B004801500015 
+       4.29        6.9                                            B004801500016 
+       4.51        11.                                            B004801500017 
+       4.75        18.                                            B004801500018 
+       5.01        26.                                            B004801500019 
+       5.21        37.                                            B004801500020 
+       5.41        48.                                            B004801500021 
+        5.6        63.                                            B004801500022 
+        5.8        82.                                            B004801500023 
+       5.99      1.E+2                                            B004801500024 
+        6.2     1.2E+2                                            B004801500025 
+        6.4     1.5E+2                                            B004801500026 
+ENDDATA             15          0                                 B004801500027 
+ENDSUBENT           26          0                                 B004801599999 
 ENDENTRY            15          0                                 B004899999999 

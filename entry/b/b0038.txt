@@ -1,155 +1,142 @@
-ENTRY            B0038   20211221                             B032B003800000001 
-SUBENT        B0038001   20211221                             B032B003800100001 
-BIB                 10         22                                 B003800100002 
-TITLE       (p,xn) reactions induced in Tm-169, Ta-181 and Bi-209 B003800100003 
-           with 20 to 45 MeV protons                              B003800100004 
+ENTRY            B0038   20260721                             B038B003800000001 
+SUBENT        B0038001   20260721                             B038B003800100001 
+BIB                  9         24                                 B003800100002 
+TITLE       (p,xn) reactions induced in 169Tm, 181Ta and 209Bi    B003800100003 
+            with 20 to 45 MeV protons                             B003800100004 
 AUTHOR     (C.Birattari, E.Gadioli, A.M.Grassi Strini, G.Strini,  B003800100005 
-           G.Tagliaferri, L.Zetta)                                B003800100006 
+            G.Tagliaferri, L.Zetta)                               B003800100006 
 INSTITUTE  (2ITYMIL)                                              B003800100007 
 REFERENCE  (J,NP/A,166,605,1971)                                  B003800100008 
 FACILITY   (ISOCY,2ITYMIL)                                        B003800100009 
-METHOD     (EXTB,SITA,BCINT)                                      B003800100010 
-ERR-ANALYS (ERR-T) The total errors are estimated to be 10%.      B003800100011 
-           (ERR-1) Relative errors in the activity measurements   B003800100012 
-           resulting from statistics, target nonuniformities,     B003800100013 
-           calibrations, etc. Are estimated to be of the          B003800100014 
-           order of 5 %.                                          B003800100015 
-ADD-RES    (COMP)                                                 B003800100016 
-STATUS     (CURVE) By KACHAPAG.                                   B003800100017 
-HISTORY    (19750731C)PFLA                                        B003800100018 
-           (19940624A) Some corrections have been included by     B003800100019 
-            CAJAD                                                 B003800100020 
-           (20011108U) Last checking has been done.               B003800100021 
-           (20211220A) VS. ERR-1 and COMMON added.                B003800100022 
-                       SF4: -G added on 004.                      B003800100023 
-                       DECAY-DATA corrected in 005.               B003800100024 
-ENDBIB              22          0                                 B003800100025 
-COMMON               1          3                                 B003800100026 
-ERR-1                                                             B003800100027 
-PER-CENT                                                          B003800100028 
-   5.                                                             B003800100029 
-ENDCOMMON            3          0                                 B003800100030 
-ENDSUBENT           29          0                                 B003800199999 
-SUBENT        B0038002   20011220                             0000B003800200001 
-BIB                  5         12                                 B003800200002 
-REACTION   (69-TM-169(P,3N)70-YB-167,,SIG,,,EXP)                  B003800200003 
-SAMPLE     Tm-169 Foils of 20 Micrometer Thickness                B003800200004 
-DETECTOR   (GELI) Germanium-Lithium Detector For X-Rays,          B003800200005 
-           Resolution 350 eV at 20 KeV                            B003800200006 
-           (GELI) Germanium-Lithium Detector For Gamma-Rays,      B003800200007 
-           Resolution 2.2 KeV at 600 KeV                          B003800200008 
-RAD-DET    (70-YB-167,DG,XR)                                      B003800200009 
-DECAY-DATA (70-YB-167,18.MIN,DG,113.3)                            B003800200010 
-           The Absolute Cross Sections are Derived from K X-Ray   B003800200011 
-           Intensity Measurements Corrected For the Presence of   B003800200012 
-           X-Rays Due to K-Conversion by the Factor Xk-Capture/   B003800200013 
-           Xk-Total = 0.50.                                       B003800200014 
-ENDBIB              12          0                                 B003800200015 
-NOCOMMON             0          0                                 B003800200016 
-DATA                 3         13                                 B003800200017 
-EN         DATA       ERR-T                                       B003800200018 
-MEV        MB         MB                                          B003800200019 
-       19.7       45.7                                            B003800200020 
-       21.2       326.        29.                                 B003800200021 
-       22.5       474.        48.                                 B003800200022 
-       24.1       589.        59.                                 B003800200023 
-       26.4       862.        89.                                 B003800200024 
-       28.5       867.        88.                                 B003800200025 
-       30.4       671.        68.                                 B003800200026 
-       32.4       657.        69.                                 B003800200027 
-       34.3       459.        46.                                 B003800200028 
-       36.3       264.        29.                                 B003800200029 
-       38.3       203.        20.                                 B003800200030 
-       40.4       167.        21.                                 B003800200031 
-       42.5       144.        14.                                 B003800200032 
-ENDDATA             15          0                                 B003800200033 
-ENDSUBENT           32          0                                 B003800299999 
-SUBENT        B0038003   20011220                             0000B003800300001 
-BIB                  5         10                                 B003800300002 
-REACTION   (69-TM-169(P,4N)70-YB-166,,SIG,,,EXP)                  B003800300003 
-SAMPLE     Tm-169 Foils of 20 Micrometer Thickness                B003800300004 
-DETECTOR   (GELI) Germanium-Lithium Detector For X-Rays,          B003800300005 
-           Resolution 350 eV at 20 KeV                            B003800300006 
-RAD-DET    (70-YB-166,XR)                                         B003800300007 
-DECAY-DATA (70-YB-166,58.HR,XR)                                   B003800300008 
-           The Absolute Cross Sections are Derived from K X-Ray   B003800300009 
-           Intensity Measurements Corrected For the Presence of   B003800300010 
-           X-Rays Due to K-Conversion by the Factor Xk-Capture/   B003800300011 
-           Xk-Total = 0.73.                                       B003800300012 
-ENDBIB              10          0                                 B003800300013 
-NOCOMMON             0          0                                 B003800300014 
-DATA                 3          8                                 B003800300015 
-EN         DATA       ERR-T                                       B003800300016 
-MEV        MB         MB                                          B003800300017 
-       30.6       46.3        8.5                                 B003800300018 
-       32.6       214.        21.                                 B003800300019 
-       34.4       428.        41.                                 B003800300020 
-       36.4       462.        43.                                 B003800300021 
-       38.3       589.        59.                                 B003800300022 
-       40.4       589.        59.                                 B003800300023 
-       42.1       418.        39.                                 B003800300024 
-       44.3       392.        40.                                 B003800300025 
-ENDDATA             10          0                                 B003800300026 
-ENDSUBENT           25          0                                 B003800399999 
-SUBENT        B0038004   20211221                             B032B003800400001 
-BIB                  5         18                                 B003800400002 
-REACTION   (73-TA-181(P,3N)74-W-179-G,(M),SIG)                    B003800400003 
-           it is uncertain whether the contribution of W-179-M    B003800400004 
-           with a half-life of 6.7 min is included or not (commentB003800400005 
-           by the compiler of KACHAPAG).                          B003800400006 
-SAMPLE     Foils of natural Ta, thickness 20 micrometer           B003800400007 
-DETECTOR   (GELI) Germanium-lithium detector for X-rays,          B003800400008 
-           resolution 350 eV at 20 keV                            B003800400009 
-           (GELI) Germanium-lithium detector for gamma-rays,      B003800400010 
-           resolution 2.2 keV at 600 keV                          B003800400011 
-DECAY-DATA (74-W-179-G,38.MIN,XR,30.7)                            B003800400012 
-           (74-W-179-M,6.4MIN).99.7 % isomeric transition (commentB003800400013 
-           by the compiler).                                      B003800400014 
-           The absolute cross sections are derived from K X-ray   B003800400015 
-           intensity measurements corrected for the presence of   B003800400016 
-           X-rays due to K-conversion by the factor XK-capture/   B003800400017 
-           XK-total = 0.99.                                       B003800400018 
-HISTORY    (20211220A) VS. SF4: -G added. RAD-DET deleted.        B003800400019 
-                           DECAY-DATA DG->XR.                     B003800400020 
-ENDBIB              18          0                                 B003800400021 
-NOCOMMON             0          0                                 B003800400022 
-DATA                 3         14                                 B003800400023 
-EN         DATA       ERR-T                                       B003800400024 
-MEV        MB         MB                                          B003800400025 
-       17.6        60.        15.                                 B003800400026 
-        20.       470.        48.                                 B003800400027 
-       21.8       699.        67.                                 B003800400028 
-       23.7       856.        86.                                 B003800400029 
-       26.1       870.        84.                                 B003800400030 
-       27.8       749.        70.                                 B003800400031 
-        30.       549.        52.                                 B003800400032 
-        32.       337.        37.                                 B003800400033 
-       34.5       210.        17.                                 B003800400034 
-       35.9       180.        17.                                 B003800400035 
-       38.4       138.        13.                                 B003800400036 
-       40.1       112.        15.                                 B003800400037 
-        42.       100.                                            B003800400038 
-       44.2       90.5        15.                                 B003800400039 
-ENDDATA             16          0                                 B003800400040 
-ENDSUBENT           39          0                                 B003800499999 
-SUBENT        B0038005   20211221                             B032B003800500001 
-BIB                  5         12                                 B003800500002 
+DETECTOR   (GELI) X-ray detector with 350 eV resolution at 20 keV B003800100010 
+           (GELI) Gamma-ray detector with 2.2 keV resolution at   B003800100011 
+            600 keV.                                              B003800100012 
+METHOD     (EXTB,SITA,BCINT)                                      B003800100013 
+ERR-ANALYS (DATA-ERR) The total relative uncertainty (5%) due to: B003800100014 
+           . Statistics                                           B003800100015 
+           . Target nonuniformity                                 B003800100016 
+           . Calibration                                          B003800100017 
+           Estimated total relative uncertainty in X-ray/gamma-rayB003800100018 
+            intensity 10%.                                        B003800100019 
+HISTORY    (19750731C) PFLA                                       B003800100020 
+           (19940624A) Some corrections have been included by     B003800100021 
+            CAJAD                                                 B003800100022 
+           (20211220A) VS. ERR-1 and COMMON added.                B003800100023 
+                       SF4: -G added on 004.                      B003800100024 
+                       DECAY-DATA corrected in 005.               B003800100025 
+           (20260721A) VT. Revision in 002-007                    B003800100026 
+ENDBIB              24          0                                 B003800100027 
+NOCOMMON             0          0                                 B003800100028 
+ENDSUBENT           27          0                                 B003800199999 
+SUBENT        B0038002   20260721                             B038B003800200001 
+BIB                  6          9                                 B003800200002 
+REACTION   (69-TM-169(P,3N)70-YB-167,,SIG)                        B003800200003 
+DECAY-DATA (70-YB-167,18.MIN,DG,113.3,,XR)                        B003800200004 
+SAMPLE     Tm-169 foils having thickness 20 um                    B003800200005 
+CORRECTION Correction factor applied to the measured X-ray yields B003800200006 
+            Xk-capture/Xk-totals = 0.50                           B003800200007 
+STATUS     (CURVE,,C.Birattari+,J,NP/A,166,605,1971) Fig.1 by     B003800200008 
+            KaChaPaG                                              B003800200009 
+HISTORY    (20260721A) VT. RAECTION: SF9: EXP and RAD-DET deleted B003800200010 
+            DATA: ERR-T-> DATA-ERR replaced.                      B003800200011 
+ENDBIB               9          0                                 B003800200012 
+NOCOMMON             0          0                                 B003800200013 
+DATA                 3         13                                 B003800200014 
+EN         DATA       DATA-ERR                                    B003800200015 
+MEV        MB         MB                                          B003800200016 
+       19.7       45.7                                            B003800200017 
+       21.2       326.        29.                                 B003800200018 
+       22.5       474.        48.                                 B003800200019 
+       24.1       589.        59.                                 B003800200020 
+       26.4       862.        89.                                 B003800200021 
+       28.5       867.        88.                                 B003800200022 
+       30.4       671.        68.                                 B003800200023 
+       32.4       657.        69.                                 B003800200024 
+       34.3       459.        46.                                 B003800200025 
+       36.3       264.        29.                                 B003800200026 
+       38.3       203.        20.                                 B003800200027 
+       40.4       167.        21.                                 B003800200028 
+       42.5       144.        14.                                 B003800200029 
+ENDDATA             15          0                                 B003800200030 
+ENDSUBENT           29          0                                 B003800299999 
+SUBENT        B0038003   20260721                             B038B003800300001 
+BIB                  6          9                                 B003800300002 
+REACTION   (69-TM-169(P,4N)70-YB-166,,SIG)                        B003800300003 
+DECAY-DATA (70-YB-166,58.HR,XR)                                   B003800300004 
+SAMPLE     Tm-169 foils having thickness 20 um                    B003800300005 
+CORRECTION Correction factor applied to the measured X-ray yields B003800300006 
+            Xk-capture/Xk-totals = 0.73                           B003800300007 
+STATUS     (CURVE,,C.Birattari+,J,NP/A,166,605,1971) Fig.2 by     B003800300008 
+             KaChaPaG                                             B003800300009 
+HISTORY    (20260721A) VT. REACTION: SF9: EXP and RAD-DET deleted.B003800300010 
+            DATA: ERR-T-> DATA-ERR replaced.                      B003800300011 
+ENDBIB               9          0                                 B003800300012 
+NOCOMMON             0          0                                 B003800300013 
+DATA                 3          8                                 B003800300014 
+EN         DATA       DATA-ERR                                    B003800300015 
+MEV        MB         MB                                          B003800300016 
+       30.6       46.3        8.5                                 B003800300017 
+       32.6       214.        21.                                 B003800300018 
+       34.4       428.        41.                                 B003800300019 
+       36.4       462.        43.                                 B003800300020 
+       38.3       589.        59.                                 B003800300021 
+       40.4       589.        59.                                 B003800300022 
+       42.1       418.        39.                                 B003800300023 
+       44.3       392.        40.                                 B003800300024 
+ENDDATA             10          0                                 B003800300025 
+ENDSUBENT           24          0                                 B003800399999 
+SUBENT        B0038004   20260721                             B038B003800400001 
+BIB                  6         11                                 B003800400002 
+REACTION   (73-TA-181(P,3N)74-W-179,,SIG)                         B003800400003 
+DECAY-DATA (74-W-179-G,38.MIN,XR,30.7)                            B003800400004 
+SAMPLE     natTa foil of thickness 20 um                          B003800400005 
+CORRECTION Correction factor applied to the measured X-ray yields B003800400006 
+            Xk-capture/Xk-totals = 0.99                           B003800400007 
+STATUS     (CURVE,,C.Birattari+,J,NP/A,166,605,1971) Fig.3(a-b) byB003800400008 
+             KaChaPaG                                             B003800400009 
+HISTORY    (20211220A) VS. SF4: -G added. RAD-DET deleted.        B003800400010 
+                           DECAY-DATA DG->XR.                     B003800400011 
+           (20260721A) VT. REACTION: SF4: -G; SF5:(M) deleted.    B003800400012 
+            DATA: ERR-T-> DATA-ERR replaced.                      B003800400013 
+ENDBIB              11          0                                 B003800400014 
+NOCOMMON             0          0                                 B003800400015 
+DATA                 3         14                                 B003800400016 
+EN         DATA       DATA-ERR                                    B003800400017 
+MEV        MB         MB                                          B003800400018 
+       17.6        60.        15.                                 B003800400019 
+        20.       470.        48.                                 B003800400020 
+       21.8       699.        67.                                 B003800400021 
+       23.7       856.        86.                                 B003800400022 
+       26.1       870.        84.                                 B003800400023 
+       27.8       749.        70.                                 B003800400024 
+        30.       549.        52.                                 B003800400025 
+        32.       337.        37.                                 B003800400026 
+       34.5       210.        17.                                 B003800400027 
+       35.9       180.        17.                                 B003800400028 
+       38.4       138.        13.                                 B003800400029 
+       40.1       112.        15.                                 B003800400030 
+        42.       100.                                            B003800400031 
+       44.2       90.5        15.                                 B003800400032 
+ENDDATA             16          0                                 B003800400033 
+ENDSUBENT           32          0                                 B003800499999 
+SUBENT        B0038005   20260721                             B038B003800500001 
+BIB                  6         12                                 B003800500002 
 REACTION   (73-TA-181(P,4N)74-W-178,,SIG)                         B003800500003 
-SAMPLE     Foils of natural Ta, thickness 20 micrometer           B003800500004 
-DETECTOR   (GELI) Germanium-lithium detector for X-rays,          B003800500005 
-           resolution 350 eV at 20 keV                            B003800500006 
-           (GELI) Germanium-lithium detector for gamma-rays,      B003800500007 
-           resolution 2.2 keV at 600 keV                          B003800500008 
-DECAY-DATA (74-W-178,22.D)                                        B003800500009 
-           (73-TA-178-M,9.25MIN,DG,93.2,,XR).In equilibrium       B003800500010 
-           with W-178. The absolute cross sections are derived    B003800500011 
-           from K X-ray intensity measurements.                   B003800500012 
-HISTORY    (20211220A) VS. SF9: EXP deleted. RAD-DET deleted.     B003800500013 
-                      DECAY-DATA: (74-W-178,22.D,EC) EC deleted.  B003800500014 
+DECAY-DATA (74-W-178,22.D)                                        B003800500004 
+ANALYSIS   (DECAY) The 93.2 keV gamma-ray (with K X-ray is used toB003800500005 
+            identify 178W activity through the decay of daughter  B003800500006 
+            nuclide 178Ta.                                        B003800500007 
+SAMPLE     natTa foil of thickness 20 um.                         B003800500008 
+STATUS     (CURVE,,C.Birattari+,J,NP/A,166,605,1971) Fig.4(a-b)   B003800500009 
+            by KaChaPaG                                           B003800500010 
+HISTORY    (20211220A) VS. SF9: EXP deleted. RAD-DET deleted.     B003800500011 
+                      DECAY-DATA: (74-W-178,22.D,EC) EC deleted.  B003800500012 
+           (20260721U) VT. ANALYSIS added. DATA: ERR-T-> DATA-ERR B003800500013 
+            replaced.                                             B003800500014 
 ENDBIB              12          0                                 B003800500015 
 NOCOMMON             0          0                                 B003800500016 
 DATA                 3          8                                 B003800500017 
-EN         DATA       ERR-T                                       B003800500018 
+EN         DATA       DATA-ERR                                    B003800500018 
 MEV        MB         MB                                          B003800500019 
         28.       142.        15.                                 B003800500020 
        30.4       382.        38.                                 B003800500021 
@@ -161,65 +148,57 @@ MEV        MB         MB                                          B003800500019
        44.2       356.        41.                                 B003800500027 
 ENDDATA             10          0                                 B003800500028 
 ENDSUBENT           27          0                                 B003800599999 
-SUBENT        B0038006   20011220                             0000B003800600001 
-BIB                  5         14                                 B003800600002 
-REACTION   (83-BI-209(P,3N)84-PO-207-G,M+,SIG,,,EXP)              B003800600003 
-SAMPLE     Bi-209 Foils, Thickness 30 Mg/Cm**2                    B003800600004 
-DETECTOR   (GELI) Germanium-Lithium Detector For X-Rays,          B003800600005 
-           Resolution 350 eV at 20 KeV                            B003800600006 
-           (GELI) Germanium-Lithium Detector For Gamma-Rays,      B003800600007 
-           Resolution 2.2 KeV at 600 KeV                          B003800600008 
-RAD-DET    (84-PO-207-G,DG,XR)                                    B003800600009 
-DECAY-DATA (84-PO-207-G,5.7HR,DG,405.7)                           B003800600010 
-           (84-PO-207-M,2.8SEC).100 % Isomeric Transition (COMMENTB003800600011 
-           BY THE COMPILER OF KACHAPAG).                          B003800600012 
-           The Absolute Cross Sections are Derived from K X-Ray   B003800600013 
-           Intensity Measurements Corrected For the Presence of   B003800600014 
-           X-Rays Due to K-Conversion by the Factor Xk-Capture/   B003800600015 
-           Xk-Total = 0.93.                                       B003800600016 
-ENDBIB              14          0                                 B003800600017 
-NOCOMMON             0          0                                 B003800600018 
-DATA                 3         11                                 B003800600019 
-EN         DATA       ERR-T                                       B003800600020 
-MEV        MB         MB                                          B003800600021 
-       20.1       33.9                                            B003800600022 
-       21.9       299.        27.                                 B003800600023 
-       23.7       800.        75.                                 B003800600024 
-       25.9       959.        92.                                 B003800600025 
-       27.8       958.        92.                                 B003800600026 
-       30.3      1030.        97.                                 B003800600027 
-        32.       794.        79.                                 B003800600028 
-       34.3       468.        47.                                 B003800600029 
-       35.8       327.        31.                                 B003800600030 
-        38.       211.        19.                                 B003800600031 
-       40.1       148.        15.                                 B003800600032 
-ENDDATA             13          0                                 B003800600033 
-ENDSUBENT           32          0                                 B003800699999 
-SUBENT        B0038007   20011220                             0000B003800700001 
-BIB                  5         12                                 B003800700002 
-REACTION   (83-BI-209(P,4N)84-PO-206,,SIG,,,EXP)                  B003800700003 
-SAMPLE     Bi-209 Foils, Thickness 30 Mg/Cm**2                    B003800700004 
-DETECTOR   (GELI) Germanium-Lithium Detector For X-Rays,          B003800700005 
-           Resolution 350 eV at 20 KeV                            B003800700006 
-           (GELI) Germanium-Lithium Detector For Gamma-Rays,      B003800700007 
-           Resolution 2.2 KeV at 600 KeV                          B003800700008 
-RAD-DET    (84-PO-206,DG,XR)                                      B003800700009 
-DECAY-DATA (84-PO-206,8.8D,DG,286.5)                              B003800700010 
-           The Absolute Cross Sections are Derived from K X-Ray   B003800700011 
-           Intensity Measurements Corrected For the Presence of   B003800700012 
-           X-Rays Due to K-Conversion by the Factor Xk-Capture/   B003800700013 
-           Xk-Total = 0.70                                        B003800700014 
-ENDBIB              12          0                                 B003800700015 
-NOCOMMON             0          0                                 B003800700016 
-DATA                 3          6                                 B003800700017 
-EN         DATA       ERR-T                                       B003800700018 
-MEV        MB         MB                                          B003800700019 
-        30.       44.2                                            B003800700020 
-       34.1       555.        49.                                 B003800700021 
-       35.9       636.        56.                                 B003800700022 
-        38.       814.        76.                                 B003800700023 
-       39.9       806.        80.                                 B003800700024 
-       44.1       736.        72.                                 B003800700025 
-ENDDATA              8          0                                 B003800700026 
-ENDSUBENT           25          0                                 B003800799999 
+SUBENT        B0038006   20260721                             B038B003800600001 
+BIB                  6          9                                 B003800600002 
+REACTION   (83-BI-209(P,3N)84-PO-207,,SIG)                        B003800600003 
+DECAY-DATA (84-PO-207-G,5.7HR,DG,405.7,,XR)                       B003800600004 
+SAMPLE     Bi-209 foils of thickness 30 mg/cm2                    B003800600005 
+CORRECTION Correction factor applied to the measured X-ray yields B003800600006 
+            Xk-capture/Xk-totals = 0.93                           B003800600007 
+STATUS     (CURVE,,C.Birattari+,J,NP/A,166,605,1971) Fig.5 by     B003800600008 
+             KaChaPaG                                             B003800600009 
+HISTORY    (20260721A) VT. REACTION: SF4-SF5: -G,M+, SF9: EXP     B003800600010 
+            and RAD-DET deleted. DATA: ERR-T-> DATA-ERR replaced. B003800600011 
+ENDBIB               9          0                                 B003800600012 
+NOCOMMON             0          0                                 B003800600013 
+DATA                 3         11                                 B003800600014 
+EN         DATA       DATA-ERR                                    B003800600015 
+MEV        MB         MB                                          B003800600016 
+       20.1       33.9                                            B003800600017 
+       21.9       299.        27.                                 B003800600018 
+       23.7       800.        75.                                 B003800600019 
+       25.9       959.        92.                                 B003800600020 
+       27.8       958.        92.                                 B003800600021 
+       30.3      1030.        97.                                 B003800600022 
+        32.       794.        79.                                 B003800600023 
+       34.3       468.        47.                                 B003800600024 
+       35.8       327.        31.                                 B003800600025 
+        38.       211.        19.                                 B003800600026 
+       40.1       148.        15.                                 B003800600027 
+ENDDATA             13          0                                 B003800600028 
+ENDSUBENT           27          0                                 B003800699999 
+SUBENT        B0038007   20260721                             B038B003800700001 
+BIB                  6          9                                 B003800700002 
+REACTION   (83-BI-209(P,4N)84-PO-206,,SIG)                        B003800700003 
+DECAY-DATA (84-PO-206,8.8D,DG,286.5,,XR)                          B003800700004 
+SAMPLE     Bi-209 foils of thickness 30 mg/cm2                    B003800700005 
+CORRECTION Correction factor applied to the measured X-ray yields B003800700006 
+            Xk-capture/Xk-totals = 0.70                           B003800700007 
+STATUS     (CURVE,,C.Birattari+,J,NP/A,166,605,1971) Fig.6 by     B003800700008 
+             KaChaPaG                                             B003800700009 
+HISTORY    (20260721A) VT. REACTION: SF9: EXP and RAD-DET         B003800700010 
+            deleted. DATA: ERR-T-> DATA-ERR replaced.             B003800700011 
+ENDBIB               9          0                                 B003800700012 
+NOCOMMON             0          0                                 B003800700013 
+DATA                 3          6                                 B003800700014 
+EN         DATA       DATA-ERR                                    B003800700015 
+MEV        MB         MB                                          B003800700016 
+        30.       44.2                                            B003800700017 
+       34.1       555.        49.                                 B003800700018 
+       35.9       636.        56.                                 B003800700019 
+        38.       814.        76.                                 B003800700020 
+       39.9       806.        80.                                 B003800700021 
+       44.1       736.        72.                                 B003800700022 
+ENDDATA              8          0                                 B003800700023 
+ENDSUBENT           22          0                                 B003800799999 
 ENDENTRY             7          0                                 B003899999999 

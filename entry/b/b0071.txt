@@ -1,6 +1,6 @@
-ENTRY            B0071   20220316                             B033B007100000001 
-SUBENT        B0071001   20220316                             B033B007100100001 
-BIB                 13         26                                 B007100100002 
+ENTRY            B0071   20260715                             B038B007100000001 
+SUBENT        B0071001   20260715                             B038B007100100001 
+BIB                 13         27                                 B007100100002 
 TITLE      The measurement of some (p,n) and (p,2n) reaction      B007100100003 
             cross sections at 400 MeV                             B007100100004 
 AUTHOR     (D.J.Reuland, A.A.Caretto Jr)                          B007100100005 
@@ -24,16 +24,17 @@ DECAY-MON  (11-NA-24,15.0HR,B-,,1.0)                              B007100100022
 MONIT-REF  (B0022003,J.B.Cumming,J,ARN,13,261,1963)               B007100100023 
 ERR-ANALYS (ERR-T) Total estimated uncertainty considering        B007100100024 
             both random and systematic errors                     B007100100025 
-STATUS     (TABLE) Table 3 of J.Inorg.Nucl.Chem.31(1969)1915      B007100100026 
+STATUS     (TABLE,,D.J.Reuland+,J,JIN,31,1915,1969) Table 3       B007100100026 
 HISTORY    (19770518C) Lapf                                       B007100100027 
            (20220316A) On. Major revisions in 002-009.            B007100100028 
-ENDBIB              26          0                                 B007100100029 
-COMMON               1          3                                 B007100100030 
-MONIT                                                             B007100100031 
-MB                                                                B007100100032 
- 10.5                                                             B007100100033 
-ENDCOMMON            3          0                                 B007100100034 
-ENDSUBENT           33          0                                 B007100199999 
+           (20260715A) VT. Revision in 008. STATUS updated in 001 B007100100029 
+ENDBIB              27          0                                 B007100100030 
+COMMON               1          3                                 B007100100031 
+MONIT                                                             B007100100032 
+MB                                                                B007100100033 
+ 10.5                                                             B007100100034 
+ENDCOMMON            3          0                                 B007100100035 
+ENDSUBENT           34          0                                 B007100199999 
 SUBENT        B0071002   20220316                             B033B007100200001 
 BIB                  7         17                                 B007100200002 
 REACTION  M(24-CR-52(P,N)25-MN-52-M,,SIG)                         B007100200003 
@@ -201,10 +202,10 @@ MEV        MEV        MB         PER-CENT                         B007100700023
  400.       20.        4.2        24.                             B007100700024 
 ENDDATA              3          0                                 B007100700025 
 ENDSUBENT           24          0                                 B007100799999 
-SUBENT        B0071008   20220316                             B033B007100800001 
-BIB                  6         12                                 B007100800002 
+SUBENT        B0071008   20260715                             B038B007100800001 
+BIB                  6         13                                 B007100800002 
 REACTION   (52-TE-124(P,N)53-I-124,,SIG)                          B007100800003 
-SAMPLE     (52-TE-12,ENR=0.939)                                   B007100800004 
+SAMPLE     (52-TE-124,ENR=0.939)                                  B007100800004 
            Enriched Te, homogeneously distributed in an Al-matrix B007100800005 
             and pressed into a pellet (~59 mg/cm2)                B007100800006 
 DECAY-DATA (53-I-124,4.1D,B+,,0.252)                              B007100800007 
@@ -215,18 +216,19 @@ ERR-ANALYS (ERR-1) Disintegration rate arising from counter       B007100800009
            (ERR-3) Target non-uniformity and misalignment    (10%)B007100800012 
            (ERR-4) Decay scheme                              (10%)B007100800013 
 HISTORY    (20220316A) On. ERR-ANALYS updated. EN-ERR -> EN-RSL.  B007100800014 
-ENDBIB              12          0                                 B007100800015 
-COMMON               3          3                                 B007100800016 
-ERR-1      ERR-3      ERR-4                                       B007100800017 
-PER-CENT   PER-CENT   PER-CENT                                    B007100800018 
- 10.        10.        10.                                        B007100800019 
-ENDCOMMON            3          0                                 B007100800020 
-DATA                 4          1                                 B007100800021 
-EN         EN-RSL     DATA       ERR-T                            B007100800022 
-MEV        MEV        MB         PER-CENT                         B007100800023 
- 400.       20.        1.3        18.                             B007100800024 
-ENDDATA              3          0                                 B007100800025 
-ENDSUBENT           24          0                                 B007100899999 
+           (20260715A) VT. SAMPLE: 52-TE-12->52-TE-124 replaced   B007100800015 
+ENDBIB              13          0                                 B007100800016 
+COMMON               3          3                                 B007100800017 
+ERR-1      ERR-3      ERR-4                                       B007100800018 
+PER-CENT   PER-CENT   PER-CENT                                    B007100800019 
+ 10.        10.        10.                                        B007100800020 
+ENDCOMMON            3          0                                 B007100800021 
+DATA                 4          1                                 B007100800022 
+EN         EN-RSL     DATA       ERR-T                            B007100800023 
+MEV        MEV        MB         PER-CENT                         B007100800024 
+ 400.       20.        1.3        18.                             B007100800025 
+ENDDATA              3          0                                 B007100800026 
+ENDSUBENT           25          0                                 B007100899999 
 SUBENT        B0071009   20220316                             B033B007100900001 
 BIB                  6         14                                 B007100900002 
 REACTION   (52-TE-124(P,2N)53-I-123,,SIG)                         B007100900003 
